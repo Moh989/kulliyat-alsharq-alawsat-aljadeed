@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "A: SDK waits for that browser visitor to open chat",
+    "B: SDK waits for that browser visitor to open chat",
+    "A: real native widget opens",
+    "B: opening chat in A leaves B unloaded",
+    "B: real native widget opens independently",
+    "A: stays minimized while B is open"
+  ],
+  "externalMessagesSent": false,
+  "inspectedVisitorStorage": false,
+  "scope": "Fresh browser windows and widget state; no conversation message test"
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "lang": "ar",
+    "width": 390,
+    "path": "/",
+    "localImages": 40
+  },
+  {
+    "lang": "ar",
+    "width": 390,
+    "path": "/faq",
+    "localImages": 2
+  },
+  {
+    "lang": "ar",
+    "width": 390,
+    "path": "/institution/faculty",
+    "localImages": 2
+  },
+  {
+    "lang": "ar",
+    "width": 390,
+    "path": "/resource/faculty-185",
+    "localImages": 3
+  },
+  {
+    "lang": "ar",
+    "width": 1440,
+    "path": "/",
+    "localImages": 40
+  },
+  {
+    "lang": "ar",
+    "width": 1440,
+    "path": "/faq",
+    "localImages": 2
+  },
+  {
+    "lang": "ar",
+    "width": 1440,
+    "path": "/institution/faculty",
+    "localImages": 2
+  },
+  {
+    "lang": "ar",
+    "width": 1440,
+    "path": "/resource/faculty-185",
+    "localImages": 3
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "path": "/",
+    "localImages": 40
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "path": "/faq",
+    "localImages": 2
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "path": "/institution/faculty",
+    "localImages": 2
+  },
+  {
+    "lang": "en",
+    "width": 390,
+    "path": "/resource/faculty-185",
+    "localImages": 3
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "path": "/",
+    "localImages": 40
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "path": "/faq",
+    "localImages": 2
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "path": "/institution/faculty",
+    "localImages": 2
+  },
+  {
+    "lang": "en",
+    "width": 1440,
+    "path": "/resource/faculty-185",
+    "localImages": 3
+  }
+]

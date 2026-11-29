@@ -1,0 +1,22 @@
+[
+  {
+    "engine": "firefox",
+    "passed": 72,
+    "errors": [],
+    "overflows": [],
+    "launchError": null,
+    "version": "157.0",
+    "menu": true,
+    "languageSwitch": true
+  },
+  {
+    "engine": "webkit",
+    "passed": 72,
+    "errors": [],
+    "overflows": [],
+    "launchError": null,
+    "version": "26.5",
+    "menu": true,
+    "languageSwitch": true
+  }
+]

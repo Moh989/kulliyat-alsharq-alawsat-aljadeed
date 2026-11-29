@@ -1,0 +1,19 @@
+{
+  "isolated": true,
+  "passed": 13,
+  "checks": [
+    "Six faculty editor tabs retained",
+    "Faculty panel faculty-basic opens on mobile",
+    "Faculty panel faculty-content opens on mobile",
+    "Faculty panel faculty-contacts opens on mobile",
+    "Faculty panel faculty-accounts opens on mobile",
+    "Faculty panel faculty-research opens on mobile",
+    "Faculty panel faculty-publishing opens on mobile",
+    "Independent department slider preview loads inside new shell",
+    "Department slider settings tab remains interactive",
+    "Slider mobile preview control works",
+    "English slider preview works",
+    "Chat toggle submits successfully through new shell (isolated copy only)",
+    "Navigation still opens after successful save"
+  ]
+}

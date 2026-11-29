@@ -1,0 +1,73 @@
+{
+    "source": "https://meuc.edu.iq/",
+    "published": true,
+    "fetched_at": "2026-11-26T12:40:23.793866+00:00",
+    "reviewed_at": "2026-11-26",
+    "imported_at": "2026-11-26T13:37:17+00:00",
+    "counters": {
+        "students": {
+            "value": 1339,
+            "source_url": "https://meuc.edu.iq/",
+            "reported_year": null,
+            "checked_at": "2026-11-26T12:40:23.793866+00:00"
+        },
+        "faculty": {
+            "value": 48,
+            "source_url": "https://meuc.edu.iq/",
+            "reported_year": null,
+            "checked_at": "2026-11-26T12:40:23.793866+00:00"
+        },
+        "lecturers": {
+            "value": 35,
+            "source_url": "https://meuc.edu.iq/",
+            "reported_year": null,
+            "checked_at": "2026-11-26T12:40:23.793866+00:00"
+        },
+        "staff": {
+            "value": 100,
+            "source_url": "https://meuc.edu.iq/",
+            "reported_year": null,
+            "checked_at": "2026-11-26T12:40:23.793866+00:00"
+        },
+        "departments": {
+            "value": 8,
+            "source_url": "https://meuc.edu.iq/",
+            "reported_year": null,
+            "checked_at": "2026-11-26T12:40:23.793866+00:00"
+        },
+        "labs": {
+            "value": 29,
+            "source_url": "https://meuc.edu.iq/",
+            "reported_year": null,
+            "checked_at": "2026-11-26T12:40:23.793866+00:00"
+        }
+    },
+    "summary": {
+        "inserted": 0,
+        "updated": 0,
+        "unchanged": 402,
+        "removed_samples": []
+    },
+    "counts": {
+        "departments": 45,
+        "posts": 21,
+        "videos": 29,
+        "top_students": 9,
+        "faculty": 22,
+        "publications": 14,
+        "related_sites": 75,
+        "graduates": 107,
+        "albums": 7,
+        "resources": 153
+    },
+    "notes": [
+        "English translations supplied where the official English view was missing or inconsistent; academic approval remains an institutional review.",
+        "The source terms page contains placeholder text and the disclaimer is empty; both excluded from public navigation.",
+        "Home counters have no published academic year and are not annual statistics.",
+        "Top student posters do not state year, rank or GPA; these fields remain unknown.",
+        "The available calendar is 2024–2025. No current calendar was inferred.",
+        "ISBN strings were retained as text, not working URLs. Private-network CV links were never requested.",
+        "Publications are attributed to the academic portal; indexing and dates are source claims, not independently verified database coverage.",
+        "User-created campus gallery, student and dynamic ERP page are preserved separately from sourced imports."
+    ]
+}

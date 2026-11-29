@@ -1,0 +1,24 @@
+[
+  {
+    "engine": "firefox",
+    "widths": [
+      390,
+      1440
+    ],
+    "tabs": "pass",
+    "activeTab": "white",
+    "requestView": "pass",
+    "errors": []
+  },
+  {
+    "engine": "webkit",
+    "widths": [
+      390,
+      1440
+    ],
+    "tabs": "pass",
+    "activeTab": "white",
+    "requestView": "pass",
+    "errors": []
+  }
+]

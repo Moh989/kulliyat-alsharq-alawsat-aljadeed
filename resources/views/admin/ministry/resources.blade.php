@@ -1,0 +1,24 @@
+@extends('admin.layout.app')
+@section('heading','المواد والوثائق المنشورة')
+@section('button')<a class="btn btn-primary" href="{{ route('admin_ministry_resource_create',['kind'=>is_string(request('kind'))?request('kind'):null,'home'=>request('home')==='1'?'1':null]) }}">إضافة مادة</a>@endsection
+@section('main_content')
+@include('admin.editorial.navigation')
+<div class="card"><div class="card-body"><p>عدّل المادة أو صورتها أو ملفها، وحدد نشرها وترتيبها وإظهار رابطها في الرئيسية. تبقى المسودات والمواد المؤرشفة محفوظة في الإدارة.</p>
+<form class="row mb-3" method="get">
+<div class="col-12 col-md-6 col-xl-3 mb-2"><label for="resource-q">بحث بالعنوان</label><input id="resource-q" class="form-control" name="q" maxlength="150" value="{{ is_string(request('q'))?request('q'):'' }}"></div>
+<div class="col-12 col-md-6 col-xl-3 mb-2"><label for="resource-section">الباب</label><select id="resource-section" class="form-control" name="section"><option value="">كل الأبواب</option>@foreach($sections as $key=>$definition)<option value="{{ $key }}" @selected(request('section')===$key)>{{ $definition[0] }}</option>@endforeach</select></div>
+<div class="col-12 col-md-6 col-xl-3 mb-2"><label for="resource-kind">نوع المحتوى</label><select id="resource-kind" class="form-control" name="kind"><option value="">كل الأنواع</option>@foreach($kinds as $key=>$label)<option value="{{ $key }}" @selected(request('kind')===$key)>{{ $label[0] }}</option>@endforeach</select></div>
+<div class="col-12 col-md-6 col-xl-3 mb-2"><label for="resource-status">حالة النشر</label><select id="resource-status" class="form-control" name="status"><option value="">كل الحالات</option>@foreach(['published'=>'منشور','draft'=>'مسودة','archived'=>'مؤرشف'] as $key=>$label)<option value="{{ $key }}" @selected(request('status')===$key)>{{ $label }}</option>@endforeach</select></div>
+<div class="col-12 col-md-6 mb-2"><label for="resource-dept">القسم</label><select class="form-control" id="resource-dept" name="department"><option value="">كل الأقسام</option>@foreach($departs as $depart)<option value="{{ $depart->id }}" @selected(is_string(request('department'))&&request('department')===(string)$depart->id)>{{ $depart->depart_title }}</option>@endforeach</select></div>
+<div class="col-12 col-md-6 d-flex align-items-end mb-2 meuc-content-shortcuts"><label class="meuc-checkbox"><input type="checkbox" name="home" value="1" @checked(request('home')==='1')> روابط الرئيسية فقط</label><button class="btn btn-primary">عرض</button><a class="btn btn-light" href="{{ route('admin_ministry_resources') }}">إعادة الضبط</a></div>
+</form>
+<p>عدد المواد المطابقة: <strong>{{ $items->total() }}</strong></p>
+<div class="table-responsive"><table class="table table-bordered meuc-resource-table"><thead><tr><th>العنوان</th><th>النوع والقسم</th><th>العام</th><th>النشر والظهور</th><th>الترتيب</th><th>الإجراءات</th></tr></thead><tbody>
+@php $bindings=\App\Support\SiteContent::bindings(); @endphp
+@forelse($items as $item)<tr><td>{{ $item->title_ar }}<small class="d-block text-muted">{{ $item->title_en }}</small>@foreach(array_keys($bindings,$item->slug,true) as $binding)<span class="badge bg-info">{{ ['about'=>'مربوط بصفحة عن الكلية','admissions'=>'مربوط بصفحة القبول','organization'=>'الهيكل في الفوتر'][$binding] }}</span>@endforeach</td><td>{{ $kinds[$item->kind][0]??$item->kind }}<small class="d-block">{{ $item->department?->depart_title }}</small></td><td><bdi>{{ $item->academic_year }}</bdi></td><td><span class="badge {{ $item->status==='published'?'bg-success':'bg-secondary' }}">{{ ['draft'=>'مسودة','published'=>'منشور','archived'=>'مؤرشف'][$item->status] }}</span>@if($item->show_on_home)<span class="badge bg-info">رابط في الرئيسية</span>@endif</td><td>{{ $item->sort_order }}</td><td><div class="meuc-resource-actions">@if(\App\Support\Editorial::editable($item))<a class="btn btn-sm btn-primary" href="{{ route('admin_ministry_resource_edit',$item) }}">تعديل</a>@endif<a class="btn btn-sm btn-outline-primary" href="{{ route('admin_editorial_request_create',['resource',$item->id]) }}">طلب تعديل</a>@if(\App\Support\Editorial::reviewer())<a class="btn btn-sm btn-outline-primary" href="{{ route('admin_editorial_revisions',['type'=>'resource','entity_id'=>$item->id]) }}">عرض التعديلات</a>@endif
+@if($item->status==='published')<a class="btn btn-sm btn-outline-primary" href="{{ route('institution_resource',$item->slug) }}" target="_blank" rel="noopener">معاينة</a>@if(\App\Support\Editorial::reviewer())<form action="{{ route('admin_ministry_resource_archive',$item) }}" method="post">@csrf<button class="btn btn-sm btn-outline-secondary">أرشفة وإخفاء</button></form>@endif
+@endif</div></td></tr>
+@empty<tr><td colspan="6">لا توجد مواد مطابقة.</td></tr>@endforelse
+</tbody></table></div>{{ $items->links() }}
+</div></div>
+@endsection

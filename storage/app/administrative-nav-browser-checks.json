@@ -1,0 +1,365 @@
+{
+  "passed": 36,
+  "results": [
+    {
+      "name": "Chrome",
+      "width": 390,
+      "lang": "ar",
+      "scroll": 390,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 390,
+      "lang": "en",
+      "scroll": 390,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 768,
+      "lang": "ar",
+      "scroll": 768,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 768,
+      "lang": "en",
+      "scroll": 768,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1280,
+      "lang": "ar",
+      "scroll": 1280,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1280,
+      "lang": "en",
+      "scroll": 1280,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1366,
+      "lang": "ar",
+      "scroll": 1366,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1366,
+      "lang": "en",
+      "scroll": 1366,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1440,
+      "lang": "ar",
+      "scroll": 1440,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1440,
+      "lang": "en",
+      "scroll": 1440,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1920,
+      "lang": "ar",
+      "scroll": 1920,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Chrome",
+      "width": 1920,
+      "lang": "en",
+      "scroll": 1920,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 390,
+      "lang": "ar",
+      "scroll": 390,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 390,
+      "lang": "en",
+      "scroll": 390,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 768,
+      "lang": "ar",
+      "scroll": 768,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 768,
+      "lang": "en",
+      "scroll": 768,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1280,
+      "lang": "ar",
+      "scroll": 1280,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1280,
+      "lang": "en",
+      "scroll": 1280,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1366,
+      "lang": "ar",
+      "scroll": 1366,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1366,
+      "lang": "en",
+      "scroll": 1366,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1440,
+      "lang": "ar",
+      "scroll": 1440,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1440,
+      "lang": "en",
+      "scroll": 1440,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1920,
+      "lang": "ar",
+      "scroll": 1920,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "Firefox",
+      "width": 1920,
+      "lang": "en",
+      "scroll": 1920,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 390,
+      "lang": "ar",
+      "scroll": 390,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 390,
+      "lang": "en",
+      "scroll": 390,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 768,
+      "lang": "ar",
+      "scroll": 768,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 768,
+      "lang": "en",
+      "scroll": 768,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1280,
+      "lang": "ar",
+      "scroll": 1280,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1280,
+      "lang": "en",
+      "scroll": 1280,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1366,
+      "lang": "ar",
+      "scroll": 1366,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1366,
+      "lang": "en",
+      "scroll": 1366,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1440,
+      "lang": "ar",
+      "scroll": 1440,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1440,
+      "lang": "en",
+      "scroll": 1440,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1920,
+      "lang": "ar",
+      "scroll": 1920,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    },
+    {
+      "name": "WebKit",
+      "width": 1920,
+      "lang": "en",
+      "scroll": 1920,
+      "adjacent": true,
+      "links": 37,
+      "open": true,
+      "dropdownWithin": true
+    }
+  ]
+}

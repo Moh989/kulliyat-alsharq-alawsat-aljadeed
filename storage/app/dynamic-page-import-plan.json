@@ -1,0 +1,464 @@
+{
+    "source_pages": 66,
+    "canonical_pages": 49,
+    "bilingual_pairs": 17,
+    "new": 41,
+    "matched_existing": 8,
+    "files": 57,
+    "file_bytes": 153866245,
+    "missing_optional_images": [
+        {
+            "url": "https://meuc.edu.iq/uploads/page_photo_1727199844.jpg",
+            "error": "curl: (56) The requested URL returned error: 404",
+            "used_by": [
+                51
+            ]
+        }
+    ],
+    "rows": [
+        {
+            "source_id": 51,
+            "english_source_id": null,
+            "title": "الرؤيا والرسالة والاهداف",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10
+        },
+        {
+            "source_id": 52,
+            "english_source_id": null,
+            "title": "كلمة السيد العميد",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 20
+        },
+        {
+            "source_id": 53,
+            "english_source_id": 55,
+            "title": "الرؤية والرسالة والاهداف",
+            "department_id": 2,
+            "local_id": null,
+            "action": "create",
+            "source_order": 1010
+        },
+        {
+            "source_id": 56,
+            "english_source_id": 58,
+            "title": "اهدافنا",
+            "department_id": 27,
+            "local_id": null,
+            "action": "create",
+            "source_order": 11010
+        },
+        {
+            "source_id": 57,
+            "english_source_id": 59,
+            "title": "خدماتنا",
+            "department_id": 27,
+            "local_id": null,
+            "action": "create",
+            "source_order": 11020
+        },
+        {
+            "source_id": 60,
+            "english_source_id": 61,
+            "title": "لوائح وقواعد السلوك في شعبة تكنولوجيا المعلومات",
+            "department_id": 27,
+            "local_id": null,
+            "action": "create",
+            "source_order": 11030
+        },
+        {
+            "source_id": 64,
+            "english_source_id": null,
+            "title": "مواقع ذات صلة",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 900064
+        },
+        {
+            "source_id": 69,
+            "english_source_id": null,
+            "title": "مسار بولونيا",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 30
+        },
+        {
+            "source_id": 72,
+            "english_source_id": null,
+            "title": "مدخلات القبول للعام الدراسي 2024 - 2025",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 40
+        },
+        {
+            "source_id": 73,
+            "english_source_id": null,
+            "title": "رئيس القسم",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 900073
+        },
+        {
+            "source_id": 74,
+            "english_source_id": 106,
+            "title": "رئيس القسم",
+            "department_id": 4,
+            "local_id": null,
+            "action": "create",
+            "source_order": 2010
+        },
+        {
+            "source_id": 75,
+            "english_source_id": null,
+            "title": "رئيس القسم",
+            "department_id": 24,
+            "local_id": null,
+            "action": "create",
+            "source_order": 3010
+        },
+        {
+            "source_id": 76,
+            "english_source_id": null,
+            "title": "النماذج الادارية",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 50
+        },
+        {
+            "source_id": 81,
+            "english_source_id": null,
+            "title": "مؤتمر العلوم السياسية والقانون الدولي الاول",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 60
+        },
+        {
+            "source_id": 82,
+            "english_source_id": null,
+            "title": "الوصف الاكاديمي للمقررات الدراسية",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 70
+        },
+        {
+            "source_id": 86,
+            "english_source_id": 93,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4010
+        },
+        {
+            "source_id": 87,
+            "english_source_id": 88,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 6,
+            "local_id": null,
+            "action": "create",
+            "source_order": 7010
+        },
+        {
+            "source_id": 89,
+            "english_source_id": 90,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 4,
+            "local_id": null,
+            "action": "create",
+            "source_order": 2020
+        },
+        {
+            "source_id": 91,
+            "english_source_id": 92,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 24,
+            "local_id": null,
+            "action": "create",
+            "source_order": 3020
+        },
+        {
+            "source_id": 94,
+            "english_source_id": 95,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 23,
+            "local_id": null,
+            "action": "create",
+            "source_order": 5010
+        },
+        {
+            "source_id": 96,
+            "english_source_id": 97,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 1,
+            "local_id": 7,
+            "action": "preserve_and_link",
+            "source_order": 6010
+        },
+        {
+            "source_id": 98,
+            "english_source_id": 99,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 3,
+            "local_id": null,
+            "action": "create",
+            "source_order": 8010
+        },
+        {
+            "source_id": 100,
+            "english_source_id": 101,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 21,
+            "local_id": 12,
+            "action": "preserve_and_link",
+            "source_order": 10010
+        },
+        {
+            "source_id": 102,
+            "english_source_id": 103,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 26,
+            "local_id": 10,
+            "action": "preserve_and_link",
+            "source_order": 9010
+        },
+        {
+            "source_id": 104,
+            "english_source_id": 105,
+            "title": "رئيس القسم",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4020
+        },
+        {
+            "source_id": 107,
+            "english_source_id": 108,
+            "title": "رئيس القسم",
+            "department_id": 23,
+            "local_id": null,
+            "action": "create",
+            "source_order": 5020
+        },
+        {
+            "source_id": 109,
+            "english_source_id": 110,
+            "title": "رئيس القسم",
+            "department_id": 1,
+            "local_id": null,
+            "action": "create",
+            "source_order": 6020
+        },
+        {
+            "source_id": 111,
+            "english_source_id": null,
+            "title": "الأهداف الرئيسية لشعبة شؤون المواطنين",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21010
+        },
+        {
+            "source_id": 112,
+            "english_source_id": null,
+            "title": "المهام والأعمال الأساسية",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21020
+        },
+        {
+            "source_id": 113,
+            "english_source_id": null,
+            "title": "الوحدات التنظيمية المتخصصة",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21030
+        },
+        {
+            "source_id": 114,
+            "english_source_id": null,
+            "title": "للتواصل مع شعبة شؤون المواطنين",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21040
+        },
+        {
+            "source_id": 115,
+            "english_source_id": null,
+            "title": "الخطة الاستراتيجية لكلية الشرق الأوسط الجامعة",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 80
+        },
+        {
+            "source_id": 116,
+            "english_source_id": null,
+            "title": "مدخلات قبول الاقسام",
+            "department_id": 21,
+            "local_id": 13,
+            "action": "preserve_and_link",
+            "source_order": 10020
+        },
+        {
+            "source_id": 117,
+            "english_source_id": null,
+            "title": "المنحة المجانية",
+            "department_id": 21,
+            "local_id": 14,
+            "action": "preserve_and_link",
+            "source_order": 10030
+        },
+        {
+            "source_id": 118,
+            "english_source_id": null,
+            "title": "الدليل الارشادي للتقديم وضوابط القبول وشؤون الطلبة لعام 2025/2026",
+            "department_id": 21,
+            "local_id": 15,
+            "action": "preserve_and_link",
+            "source_order": 10040
+        },
+        {
+            "source_id": 119,
+            "english_source_id": null,
+            "title": "ضوابط النقل والاستضافة",
+            "department_id": 21,
+            "local_id": 16,
+            "action": "preserve_and_link",
+            "source_order": 10050
+        },
+        {
+            "source_id": 120,
+            "english_source_id": null,
+            "title": "استمارة نقل الطلبة الاوائل",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10060
+        },
+        {
+            "source_id": 121,
+            "english_source_id": null,
+            "title": "ضوابط المقاصة",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10070
+        },
+        {
+            "source_id": 122,
+            "english_source_id": null,
+            "title": "احصائية النشاطات",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10080
+        },
+        {
+            "source_id": 123,
+            "english_source_id": null,
+            "title": "دليل الطالب",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10090
+        },
+        {
+            "source_id": 125,
+            "english_source_id": null,
+            "title": "ما هي المستمسكات المطلوبة ؟",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10100
+        },
+        {
+            "source_id": 126,
+            "english_source_id": null,
+            "title": "العيادة القانونية الرقمية",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4030
+        },
+        {
+            "source_id": 127,
+            "english_source_id": null,
+            "title": "دليل ذوي الهمم",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 90
+        },
+        {
+            "source_id": 128,
+            "english_source_id": null,
+            "title": "هيكل قسم قانون",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4040
+        },
+        {
+            "source_id": 129,
+            "english_source_id": null,
+            "title": "امر تأسيس قسم القانون",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4050
+        },
+        {
+            "source_id": 130,
+            "english_source_id": null,
+            "title": "رابط المكتبة الالكترونية",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 100
+        },
+        {
+            "source_id": 131,
+            "english_source_id": null,
+            "title": "دليل آليات تقييم الطلبة في كلية الشرق الأوسط الجامعة",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 110
+        },
+        {
+            "source_id": 132,
+            "english_source_id": null,
+            "title": "احصائية النشاطات",
+            "department_id": 26,
+            "local_id": 11,
+            "action": "preserve_and_link",
+            "source_order": 9020
+        },
+        {
+            "source_id": 133,
+            "english_source_id": null,
+            "title": "الجداول الامتحانية والجدول الاسبوعي",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4060
+        }
+    ],
+    "mode": "dry-run",
+    "isolated": false,
+    "completed_at": "2026-11-29T11:21:54+00:00"
+}

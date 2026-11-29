@@ -1,0 +1,314 @@
+/* ==========================================================================
+   MEUC admin panel theme (v3) — loaded last by resources/views/admin/layout/app.blade.php
+   Brings the Stisla/Bootstrap 4 panel onto the public site's design system:
+   navy #0E2D52 · gold #E0B04B · cool slate neutrals · DIN Next LT Arabic
+   (Regular 400 text, Bold 700 headings, Heavy 800 page titles; commercial font,
+   a web-font licence is needed before publishing).
+   Visual overrides only: no markup, class, id or script behaviour changes.
+
+   Build: Mix copies this file unchanged to public/css/app.css (no PostCSS
+   plugins are configured). Without node_modules, copy it by hand:
+       cp resources/css/app.css public/css/app.css
+   ========================================================================== */
+
+@font-face { font-family: 'DIN Next LT Arabic'; font-style: normal; font-weight: 400; font-display: swap; src: url('../meuc-design/fonts/din-next-lt-arabic-400.woff2') format('woff2'); ascent-override: 95%; descent-override: 35%; line-gap-override: 0%; } /* Regular */
+@font-face { font-family: 'DIN Next LT Arabic'; font-style: normal; font-weight: 700; font-display: swap; src: url('../meuc-design/fonts/din-next-lt-arabic-700.woff2') format('woff2'); ascent-override: 95%; descent-override: 35%; line-gap-override: 0%; } /* Bold */
+@font-face { font-family: 'DIN Next LT Arabic'; font-style: normal; font-weight: 800; font-display: swap; src: url('../meuc-design/fonts/din-next-lt-arabic-800.woff2') format('woff2'); ascent-override: 95%; descent-override: 35%; line-gap-override: 0%; } /* Heavy */
+
+:root {
+    /* Fallbacks only: the admin layout prints the same names computed by App\Support\ThemePalette
+       from Settings → colours, so the panel follows the colours chosen there. */
+    --adm-ink: #1c3247;
+    --adm-ink-900: #142332;
+    --adm-ink-700: #2c567e;
+    --adm-ink-500: #3f709f;
+    --adm-gold: #936726;
+    --adm-light-gold: #c88d33;
+    --adm-light-gold-hover: #d29d4d;
+    --adm-on-accent: #142332;
+    --adm-blue-tint: #e9f0f6;
+    --adm-blue-tint-strong: #dae6f1;
+    --adm-blue-line: #c9d9e8;
+    --adm-paper: #f3f6f9;
+    --adm-rule: #dae2e9;
+    --adm-zebra: #f8fafb;
+    --adm-field: #85919c;
+    --adm-placeholder: #697581;
+    --adm-muted: #626e7a;
+    --adm-text: #35424f;
+    --adm-ink-900-rgb: 20 35 50;
+    --adm-ink-700-rgb: 44 86 126;
+    --adm-accent-rgb: 200 141 51;
+    --adm-danger: #b42318;
+    --adm-success: #1f7a4d;
+    --adm-r: 6px;
+    --adm-r-lg: 10px;
+    --adm-ring: 0 0 0 3px rgb(var(--adm-ink-700-rgb) / .22);
+    --adm-font: 'DIN Next LT Arabic', Tahoma, 'Segoe UI', 'Geeza Pro', Arial, sans-serif;
+}
+
+/* ----- Base & type ------------------------------------------------------ */
+body,
+body .tooltip, body .popover, body .iziToast, body .select2-container, body .dropdown-menu, body .modal {
+    font-family: var(--adm-font) !important;
+}
+body { background-color: var(--adm-paper); color: var(--adm-text); font-size: 15px; }
+/* Broad element rules skip the slider studio, which styles its own headings, links and labels.
+   :where() keeps them at ID + element weight so .btn colours still win on <a class="btn">. */
+#app :where(h1, h2, h3, h4, h5, h6):where(:not(.slider-studio *)) { font-family: var(--adm-font); color: var(--adm-ink); letter-spacing: 0; }
+#app a:where(:not(.slider-studio *)) { color: var(--adm-ink-700); }
+#app a:where(:not(.slider-studio *)):hover { color: var(--adm-ink); }
+/* Slider studio: same typeface and palette through its own variables. */
+#app .slider-studio { font-family: var(--adm-font); --studio-ink: var(--adm-ink); --studio-gold: var(--adm-gold); }
+#app .text-primary { color: var(--adm-ink-700) !important; }
+#app .text-muted { color: var(--adm-muted) !important; }
+#app .text-danger { color: var(--adm-danger) !important; }
+#app .text-success { color: var(--adm-success) !important; }
+#app :focus-visible { outline: 3px solid var(--adm-ink-700); outline-offset: 2px; }
+::selection { background: rgb(var(--adm-accent-rgb) / .35); }
+
+/* ----- Top bar & page header ------------------------------------------- */
+#app .navbar-bg { background-color: var(--adm-ink); height: 115px; box-shadow: inset 0 -3px 0 var(--adm-light-gold); }
+#app .main-navbar .nav-link, #app .main-navbar .nav-link-lg { color: #fff; }
+#app .main-navbar .nav-link:hover { color: var(--adm-light-gold); }
+#app .main-navbar .dropdown-toggle .d-lg-inline-block { font-weight: 400; }
+#app .main-navbar .rounded-circle { box-shadow: 0 0 0 2px rgba(255, 255, 255, .5); }
+#app .section .section-header {
+    border-radius: var(--adm-r-lg); border: 1px solid var(--adm-rule);
+    box-shadow: 0 1px 2px rgb(var(--adm-ink-900-rgb) / .06); padding: 18px 22px;
+    border-block-start: 3px solid var(--adm-ink);
+}
+#app .section .section-header h1 { font-size: 23px; font-weight: 800; color: var(--adm-ink); }
+
+/* ----- Sidebar ---------------------------------------------------------- */
+#app .main-sidebar, #app .main-sidebar #sidebar-wrapper { background-color: #fff; }
+#app .main-sidebar { box-shadow: -1px 0 0 var(--adm-rule); }
+#app .main-sidebar .sidebar-brand { border-block-end: 1px solid var(--adm-rule); }
+#app .main-sidebar .sidebar-brand a { color: var(--adm-ink); font-weight: 700; font-size: 17px; }
+#app .main-sidebar .sidebar-menu li a { color: var(--adm-text); font-weight: 400; border-radius: var(--adm-r); margin-inline: 8px; }
+#app .main-sidebar .sidebar-menu li a i { color: var(--adm-muted); }
+#app .main-sidebar .sidebar-menu li a:hover { background-color: var(--adm-blue-tint); color: var(--adm-ink); }
+#app .main-sidebar .sidebar-menu li a:hover i { color: var(--adm-ink-700); }
+#app .main-sidebar .sidebar-menu li.active > a {
+    color: var(--adm-ink); font-weight: 700; background-color: var(--adm-blue-tint);
+    box-shadow: inset -3px 0 0 var(--adm-light-gold);
+}
+#app .main-sidebar .sidebar-menu li.active > a i { color: var(--adm-ink); }
+#app .main-sidebar .sidebar-menu li.active ul.dropdown-menu { background-color: transparent; }
+#app .main-sidebar .sidebar-menu li ul.dropdown-menu li.active > a { color: var(--adm-ink); font-weight: 700; background-color: transparent; box-shadow: none; }
+#app .main-sidebar .sidebar-menu li ul.dropdown-menu li a { color: var(--adm-muted); }
+#app .main-sidebar .sidebar-menu li ul.dropdown-menu li a:hover { color: var(--adm-ink); background-color: var(--adm-blue-tint); }
+
+/* ----- Cards ------------------------------------------------------------ */
+#app .card {
+    border: 1px solid var(--adm-rule); border-radius: var(--adm-r-lg);
+    box-shadow: 0 1px 2px rgb(var(--adm-ink-900-rgb) / .05);
+}
+#app .card .card-header { border-block-end: 1px solid var(--adm-rule); }
+#app .card .card-header h4 { color: var(--adm-ink); font-weight: 700; }
+#app .card.card-primary { border-top: 3px solid var(--adm-ink); }
+#app .card.card-statistic-1 .card-icon { border-radius: var(--adm-r); box-shadow: none; }
+#app .card.card-statistic-1 .card-header { border-block-end: 0; }
+#app .card.card-statistic-1 .card-header h4 { color: var(--adm-muted); font-weight: 700; }
+#app .card.card-statistic-1 .card-body { color: var(--adm-ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+/* Dashboard tiles: one family of navy/gold tones instead of the Stisla rainbow. */
+#app .card-statistic-1 .card-icon.bg-primary { background-color: var(--adm-ink) !important; }
+#app .card-statistic-1 .card-icon.bg-danger { background-color: var(--adm-ink-700) !important; }
+#app .card-statistic-1 .card-icon.bg-success { background-color: #2f6b5c !important; }
+#app .card-statistic-1 .card-icon.bg-info { background-color: var(--adm-ink-500) !important; }
+#app .card-statistic-1 .card-icon.bg-warning { background-color: var(--adm-light-gold) !important; }
+#app .card-statistic-1 .card-icon.bg-warning i { color: var(--adm-on-accent) !important; }
+#app .sec-title { background: var(--adm-paper); color: var(--adm-ink); border-inline-start: 3px solid var(--adm-light-gold); border-radius: var(--adm-r); }
+
+/* ----- Buttons ---------------------------------------------------------- */
+#app .btn {
+    font-family: var(--adm-font); font-weight: 700; font-size: 14px; letter-spacing: 0;
+    border-radius: var(--adm-r); line-height: 1.5; padding: 9px 18px; box-shadow: none !important;
+    transition: background-color .15s, border-color .15s, color .15s, transform .1s;
+}
+#app .btn:active { transform: translateY(1px); }
+#app .btn:disabled, #app .btn.disabled { opacity: .55; cursor: not-allowed; }
+#app .btn-sm { font-size: 13px; padding: 5px 12px; }
+#app .btn-lg { font-size: 16px; padding: 12px 26px; }
+#app .btn-primary, #app .btn-primary.disabled { background-color: var(--adm-ink); border-color: var(--adm-ink); color: #fff; }
+#app .btn-primary:hover, #app .btn-primary:focus, #app .btn-primary:active,
+#app .btn-primary.disabled:hover, #app .btn-primary:focus:active { background-color: var(--adm-ink-700) !important; border-color: var(--adm-ink-700) !important; color: #fff; }
+#app .btn-danger, #app .btn-danger.disabled { background-color: #fff; border-color: #e6b4af; color: var(--adm-danger); }
+#app .btn-danger:hover, #app .btn-danger:focus, #app .btn-danger:active { background-color: var(--adm-danger) !important; border-color: var(--adm-danger) !important; color: #fff !important; }
+#app .btn-success, #app .btn-success.disabled { background-color: var(--adm-success); border-color: var(--adm-success); color: #fff; }
+#app .btn-success:hover, #app .btn-success:focus, #app .btn-success:active { background-color: #17603c !important; border-color: #17603c !important; }
+#app .btn-info, #app .btn-info.disabled { background-color: var(--adm-blue-tint); border-color: var(--adm-blue-line); color: var(--adm-ink); }
+#app .btn-info:hover, #app .btn-info:focus, #app .btn-info:active { background-color: var(--adm-blue-tint-strong) !important; border-color: var(--adm-ink-700) !important; color: var(--adm-ink) !important; }
+#app .btn-warning, #app .btn-warning.disabled { background-color: var(--adm-light-gold); border-color: var(--adm-light-gold); color: var(--adm-on-accent); }
+#app .btn-warning:hover, #app .btn-warning:focus, #app .btn-warning:active { background-color: var(--adm-light-gold-hover) !important; border-color: var(--adm-light-gold-hover) !important; color: var(--adm-on-accent) !important; }
+#app .btn-secondary, #app .btn-light { background-color: #fff; border-color: var(--adm-rule); color: var(--adm-ink); }
+#app .btn-secondary:hover, #app .btn-light:hover { background-color: var(--adm-blue-tint) !important; border-color: var(--adm-ink-700) !important; color: var(--adm-ink) !important; }
+#app .btn i { font-size: .9em; }
+
+/* ----- Forms ------------------------------------------------------------ */
+#app :where(.form-group > label, .form-label, label):where(:not(.slider-studio *)) {
+    color: var(--adm-ink); font-weight: 700; font-size: 14px; letter-spacing: 0; margin-block-end: 7px;
+}
+#app .form-control, #app .custom-select, #app .input-group-text, #app .custom-file-label {
+    background-color: #fff; border: 1px solid var(--adm-field); border-radius: var(--adm-r);
+    color: var(--adm-ink); font-family: var(--adm-font); box-shadow: none;
+    transition: border-color .15s, box-shadow .15s;
+}
+/* dist/css/custom.css pins field borders to #d7d7d7 with !important; restore a 3:1 boundary. */
+#app .form-control, #app .custom-select, #app .custom-file-label, #app .note-editor.note-frame { border-color: var(--adm-field) !important; }
+#app .input-group-text { background-color: var(--adm-paper); color: var(--adm-muted); }
+#app select.form-control:not([size]):not([multiple]),
+#app .form-control:not(.form-control-sm):not(.form-control-lg) { font-size: 15px; height: 44px; padding: 9px 14px; }
+#app textarea.form-control { height: auto !important; min-height: 96px; line-height: 1.7; }
+#app .form-control::placeholder { color: var(--adm-placeholder); opacity: 1; }
+#app .form-control:hover, #app .custom-select:hover { border-color: var(--adm-ink-700) !important; }
+#app .form-control:focus, #app .custom-select:focus, #app .custom-file-input:focus + .custom-file-label {
+    background-color: #fff; border-color: var(--adm-ink) !important; box-shadow: var(--adm-ring); outline: 0;
+}
+#app .form-control:disabled, #app .form-control[readonly] { background-color: var(--adm-paper); border-color: var(--adm-rule) !important; color: var(--adm-muted); }
+#app .form-control.is-invalid, #app .was-validated .form-control:invalid { border-color: var(--adm-danger) !important; background-color: #fdf1f0; }
+#app .invalid-feedback { color: var(--adm-danger); font-weight: 400; }
+#app input[type=file].form-control, #app input[type=file] { height: auto !important; padding: 8px; font-size: 14px; }
+#app input[type=file]::file-selector-button {
+    font-family: var(--adm-font); font-weight: 700; color: var(--adm-ink);
+    background: var(--adm-blue-tint); border: 1px solid var(--adm-blue-line); border-radius: var(--adm-r);
+    padding: 6px 14px; margin-inline-end: 12px; cursor: pointer;
+}
+#app input[type=file]::file-selector-button:hover { background: var(--adm-blue-tint-strong); }
+#app .custom-control-input:checked ~ .custom-control-label::before,
+#app .custom-switch-input:checked ~ .custom-switch-indicator,
+#app .selectgroup-input:checked + .selectgroup-button { background-color: var(--adm-ink) !important; border-color: var(--adm-ink); }
+/* bootstrap4-toggle switches */
+#app .toggle.btn-primary, #app .toggle .toggle-on.btn-primary { background-color: var(--adm-ink) !important; border-color: var(--adm-ink) !important; }
+#app .toggle .toggle-handle { background: #fff; border-color: var(--adm-rule); }
+
+/* select2 (single, multiple and the dropdown it appends to <body>) */
+body .select2-container--default .select2-selection--single,
+body .select2-container--default .select2-selection--multiple {
+    min-height: 44px; border: 1px solid var(--adm-field) !important; border-radius: var(--adm-r) !important; background: #fff;
+}
+body .select2-container--default .select2-selection--single .select2-selection__rendered { line-height: 42px; color: var(--adm-ink); padding-inline: 14px; }
+body .select2-container--default .select2-selection--single .select2-selection__arrow { height: 42px; }
+body .select2-container--default.select2-container--focus .select2-selection--multiple,
+body .select2-container--default.select2-container--open .select2-selection--single { border-color: var(--adm-ink) !important; box-shadow: var(--adm-ring); }
+body .select2-container--default .select2-results__option--highlighted[aria-selected] { background-color: var(--adm-ink) !important; color: #fff; }
+body .select2-container--default .select2-selection--multiple .select2-selection__choice { background: var(--adm-blue-tint); border: 1px solid var(--adm-blue-line); color: var(--adm-ink); border-radius: 4px; }
+body .select2-dropdown { border-color: var(--adm-rule); border-radius: var(--adm-r); box-shadow: 0 12px 28px -14px rgb(var(--adm-ink-900-rgb) / .3); }
+
+/* ----- Tables (plain Bootstrap and DataTables) -------------------------- */
+#app .table { color: var(--adm-text); border-collapse: separate; border-spacing: 0; }
+#app .table thead th {
+    background-color: var(--adm-paper) !important; color: var(--adm-ink) !important;
+    font-size: 13px; font-weight: 700; letter-spacing: 0; text-transform: none; white-space: nowrap;
+    border-block-end: 2px solid var(--adm-ink) !important; padding-block: 13px !important;
+}
+#app .table.table-bordered, #app .table.table-bordered td, #app .table.table-bordered th { border-color: var(--adm-rule) !important; }
+#app table tr td { border-bottom: 1px solid var(--adm-rule) !important; vertical-align: middle !important; font-size: 14px; }
+#app .table:not(.table-sm):not(.table-md):not(.dataTable) td,
+#app .table:not(.table-sm):not(.table-md):not(.dataTable) th { padding-inline: 18px; height: 56px; }
+#app table.dataTable td { padding: 12px 16px; }
+#app .table tbody tr:nth-child(even) { background-color: var(--adm-zebra); }
+#app .table tbody tr:hover { background-color: var(--adm-blue-tint); }
+#app .table td:first-child { color: var(--adm-muted); font-variant-numeric: tabular-nums; }
+#app .table img { border-radius: var(--adm-r); }
+#app .table-responsive { border-radius: var(--adm-r-lg); }
+#app .table .btn-sm + .btn-sm { margin-inline-start: 4px; }
+/* DataTables controls */
+#app .dataTables_wrapper .dataTables_length select,
+#app .dataTables_wrapper .dataTables_filter input {
+    height: 40px; border: 1px solid var(--adm-field); border-radius: var(--adm-r); padding: 6px 12px; background: #fff; color: var(--adm-ink);
+}
+#app .dataTables_wrapper .dataTables_filter input:focus, #app .dataTables_wrapper .dataTables_length select:focus { border-color: var(--adm-ink); box-shadow: var(--adm-ring); outline: 0; }
+#app .dataTables_wrapper .dataTables_filter input { min-width: 220px; margin-inline-start: 8px; }
+#app .dataTables_wrapper .dataTables_info { color: var(--adm-muted); font-size: 14px; }
+#app table.dataTable thead .sorting::before, #app table.dataTable thead .sorting::after,
+#app table.dataTable thead .sorting_asc::before, #app table.dataTable thead .sorting_desc::after { opacity: .25; }
+#app table.dataTable thead .sorting_asc::after, #app table.dataTable thead .sorting_desc::before { opacity: .9; color: var(--adm-ink); }
+
+/* ----- Pagination, tabs, badges, alerts --------------------------------- */
+#app .page-item .page-link {
+    min-width: 40px; height: 40px; display: grid; place-content: center; margin: 0 3px;
+    color: var(--adm-ink); background: #fff; border: 1px solid var(--adm-rule); border-radius: var(--adm-r); font-weight: 400;
+}
+#app .page-item .page-link:hover { background: var(--adm-blue-tint); border-color: var(--adm-ink-700); color: var(--adm-ink-700); }
+#app .page-item.active .page-link { background-color: var(--adm-ink); border-color: var(--adm-ink); color: #fff; font-weight: 700; box-shadow: inset 0 -3px 0 var(--adm-light-gold); }
+#app .page-item.disabled .page-link { background: var(--adm-paper); color: #8b96a4; opacity: 1; }
+#app .nav-pills .nav-item .nav-link { color: var(--adm-ink); border-radius: var(--adm-r); font-weight: 700; }
+#app .nav-pills .nav-item .nav-link:hover { background-color: var(--adm-blue-tint); }
+#app .nav-pills .nav-item .nav-link.active, #app .nav-pills .nav-link.active { background-color: var(--adm-ink) !important; color: #fff !important; box-shadow: none; }
+#app .nav-tabs .nav-item .nav-link { color: var(--adm-muted); font-weight: 700; }
+#app .nav-tabs .nav-item .nav-link.active { color: var(--adm-ink); border-block-end: 3px solid var(--adm-light-gold); }
+#app .badge { border-radius: 4px; font-weight: 700; letter-spacing: 0; padding: 4px 9px; }
+#app .badge-primary, #app .bg-primary { background-color: var(--adm-ink) !important; }
+#app .badge-success { background-color: var(--adm-success); }
+#app .badge-danger { background-color: var(--adm-danger); }
+#app .badge-warning { background-color: var(--adm-light-gold); color: var(--adm-on-accent); }
+#app .badge-info, #app .bg-info { background-color: var(--adm-ink-500) !important; }
+#app .alert { border-radius: var(--adm-r); border: 1px solid transparent; border-inline-start-width: 4px; }
+#app .alert.alert-primary { background-color: var(--adm-blue-tint); color: var(--adm-ink); border-color: var(--adm-blue-line); border-inline-start-color: var(--adm-ink); }
+#app .alert.alert-success { background-color: #eef8f2; color: var(--adm-success); border-color: #c4e6d3; border-inline-start-color: var(--adm-success); }
+#app .alert.alert-danger { background-color: #fdf1f0; color: var(--adm-danger); border-color: #f3c7c3; border-inline-start-color: var(--adm-danger); }
+#app .alert.alert-warning { background-color: var(--adm-paper); color: var(--adm-gold); border-color: rgb(var(--adm-accent-rgb) / .4); border-inline-start-color: var(--adm-light-gold); }
+body .dropdown-menu { border: 1px solid var(--adm-rule); border-radius: var(--adm-r); box-shadow: 0 12px 28px -14px rgb(var(--adm-ink-900-rgb) / .3); }
+/* The sidebar reuses .dropdown-menu for its nested lists: keep those flat. */
+#app .main-sidebar .sidebar-menu .dropdown-menu { border: 0; border-radius: 0; box-shadow: none; }
+body .dropdown-item { font-weight: 400; }
+body .dropdown-item:hover, body .dropdown-item:focus { background-color: var(--adm-blue-tint); color: var(--adm-ink); }
+body .modal-content { border-radius: var(--adm-r-lg); border: 0; }
+body .modal-header { border-block-end: 1px solid var(--adm-rule); }
+
+/* ----- Login / password pages (no #app wrapper) ------------------------ */
+body .login-register .card, body .section .card.card-primary { border-radius: var(--adm-r-lg); }
+
+@media (prefers-reduced-motion: reduce) {
+    #app *, #app *::before, #app *::after { transition: none !important; }
+}
+
+/* Content management: complete forms on both phone and desktop. */
+#app .meuc-content-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+#app .meuc-content-tabs a{padding:9px 14px;border:1px solid var(--adm-rule);border-radius:8px;background:white;color:var(--adm-ink);font-size:13px}
+#app .meuc-content-tabs a.active{background:var(--adm-ink);color:white}
+#app .meuc-content-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:24px}
+#app .meuc-content-summary>div{padding:22px;background:white;border:1px solid var(--adm-rule);border-radius:12px}
+#app .meuc-content-summary strong{display:block;font-size:30px;color:var(--adm-ink)}
+#app .meuc-control-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+#app .meuc-control-card{display:block;position:relative;padding:24px;background:#fff;border:1px solid var(--adm-rule);border-radius:12px;color:var(--adm-ink);min-width:0}
+#app .meuc-control-card>i{font-size:24px;color:var(--adm-gold);margin-bottom:18px}
+#app .meuc-control-card h2{font-size:18px;line-height:1.8;margin:0 0 12px}
+#app .meuc-control-card p{color:var(--adm-muted);margin:0;line-height:1.9;font-size:13px}
+#app .meuc-control-count{float:left;background:var(--adm-blue-tint);padding:4px 12px;border-radius:8px}
+#app .meuc-content-shortcuts,#app .meuc-resource-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+#app .meuc-resource-actions{min-width:140px} #app .meuc-resource-table td:first-child{min-width:240px}
+#app .meuc-layout-row,#app .meuc-copy-card,#app .meuc-binding-row,#app .meuc-fee-row{border:1px solid var(--adm-rule);border-radius:10px;padding:20px;margin-bottom:16px;min-width:0}
+#app .meuc-layout-row-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+#app .meuc-order-buttons{display:flex;gap:8px;flex-shrink:0} #app .meuc-order-buttons button{min-width:44px;min-height:44px;font-size:20px}
+#app .meuc-checkbox{display:flex;align-items:flex-start;gap:9px;line-height:1.9} #app .meuc-checkbox input[type=checkbox]{width:18px;height:18px;margin-top:4px;flex-shrink:0}
+#app .meuc-edit-image{display:block;max-width:100%;max-height:240px;object-fit:contain;border-radius:8px;margin-bottom:14px}
+#app .meuc-fee-row label{display:block}
+#app .meuc-feedback-message{white-space:pre-wrap;border-inline-start:3px solid var(--adm-gold);padding:16px;background:var(--adm-paper);overflow-wrap:anywhere}
+#app .meuc-feedback-answers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+#app .meuc-feedback-answers>div{border:1px solid var(--adm-rule);padding:12px;border-radius:8px}
+#app .note-editor{max-width:100%;min-width:0} #app .note-editable{overflow-wrap:anywhere;line-height:1.9} #app .note-editable img{max-width:100%}
+#app .note-editor .note-toolbar{white-space:normal;position:static!important} #app .note-editor .note-editable table{max-width:100%}
+#app .meuc-layout-list{min-width:0} #app .section .card-body{min-width:0}
+body .note-modal .modal-dialog{max-width:min(90vw,600px)}
+@media(max-width:600px){#app .meuc-content-summary{grid-template-columns:1fr}#app .meuc-layout-row,#app .meuc-fee-row{padding:14px}#app .meuc-content-tabs a{flex:1 1 40%;text-align:center}#app .meuc-content-shortcuts>.btn{white-space:normal}#app .note-toolbar .note-btn-group{margin-right:0}}
+#app a.meuc-control-card,#app .meuc-content-tabs a{text-decoration:none}
+#app a.meuc-control-card:hover{border-color:var(--adm-gold);box-shadow:0 8px 20px -15px var(--adm-ink)}
+#app .note-editable{overflow:auto}
+#app .note-editable table td,#app .note-editable table th{min-width:110px;word-break:normal;overflow-wrap:normal}
+
+/* Editorial review and immutable before/after content. */
+#app .meuc-audit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;min-width:0}
+#app .meuc-audit-grid>*{min-width:0}#app .meuc-audit-value{border:1px solid var(--adm-rule);padding:18px;border-radius:8px;min-width:0}
+#app .meuc-audit-value pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:500px;overflow:auto;background:var(--adm-paper);padding:12px}
+#app .meuc-audit-text,#app .meuc-change-reason{white-space:pre-wrap;overflow-wrap:anywhere}
+#app .meuc-audit-rich{overflow:auto;max-height:700px;line-height:1.9;overflow-wrap:anywhere}#app .meuc-audit-rich img{max-width:100%;height:auto}#app .meuc-audit-rich table{min-width:400px;max-width:100%}
+#app .meuc-audit-file{display:flex;flex-direction:column;gap:10px;margin-bottom:24px;overflow-wrap:anywhere}#app .meuc-audit-file img{width:auto;max-width:100%;max-height:320px;object-fit:contain;align-self:start}#app .meuc-audit-file small{font-size:11px;overflow-wrap:anywhere}
+#app .meuc-content-summary>a{padding:20px;border:1px solid var(--adm-rule);border-radius:10px;background:white;color:var(--adm-ink);text-decoration:none}
+@media(max-width:800px){#app .meuc-audit-grid{grid-template-columns:minmax(0,1fr)}#app .meuc-audit-value{padding:12px}}
+@media(max-width:600px){.main-navbar .meuc-editorial-alert{font-size:10px;padding:5px}.main-navbar .navbar-nav>.nav-link{padding-left:4px;padding-right:4px}}
+#app .main-navbar .navbar-right>.nav-link{display:flex;align-items:center;padding:0 4px;margin:0}
+#app .main-navbar .navbar-right>.nav-link>a.btn{white-space:nowrap;font-size:11px;line-height:18px;padding:5px 8px}
+#app .main-navbar a.meuc-editorial-alert{color:#fff!important;white-space:nowrap}
+@media(max-width:600px){#app .main-navbar .navbar-right>.nav-link>a.btn{font-size:10px;line-height:18px;padding:4px 6px}#app .main-navbar .navbar-right>.nav-link{padding:0 3px}}

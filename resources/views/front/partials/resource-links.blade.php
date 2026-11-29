@@ -1,0 +1,4 @@
+<div class="meuc-resource-grid">
+@foreach($links_data as $link)<a class="meuc-resource" href="{{ route('page_detail',$link->id) }}">@if($link->page_icon && is_file(public_path('uploads/'.$link->page_icon)))<img src="{{ asset('uploads/'.$link->page_icon) }}" alt="" width="40" height="40">@else<i class="fas fa-link" aria-hidden="true"></i>@endif<span>{{ $link->navigation_label ?: ($isEnglish ? ($link->page_title_en ?: $link->page_title) : $link->page_title) }}</span></a>@endforeach
+@foreach($upload_center_data as $file)<a class="meuc-resource" href="{{ asset('uploads/'.$file->file_upload) }}" target="_blank" rel="noopener">@if($file->file_icon && is_file(public_path('uploads/'.$file->file_icon)))<img src="{{ asset('uploads/'.$file->file_icon) }}" alt="" width="40" height="40">@else<i class="fas fa-file-download" aria-hidden="true"></i>@endif<span>{{ $isEnglish ? ($file->file_title_en ?: $file->file_title) : $file->file_title }}</span></a>@endforeach
+</div>

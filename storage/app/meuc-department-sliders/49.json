@@ -1,0 +1,46 @@
+{
+    "settings": {
+        "enabled": true,
+        "autoplay": true,
+        "pause_on_hover": true,
+        "include_news": false,
+        "interval": 4,
+        "transition_ms": 1200,
+        "effect": "fade",
+        "mouse_effect": false,
+        "mouse_strength": 18,
+        "ken_burns": true,
+        "glyphs": true,
+        "show_controls": true,
+        "show_pagination": true,
+        "height": 560,
+        "mobile_height": 600
+    },
+    "slides": [
+        {
+            "id": "department-intro",
+            "enabled": true,
+            "image": "uploads/meuc-dept-slide-49-2e91af7404af8ec6ef98d259f359af4e.jpg",
+            "position": "start",
+            "vertical": "center",
+            "title_size": "medium",
+            "overlay": "68",
+            "focal_x": "50",
+            "focal_y": "50",
+            "mobile_focal_x": "50",
+            "mobile_focal_y": "50",
+            "eyebrow_ar": "تشكيلات الكلية",
+            "eyebrow_en": "COLLEGE ADMINISTRATION",
+            "title_ar": "وحدة العمل التطوعي",
+            "title_en": "Volunteering Unit",
+            "description_ar": "",
+            "description_en": "",
+            "button_ar": "تعرّف على القسم",
+            "button_en": "About the department",
+            "button_url": "#department-overview",
+            "secondary_ar": "",
+            "secondary_en": "",
+            "secondary_url": ""
+        }
+    ]
+}

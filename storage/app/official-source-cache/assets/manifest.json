@@ -1,0 +1,1066 @@
+[
+  {
+    "url": "https://academic.meuc.edu.iq/media/1089?signature=d5c23e20ee54ddad64e62a07fb72c803fe34dc8218faf4e7d3fc3da3a0f520d5",
+    "file": "617ff329162b74af8b83d84e.png",
+    "sha256": "683938fd3a956f8c042b22b6dece6f6854f145f7c46805bbd8c23989cee29590",
+    "bytes": 75970,
+    "format": "png",
+    "fetched_at": "2026-11-26T12:56:17.562064+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1100?signature=998b01866ba3c9cb4cf8e9567c1c64dca60f9d619e29c1843b21706a631b19ea",
+    "file": "57255b2cbf3b74048a67bc37.jpg",
+    "sha256": "aad257463bc789024677a1f4e9fe1104b2c9d5ad12b64a5ada6e1c02947bd32c",
+    "bytes": 88084,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:17.456424+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1101?signature=4df1e0de45ced9f0fb413d313235857c6f7b3ff5691b7088042fda5fd94dc946",
+    "file": "ca30d75760fad4429a8a2f69.jpg",
+    "sha256": "919da9b67ed230378166e1c499110e9251c6889018f69d6cd62af85e1af42841",
+    "bytes": 1623604,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:17.768343+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1104?signature=5aefd0e1e681539447feaa622583ad4dc2566c7c5de92635da5c294be573a89b",
+    "file": "58125824f5672b150be2a582.jpg",
+    "sha256": "b88b670c719c625bef591725fdf33d9c73019e1ab869400f7bd375cc635723c4",
+    "bytes": 269196,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:17.879251+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1115?signature=4f40895d455bfb98322f8b3dd938996387307391de6cdb3d83d985944aeea9b4",
+    "file": "0cc9cdb9d47a8ecf1899717d.jpg",
+    "sha256": "7da87654077840040fb9193caed608bf893cfe58a18b5dbe818687f99ef48725",
+    "bytes": 1589648,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:18.412165+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1120?signature=ecc699df0368abeda1a627b931953598fce8f64e9b516840da3c318a5ae48334",
+    "file": "e0c322a38f4698e13c27bbd5.jpg",
+    "sha256": "6081a33ffd2e4ded77efa24b2e5093c4741d1c770570d776e0e6219f8892bcef",
+    "bytes": 52863,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:18.288122+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1142?signature=e8d115782634bdc15316b62a4a73cc5f1a2f08dfe51d8220dd6a5f809bd390fb",
+    "file": "2728a5f42cf44e68368d7ab3.jpg",
+    "sha256": "c569cb21ba13a0984eec58adaa3e9d985c320930faded7ab330b9ab6fa817a99",
+    "bytes": 698079,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:18.458830+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1143?signature=bab84108fbf82d5925d8fbce4dabcfc50437e0a7785e913fa4718904cb8770bc",
+    "file": "0cead252b1772b16169b402b.jpg",
+    "sha256": "385d46eec839219c84c0153193a0763fc2593b986b5c24bad8ef5b2a6843d98d",
+    "bytes": 7232,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:18.591661+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1145?signature=0f7a541b14da8df48a4c47eb8f351bf18f7799d683ffd9673c3e27f7dd86c880",
+    "file": "8fd56630066033be70f04a4d.jpg",
+    "sha256": "b433deddb65e3fe54cd6407b989a895fbf53e506fa5a3ef4174412e16b531853",
+    "bytes": 39778,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:18.735185+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1152?signature=2f95b9bf8c27e64e3b5306b1d011c13299db82ff57136da8a51073dbb74732a4",
+    "file": "60b7a23842aa0e2c72245e44.jpg",
+    "sha256": "92cf86f51d599c74d661ee9266684eaad9e42e20a0d19320f2b5cfe68cdee63e",
+    "bytes": 46572,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:18.901789+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1155?signature=231860c0c4503f0f08158231a7480be80d09c324b975b608d31123d9fa7c3653",
+    "file": "696493315dc122440aa1d640.jpg",
+    "sha256": "68b49f5ea92e0bd73e9197b8f9b530079f44e369b18ca0884878393551df4f03",
+    "bytes": 49072,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:18.912046+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1157?signature=f138de79eda271d51c717eb2d8695d013e449c2c781355fceb10aeb57648bf21",
+    "file": "b92aa2ef618df5e8e5989d69.jpg",
+    "sha256": "9a97396cff9b7321c2a239838b7e5f0f7c9e14d2341e52bc8fa1e90b99d7fec9",
+    "bytes": 50071,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:19.059037+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1159?signature=f3f9431cb58264a71858b0a4a51eeb68649430481a7f4b8f1b8d5ee46dc320c1",
+    "file": "b8c7e75fcad4736a16dce66e.jpg",
+    "sha256": "b69503c535296e546ad9fcfd14164a6b88a35a1b89564878175daec6a2b6023e",
+    "bytes": 58429,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:19.247444+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1161?signature=c2d2c086d97ed831a4a9cff886f30e2273c71f603f657e1cb61928a14fbaa51e",
+    "file": "28803bbba07db57bf6ec4fa5.jpg",
+    "sha256": "be82b40120a11a2cc1127e3f54a8f1f2ea03a6422783251764d314bff856cee7",
+    "bytes": 53131,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:19.225838+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1162?signature=040bc92c1a35d1c957b6a21e3937494ea90fff2737235d77cb585a8aa8001da7",
+    "file": "723e5b72637727cd28725f4e.jpg",
+    "sha256": "3c51713289a7d56102d452caf3fa55652f86c400340b1e7c7edc45ca59988d7c",
+    "bytes": 57012,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:19.405561+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1169?signature=513a0f47fa2e486ff2d1461b99bf4f687431c2b17abd5b282c60c01dbe5294fc",
+    "file": "c979d91e3c07752d1d70a708.jpg",
+    "sha256": "da012aa61ec9300ece29a71319b6b7479079db366fd84e6fe51fdf0ad326e9fa",
+    "bytes": 1264276,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:20.034219+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1195?signature=c862d38e2dfd362b2fcf8979a104b6b74353d0471a32cedbfad5baf86ebd9c69",
+    "file": "886fc99af192d3e97e850c59.jpg",
+    "sha256": "20e41db55f73c24bc9db91e767f8268c89aba3540c4429786a0517de775df6db",
+    "bytes": 15176,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:19.639720+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1199?signature=beca52824022c503bf94358ac0edcddfceb828937361c769843da8898d017754",
+    "file": "ac8d07c9778b9d1b6bed5b3d.jpg",
+    "sha256": "fdc0f4ffe26fb86be0ca9451e791c5e7313e4bb256a1d51f9b7927ba66b53421",
+    "bytes": 50159,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:19.843081+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1203?signature=147a5610b4da56cf82d2509fe411006f78181029213e33309a8c525f7608d12e",
+    "file": "cf4c7f8c940f8f58cc9404f7.jpg",
+    "sha256": "bd232493cf421f1a953c4fd56712ca7f7957adb6b8101efd178101d3c6717824",
+    "bytes": 592544,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:20.172245+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1211?signature=d546d8a7b0deab5e2ddf758e87e0e1234ed3e5b3d397b2b13787a858336f5065",
+    "file": "d888ddd8b670d4a720e2ad6a.jpg",
+    "sha256": "caaf6ed9b9ae005b08c821c6cb0e5366e61f2f6a2de6dc62d63abcc2af9b640e",
+    "bytes": 38075,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:20.202836+00:00"
+  },
+  {
+    "url": "https://academic.meuc.edu.iq/media/1217?signature=b522905847822b4aa95c049acd6ea715e2e08a0a15a00a04357a7ab0b83c5efb",
+    "file": "ee744fe66591f7c91656f961.jpg",
+    "sha256": "afbc19c222586750a94a1c40f8766623de98911648ef73b6b580e89932ba8aaf",
+    "bytes": 41673,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:20.357893+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/2_تكريم_الطالب_عبدالباري_ثامر_جمعة_1738526403.jpg",
+    "file": "2332ffcecd2c91e6877a5d90.jpg",
+    "sha256": "47d2460452c29b3494a14bd554479daad8701592d0d05500bc8a315e0dbade15",
+    "bytes": 856403,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:21.364586+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677932100_1790679017.jpg",
+    "file": "28ca0ef30c5d4524529fcfe3.jpg",
+    "sha256": "f2c873cb530ef6792d352338ae6852360fc9aea44792181d052823954fa7f8aa",
+    "bytes": 101660,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:20.819743+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677934379_1790679008.jpg",
+    "file": "9944f8ef31be7ad3d94a23eb.jpg",
+    "sha256": "fd1559f09a374dd8f3badd5f30c056de8e11461d0639e1956b6f7a0a66e1d185",
+    "bytes": 106847,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:20.803700+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677936524_1790678998.jpg",
+    "file": "00d1f4078ecc3ea40f0f41ff.jpg",
+    "sha256": "a083359e89ca7b43de31caf18791740fac74b1b8e1a12bed5f04e18c2e8a5592",
+    "bytes": 113939,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:21.233772+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677938608_1790678988.jpg",
+    "file": "948c261fe9048e2c732d8c08.jpg",
+    "sha256": "3185995942b4edb1943fb4bb91ca36c6ef2610acf8b6c933e822bd4ead0cd569",
+    "bytes": 137329,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:21.426127+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677940753_1790678978.jpg",
+    "file": "7bd7a36ede35e30d55567624.jpg",
+    "sha256": "07398a9e7a8595fd4b437e2d0f10bd497b014a0503147b64bec35a205630e256",
+    "bytes": 137432,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:21.671510+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677942979_1790678969.jpg",
+    "file": "e067cbc9dab738cfcfcb3b4b.jpg",
+    "sha256": "647b5ab105304280906a0ccf5c5eefa77119de0678f51a4ac5be47b2e18ca809",
+    "bytes": 114374,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:21.841740+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677945217_1790678960.jpg",
+    "file": "4b2ac0c92549021f4f8e9256.jpg",
+    "sha256": "7aa87521a2a9114f31f6f1ad2ae96071a9a943b86db8f57b7d92a820a228310a",
+    "bytes": 128619,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:21.847141+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1790677947355_1790678951.jpg",
+    "file": "a51893528a9b2415be7922ae.jpg",
+    "sha256": "5294414766214537c02bbc5f84ef146da57898cbd7b3da35930c2caaba80269c",
+    "bytes": 130124,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:22.275661+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655712791_1792657803.jpg",
+    "file": "23f2780b30ca3751fb13589c.jpg",
+    "sha256": "0a5e9ba399c78fbcc1fb8661805bf7ef1620d1a80b33f8ce64c5468914089d38",
+    "bytes": 402041,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:22.337491+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655715199_1792657791.jpg",
+    "file": "cf122c98e624c9b3f68e6fbf.jpg",
+    "sha256": "bf92f85848d98eeb8d9ef6e5ec0cc31829f9d7c61d90fa09b4bc2dcaf3ec34bb",
+    "bytes": 420265,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:22.484026+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655716469_1792657779.jpg",
+    "file": "6391b8c0dd2fbcac64f2415b.jpg",
+    "sha256": "da7398f0e891fc4d251feb04a15c9063fb98901641cf8f4527232d4ddbbd56e4",
+    "bytes": 106341,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:22.777637+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655718703_1792657770.jpg",
+    "file": "72d0d85e04f324265f995cff.jpg",
+    "sha256": "f0f90add4fee7d123012256a1a986ba4312960d30419b0ad4dd4761c3db80dee",
+    "bytes": 126560,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:22.768143+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655721012_1792657761.jpg",
+    "file": "471167dbf5c823a87ce2161c.jpg",
+    "sha256": "f994150262dc2b643758144e237d66230992867d4598504a0fb296f35cc453ba",
+    "bytes": 128599,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:23.057741+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655723239_1792657751.jpg",
+    "file": "2450fce72c7101e925884177.jpg",
+    "sha256": "1a34cc2179631683c4b9c599febf9fb65b6b4b03d3c4b93a8916034c07cae235",
+    "bytes": 107586,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:23.217253+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655725323_1792657742.jpg",
+    "file": "b2a449dedcdf694edcc56b02.jpg",
+    "sha256": "a220e02705cdc642d1c6eaf824061c72a29c1f5056fcc8a829871e13d644b5ed",
+    "bytes": 120572,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:23.196237+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1792655727501_1792657734.jpg",
+    "file": "42eb20251469c1903d6d573d.jpg",
+    "sha256": "ce1d6a05d35afc8ec8170bce8c6a989da2878fa865500bfa255880e989cc2c8b",
+    "bytes": 121465,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:23.488492+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1793093664309_1793095149.jpg",
+    "file": "598f36deff0bfde4f906bcf2.jpg",
+    "sha256": "89de2eee2d3bb996fc5a5a2e0fe0adcd588f8053ddde8545980e0b9a320b52a0",
+    "bytes": 100766,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:23.794777+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1793093666622_1793095134.jpg",
+    "file": "7945bf818512d05f3262e772.jpg",
+    "sha256": "e22d5de1dba60c8bfeca09a16311b096c7ddd91d3e8cfab467e273d8ee4d866d",
+    "bytes": 103419,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:23.635115+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1793093668958_1793095103.jpg",
+    "file": "fd9676e291984ff3dccb160c.jpg",
+    "sha256": "af8171984beff199d16c639937d3d1248177747c10518fe1756d854da73924b5",
+    "bytes": 142693,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:23.966465+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1793093671200_1793095094.jpg",
+    "file": "0aa9b60a784d71b0e5d08b0e.jpg",
+    "sha256": "36cfe20972a02fbf48dc4a1bf1ee530529dc2d6d575ebd9f8731d0d1f668aec4",
+    "bytes": 122288,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:24.171919+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1793093673411_1793095084.jpg",
+    "file": "65691da98a484e9c4323879a.jpg",
+    "sha256": "73d21bce213809777bf9f7edd414140004251f170ef0ac54b2062a970d5f1f3e",
+    "bytes": 105792,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:24.230787+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1793093675595_1793095076.jpg",
+    "file": "0a0ba5c2cdae3d7eacde98dc.jpg",
+    "sha256": "2c18e180c4099338c33ad8f012b5d5d0261594d6d36da63707ba4f87534820db",
+    "bytes": 109659,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:24.393143+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1793093677738_1793095067.jpg",
+    "file": "64bd26dc3da3b0414424a502.jpg",
+    "sha256": "7cc5a57518354db74643080d2991cfed01094136dfee7a0ef78df218ad76f921",
+    "bytes": 117630,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:24.753656+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1794738156245_1794739054.jpg",
+    "file": "a7b41e9b931aef0f59f7d83c.jpg",
+    "sha256": "872486260a0535734cc4796b0778409e0aa197b62f79db4c0510504094daa702",
+    "bytes": 76385,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:24.655339+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1795170909745_1795172024.jpg",
+    "file": "cc6eb4240a728bf87209e866.jpg",
+    "sha256": "846f2f2e2bb14773ac609f8802cd31c55ad66c067a26c76f95fffcf710ea2eb7",
+    "bytes": 95144,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:24.809862+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1795170911981_1795172015.jpg",
+    "file": "5b3552431618fa353a729747.jpg",
+    "sha256": "da13dc84c49c01034bc0ef7834fb03dfec38c923015da87faf98e488495e12a3",
+    "bytes": 144296,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:25.110982+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1795170914361_1795172007.jpg",
+    "file": "0e796ae2a1cfb298cae1d56b.jpg",
+    "sha256": "2f6f4f68dbc026c262d318b8caf594ed1e2304a9126da0f0ced78f359fdd69ed",
+    "bytes": 132179,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:25.293195+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/FB_IMG_1795170916620_1795171998.jpg",
+    "file": "d4f30d76c018d1d1b1718bbd.jpg",
+    "sha256": "5772d5d47b5355258151a7fe5a85e00e5499b130a41abee146b377ce81254ec0",
+    "bytes": 153097,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:25.183280+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/IMG_٢٠٢٦٠٢٠٤_١٤١٢٥٣.jpg_1770549149.jpeg",
+    "file": "b88e9ccc53f4999838eadb8b.jpg",
+    "sha256": "32227b67430624f5ca6e3622ac74cea692eec3683d66fbabdbb162bc375f9b20",
+    "bytes": 2977653,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.227966+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/images/Screenshot_20261115_132232_Facebook_1794739098.jpg",
+    "file": "b8e698ab2929271869ebcbff.jpg",
+    "sha256": "ed39fdcc27a6227506beb505b355eac62c659c0bd2624336a9d4c8b02293d4b4",
+    "bytes": 537556,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:25.858576+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1768733132_4zoVZXwetr.jpg",
+    "file": "ee951fb7f18951387cd8efe7.jpg",
+    "sha256": "0315a6fa4193bde3d00fab0ae378345cd59c96566ce1b530f95d9b72fb935c7d",
+    "bytes": 131769,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:25.569738+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164041_uKXcopArKy.JPG",
+    "file": "4821196d9280ebe6c317a058.jpg",
+    "sha256": "d13eb4377305260f96c1d0f4246272429f1d5dbebc69e57435edd37baf59610d",
+    "bytes": 163945,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:25.822166+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164283_GpikJihcpv.JPG",
+    "file": "2433c99e777f4a6775fbfb4d.jpg",
+    "sha256": "ed1ab3a03553bcefe582e01aea0191218a18809784fbf1d79fb3b358f2b842f7",
+    "bytes": 164936,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.344296+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164426_BmeLMZ31pp.JPG",
+    "file": "2a64d5730665f669c5db0637.jpg",
+    "sha256": "54d5ada4f154229ec9954dd2fde0378443fcf56f7f27946abea7b6efe637e23d",
+    "bytes": 109228,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.107823+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164487_qV4LXv3gv1.JPG",
+    "file": "4d98ea841d189fe75ab5038f.jpg",
+    "sha256": "e00b89e3ee715e7e6e9d11bf57dd58c1c65f7cfd124a9a0c2084459aef3b2680",
+    "bytes": 89027,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.344194+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164536_790cCb7IzV.JPG",
+    "file": "b5a481fa6af6c0a9b506240c.jpg",
+    "sha256": "d652b7222484b9060439df5902ea56df3df864d6ce89cbca92b0abe39330d4ea",
+    "bytes": 108067,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.771747+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164672_LpLtB5D2nY.JPG",
+    "file": "bf9d016fefd9a1bddfc7aa37.jpg",
+    "sha256": "ed53a20877616422e98cc70286e1aacc714d6449c86ef7c84e500f49fef9df89",
+    "bytes": 82137,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.594677+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164727_L7rZx7zLCl.JPG",
+    "file": "a47b4c1f6c6c1d511e7feb8e.jpg",
+    "sha256": "d5cef38183ab77ed64dd863c1d658d6d1b46167177217ba98f40770f6525d1e2",
+    "bytes": 107941,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.575410+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164782_66POPvwva6.JPG",
+    "file": "17d30fce7091f21f8b2d89b8.jpg",
+    "sha256": "6cc3c019191f0cddb9e67739a3fb2efb9b1f4b6d0d7e046fc6ea1f4f58a03299",
+    "bytes": 107546,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:26.819870+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164829_nraCay7isu.JPG",
+    "file": "843f8920917f7c67f934112d.jpg",
+    "sha256": "db84fb3d97f92d2e94ce120926ffaff4b2c96279a83c82d3f705ffb991674e10",
+    "bytes": 92427,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.160115+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785164896_kPR6fAcnc0.JPG",
+    "file": "5f0928ac018152560f271dbe.jpg",
+    "sha256": "f16a4cc39c136b952962a613871d70b13bf4fc01f1c46503d37067cb6c204103",
+    "bytes": 116914,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.009899+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785165398_hUgwpOyQyU.JPG",
+    "file": "a1c231938e407e285315df49.jpg",
+    "sha256": "d0ca9b3adc4746a8904467eee02e4420856f0420307e5e6cee71044fab26684b",
+    "bytes": 89974,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.043484+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785250642_BbRiTVg9k2.JPG",
+    "file": "9ad919491590c8672e3f6d82.jpg",
+    "sha256": "55f0a1ba13fa2974e4a3732d0ff32becb1aae9df1cf34089329ce930090e26fa",
+    "bytes": 135089,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.538056+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785250688_2jICv9GHHP.JPG",
+    "file": "2cd7ab5ff0aaf137cbbd6a05.jpg",
+    "sha256": "67f8510504ad1f7687ac781492767f729735f96dfcb3dc5ffebce88387f181e9",
+    "bytes": 95484,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.293282+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785250844_2ycjDtiaY6.JPG",
+    "file": "b298d7ce717f63a2255105ce.jpg",
+    "sha256": "6b0d566cfc5eb058efb02cbab21155770a92ae96983d56c250292fee5cbb7ed5",
+    "bytes": 138083,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.434329+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785250915_IjTUfWb5pU.JPG",
+    "file": "0bfb5127000d35bcf9732e6e.jpg",
+    "sha256": "755c99220fa7b3264951e4620d530981b2349fb054baa2c3c09dbc22f2be32dd",
+    "bytes": 82439,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.520988+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785251099_Rb8TtRd4JO.JPG",
+    "file": "bf4062b56af5da39fc6cb490.jpg",
+    "sha256": "47df668322715f081f9abb82ac476ae2f2b359666001b78ec6859fc0aadd367f",
+    "bytes": 113198,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.713254+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785251211_b8QzZ4VUno.JPG",
+    "file": "8666619f1ec308e773f5b655.jpg",
+    "sha256": "62d14b8ee8c38010eb52cbff0531dfef02595f2487228657ba1dd4eb4a9be79d",
+    "bytes": 75427,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:28.013031+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/1785251299_uzCRU6juBA.JPG",
+    "file": "e89be4ddff4e822bb620b1c9.jpg",
+    "sha256": "fd8e5b82b47b5497fb7d50edb4e071629aef6c7dcd58e984781668f6badf8b68",
+    "bytes": 92098,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:27.774026+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1728075793.png",
+    "file": "e61923f06c828bc364ff4c45.png",
+    "sha256": "e5703527a4d0c66cf3744254e4c5c8484f7b48fab6cb033f95a9331e0f421949",
+    "bytes": 385301,
+    "format": "png",
+    "fetched_at": "2026-11-26T12:56:28.138028+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1730723791.jpg",
+    "file": "4eabbd69208bf1276179f2ef.jpg",
+    "sha256": "5b72e9466d51ba160677da61416994e4b9e98b592f19c25ae72246ae5e80ccfc",
+    "bytes": 168106,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:28.315656+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1730737895.pdf",
+    "file": "7a601e28d2480a823eb96748.pdf",
+    "sha256": "469d975e148f68caa5651e2a725cce0c9f4e5ff2fe66bd859e7b0544fcf2ecca",
+    "bytes": 3011213,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:30.194331+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1730738007.pdf",
+    "file": "a0b6b2440cff9eb949cb407b.pdf",
+    "sha256": "4b81f9ea43760f42bee692e7ddc3b39a23fc43ed37062fc8b991c6b20bb083a7",
+    "bytes": 97521,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:28.566346+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1731080359.pdf",
+    "file": "4c4e89a51ea07b69c4331a5b.pdf",
+    "sha256": "ec0be2901cd3f18aebbdde8828bd0757597a08e95b502d8482a7181b662e5bf8",
+    "bytes": 5299472,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:31.045857+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1731080929.pdf",
+    "file": "8d2356c05f4fc0582fe1a7e2.pdf",
+    "sha256": "17ede1e5c8704765e8f92a3252b9babb67daca3b83cf9ce16270e937dcb4f9b9",
+    "bytes": 760049,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:29.403656+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1731081088.pdf",
+    "file": "38cfa9ffbe314f1b351c879e.pdf",
+    "sha256": "eaaa5e91c5b36c4a8fe334473779b4716b96cebf5bcc802b9bffeafa488b4feb",
+    "bytes": 507404,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:30.205054+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1731081611.pdf",
+    "file": "46e26cd98c2c24b5262bddcc.pdf",
+    "sha256": "5e41a7bada863fedec55e9a40c868a493facff2547a5a11c13eca79e4a722b44",
+    "bytes": 3576544,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:31.471931+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1731081809.pdf",
+    "file": "31d9d114eb9068f061fab3f2.pdf",
+    "sha256": "4790ac72523f7fb0fde83df755097c409b021115ab727771091e00b274efb9bc",
+    "bytes": 445343,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:30.842121+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1732129214.pdf",
+    "file": "ee44534b952bc506cec38732.pdf",
+    "sha256": "262a774316517de0a241a974fa46ffa84c1b9afc6da27119abf076471407bca0",
+    "bytes": 1593069,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:31.690754+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1732182063.pdf",
+    "file": "a08c76cefa6eb6428fefb5bb.pdf",
+    "sha256": "8eb9014009b304224c513e7abf4a2a438bce006c6f1acb4c6ecfbfb388287818",
+    "bytes": 153272,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:31.625716+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1732182370.pdf",
+    "file": "e0542619026f4323431e7e88.pdf",
+    "sha256": "5928f3a812761858a9bbdfe1ed8153426facfb611c4aaa905f63627b57cf4901",
+    "bytes": 233450,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:31.977860+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1732182507.pdf",
+    "file": "4cbdd8894793d92d8107a984.pdf",
+    "sha256": "44640cd32136c6dbead28b152e3b33985cab4b3138ea4d4982fcc1e163e8e429",
+    "bytes": 79226,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:32.162157+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1732182663.pdf",
+    "file": "264f2c583b1f52357c91cabb.pdf",
+    "sha256": "b69b3e41c42c09f5d59ff93d48997433bece5a59f2301644a143adc2f9f04f86",
+    "bytes": 112859,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:32.126517+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1746965432.pdf",
+    "file": "249ecd7926cfa6752346b6f6.pdf",
+    "sha256": "8c3a5a3894d88e26ec625c9d5408f112c25db74435ecb637aef044700c540f02",
+    "bytes": 20270532,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:40.466189+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1746965652.pdf",
+    "file": "5aae34200e676abe5b89dd0d.pdf",
+    "sha256": "6b401b04cc6aa8ba455b820a35017793fba956647d3324ca0932b0c5db6f72b1",
+    "bytes": 1568302,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:33.121973+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1746965739.pdf",
+    "file": "d48733b5177c8a2a78b8069d.pdf",
+    "sha256": "678dae5584e9077bcbf50397921c1b1140d6441885bba09f36388d3aae54ce4d",
+    "bytes": 6525313,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:34.936347+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1746965829.pdf",
+    "file": "3a41f302d71a9e3377c966ed.pdf",
+    "sha256": "76a7604f984ce0bf563268f080d1d619ccc5dc1da34ff09d42732da4509b033d",
+    "bytes": 4124648,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:35.239292+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1747221586.pdf",
+    "file": "a4f5bd887ea7fd5ed83f349b.pdf",
+    "sha256": "6a7551cc0bafabc0f3a96b9dcb77961d47d78c3533b7f94a9801d9c8a04946f6",
+    "bytes": 25806073,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:47.794742+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1757827331.pdf",
+    "file": "f8fb413b280e091139228967.pdf",
+    "sha256": "3961fb8b31954316d8457f8140deeef45e86ea70f819a890e0024205fd0971e1",
+    "bytes": 7606367,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:37.542266+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1765273521.pdf",
+    "file": "b64bfcb1c445da04afd183cf.pdf",
+    "sha256": "cfc27134f9b8def0ede6a4da0276157d146edba54fddb54e59c80deb4b4f96c9",
+    "bytes": 1926078,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:39.130070+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1765273740.pdf",
+    "file": "30db96e09cc2bc38d3328744.pdf",
+    "sha256": "33174523ad1807f6bb79e15ffe62f449f8afbda8d6b01bd1c337ebcfee414d04",
+    "bytes": 10888670,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:48.671345+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1775294489.pdf",
+    "file": "224fbe036ee0a79387857941.pdf",
+    "sha256": "23119f9a72b6b0ef7240dc3e75f6f499a5ea24f58535bf6f27acfbfaf9de0863",
+    "bytes": 7885299,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:48.314673+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1778947842.docx",
+    "file": "ee6f3f8bbcbe3ad0d6d26873.docx",
+    "sha256": "0572c677d0cabf2256243af3ee8f1fcf749dcdca70147848ea32aafc26b9c151",
+    "bytes": 943272,
+    "format": "docx",
+    "fetched_at": "2026-11-26T12:56:48.706283+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1784106905.pdf",
+    "file": "178c02fa2e8353cbc4889941.pdf",
+    "sha256": "febbcf70c9f717181998202962799706ab086499ae95ae6b42a737d456fcde68",
+    "bytes": 670878,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:49.052067+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1784366338.pdf",
+    "file": "6312325c242f23fb269c9c86.pdf",
+    "sha256": "2062e4d64ebb1363f48b37734e973e9d594c3ac5deeaf90b16a35ad4f8f18277",
+    "bytes": 1091350,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:49.339939+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/file_upload_1784546752.pdf",
+    "file": "f884175e7efa34377cc9bcba.pdf",
+    "sha256": "ff98acc7c3e466f46a1d58427e8491483889a6c6582682a743f2a0420caa1d1e",
+    "bytes": 570256,
+    "format": "pdf",
+    "fetched_at": "2026-11-26T12:56:49.490972+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/logo.png",
+    "file": "e037a7268353964dec811750.png",
+    "sha256": "b4a7946cef0d82dff9caf0dbce685c8371d16c9d5fb6c7f13d4e1ffca9f6cdb0",
+    "bytes": 405280,
+    "format": "png",
+    "fetched_at": "2026-11-26T12:56:49.440753+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/photo_1731221729.jpg",
+    "file": "b2d7330523d3a32ad57da11b.jpg",
+    "sha256": "bd7d344529befc40c240f6ab751fb26391c6667d31e17e96958607e2eae759eb",
+    "bytes": 126588,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:49.600276+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/photo_1731221760.jpg",
+    "file": "88858b07d20f6f129a1fed2c.jpg",
+    "sha256": "f1c45c27dfde68e2cc53086ed7f01034a65c85670d7f778e153516915ceaca64",
+    "bytes": 151205,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:49.707572+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/photo_1731221794.jpg",
+    "file": "73d12f39bf32bdca2dab73c4.jpg",
+    "sha256": "594c646611c3530d1f8e249dc85e44131d7fc17b3cf5a203c1121c21b811f9eb",
+    "bytes": 103664,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:50.009549+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/photo_1731221821.jpg",
+    "file": "edc068f443ba835e76c07bb1.jpg",
+    "sha256": "41e8e0003bdbf3d6be3c6058e611f4d2c32322afab7843de2bc69f9f78c7e5e5",
+    "bytes": 99164,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:49.837490+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1734295769.jpg",
+    "file": "cc6ecdf76e5dacff102bfd96.jpg",
+    "sha256": "88eb0a7a023324db9904929d1432a59dd9e0fe49c0d2277d45f81b2c5144a494",
+    "bytes": 146871,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:50.132727+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1738526541.jpg",
+    "file": "969e337bafc96cceef26d66b.jpg",
+    "sha256": "45f6e04c6fb394f602bc6224f3553cc849ce5a0dde5ff0474ce01f900259991d",
+    "bytes": 120785,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:50.358775+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1738615904.jpg",
+    "file": "0d8b99a27f03543b5eb1abba.jpg",
+    "sha256": "720d1d3b83314e4bbf515cd38fd9a6bfc828edece6d3533d92c10680e4ffaf70",
+    "bytes": 182942,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:50.482467+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1739040691.jpg",
+    "file": "35ecdd7d8edad3c338c642f3.jpg",
+    "sha256": "6508bd73173bef681a47db1e4df30968743fd6351d99084374f6dd66ba566587",
+    "bytes": 139792,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:50.556168+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1739562135.jpg",
+    "file": "a9f735afd776e912ce8d2c7c.jpg",
+    "sha256": "f2d19da43ac73cbc6bdc436ca721a2144fc8c1adf69feb375dd8febeaf679638",
+    "bytes": 127475,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:50.801550+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1790679207.jpg",
+    "file": "efd4bd1c9e44605f161626ef.jpg",
+    "sha256": "4a63d5f58ad717125e1a30f4c19ba854e095ca1901ed3c682a51b15d91d07d2e",
+    "bytes": 60471,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:50.872612+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1792657423.jpg",
+    "file": "498005a541cbd240674329e9.jpg",
+    "sha256": "7d0413e5178f7cc5ac3eb82495fc97b5e6a86b42b8272f7fe227376592c4f0f9",
+    "bytes": 136335,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:51.073494+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1792740423.jpg",
+    "file": "e838a97494657995e6875929.jpg",
+    "sha256": "1b7c105cbf8dbaaa3be50893f9f22ff4852e6ca35981689efd60a90a3145821e",
+    "bytes": 106310,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:51.172266+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1793095452.jpg",
+    "file": "dad05475bb29d65701268f6d.jpg",
+    "sha256": "d15c742da451f4af5b47263006f9a44d84ea50bd6866911a5937973fab788b92",
+    "bytes": 93917,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:51.271777+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1794739283.jpg",
+    "file": "808eb8109751cbaeff1c998d.jpg",
+    "sha256": "6e8c31b7f399dfe760a0570a0aa5a5fd9eb338a4b5f617f9e611c7a7a6d638b3",
+    "bytes": 490926,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:51.725101+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1794741086.jpg",
+    "file": "481b233cd2b77b207a88cc0a.jpg",
+    "sha256": "3cc654d05da67e7b36f55405d5c38e27c01f9db419522cc08870610ef43f1de4",
+    "bytes": 368480,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:51.674194+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1794831347.jpg",
+    "file": "8bbe250362cafd78f761e946.jpg",
+    "sha256": "6509475a53e02326f1da2eb3e583b7976d690c1b919f76cdc6576ca3343632c6",
+    "bytes": 512264,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:51.771279+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1794833726.jpg",
+    "file": "1b68294fa60c5e92a963de00.jpg",
+    "sha256": "5f2a7e601628dc4ed8df65234d0b42d145205fc90d5a9e3f59da998aa2590222",
+    "bytes": 220910,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:51.973641+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1794909218.jpg",
+    "file": "2ed622fb60f7947390084ad5.jpg",
+    "sha256": "82e98139a0f61b54461b62b36e07d12ba70a799a35c9e5fd8cd044fd3fcabb81",
+    "bytes": 235413,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.323496+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1794909740.jpg",
+    "file": "9742718f04baf1261b809f79.jpg",
+    "sha256": "14953c77297d0afadda21445012056c3fa7da42523918152cfe00bfe1fd4d20e",
+    "bytes": 251040,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.103166+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1794948048.jpg",
+    "file": "5cc3200351871650b83fc740.jpg",
+    "sha256": "2c0c54f396d5f64e8d80a9e734ae9d5233d5150cd97c6955f9f541bab33bcb80",
+    "bytes": 94135,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.229803+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1795009764.jpg",
+    "file": "d06743f611dd800b896207d5.jpg",
+    "sha256": "a3553b949a02e8efd5013e4edbd00fdcc9d861e19613bc7180069b63691d1158",
+    "bytes": 89126,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.337200+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1795068541.jpg",
+    "file": "9217f93e340c69d4364f91a6.jpg",
+    "sha256": "e9c1db675b77d97ade2da8d1a270ba56b58b6c5f23f9c892b658f03ee1b4db6c",
+    "bytes": 103103,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.728623+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1795172114.jpg",
+    "file": "0363e7ce60755a2cdefdd5f6.jpg",
+    "sha256": "92262e6b63233668a8a31ad5ee714af9b8ea0cbe942960de962a447f395c93c5",
+    "bytes": 75599,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.581935+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1795279581.jpg",
+    "file": "3226f6dce13da53e48b73072.jpg",
+    "sha256": "4afd59f1f23f20762daafef5f78673dae72c75eadb567bee504c22baf71d35e8",
+    "bytes": 136480,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.588575+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/post_photo_1795597515.jpg",
+    "file": "edc4497d032af2434ad61e7e.jpg",
+    "sha256": "fe5ec3c0b5ce9df09fc1d6f6c3627d7dff38373dce64419c1a92dd5fd1bf91e3",
+    "bytes": 110651,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.838612+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903557_iKORbiaYq1.jpeg",
+    "file": "667748e413760864c45f9698.jpg",
+    "sha256": "9bd809d91ddfb0d6654510d9feb031b861764f240554294d3bdf3cfead6b3d56",
+    "bytes": 75232,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.118682+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903734_5KXOKFIAVn.jpeg",
+    "file": "36a7fd945d019eb0ae8e22c7.jpg",
+    "sha256": "b826c0d1f3d43e0d2d8f05aee14d22de841bf64ec2d0b4b6b1cc205a23bc0f2a",
+    "bytes": 86493,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:52.964034+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903793_KACaJpjDPI.jpeg",
+    "file": "8d0bc75378ec56cf817960b4.jpg",
+    "sha256": "3239f0acd270937ba8c1a5686014237fe531d62b566de145ac7160bcf384f40c",
+    "bytes": 74445,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.068589+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903835_r8sdMr1xQT.jpeg",
+    "file": "90305f45afe32ac20c1a0b71.jpg",
+    "sha256": "143c26d2fa2e599d8838286add509de93606a272d1a5995d35588ac7d03217f1",
+    "bytes": 66218,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.171639+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903874_2vSO23GV26.jpeg",
+    "file": "decb0935a14c69d19685e6ea.jpg",
+    "sha256": "244af12fd98e3604fa124aeb974e4086e41b4fdc251e228c0eed9fce9452292e",
+    "bytes": 82559,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.630885+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903912_2uDnbB7cgJ.jpeg",
+    "file": "ca4684e31e35f92af52e0db6.jpg",
+    "sha256": "a9d4e05dfad9838ed5bef18f1eb72368436a20b635325f2f483fc1302f76eb7d",
+    "bytes": 76945,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.392544+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903950_wUykpdpRTv.jpeg",
+    "file": "6ca3ba4d61db1d2553326f45.jpg",
+    "sha256": "6dff1b6ec52f00da5155a2283648f174b2746a259406aa6db4741260fe4a74b8",
+    "bytes": 92131,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.392726+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772903988_9mSqwh6D7D.jpeg",
+    "file": "fac121166b523e20f4864719.jpg",
+    "sha256": "f55f90c62528fbf03f962121f39b296c4e0b44cc07a015ba6dda92b174bba4da",
+    "bytes": 61670,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.889871+00:00"
+  },
+  {
+    "url": "https://meuc.edu.iq/uploads/top_students/1772904021_myrhaE5JdL.jpeg",
+    "file": "cc6a20b2676f02e7e742ac0d.jpg",
+    "sha256": "128ca047dfc26f65be9bc261fa86120487f730e6d15d01ee942de09e93610d68",
+    "bytes": 66484,
+    "format": "jpg",
+    "fetched_at": "2026-11-26T12:56:53.867725+00:00"
+  }
+]

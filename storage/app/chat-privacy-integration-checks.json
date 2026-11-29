@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-28T10:09:40.206Z",
+  "passed": [
+    "A: homepage loads",
+    "A: launcher explains private support chat",
+    "A: preset common visitor identity removed",
+    "A: SDK waits for visitor click",
+    "B: homepage loads",
+    "B: launcher explains private support chat",
+    "B: preset common visitor identity removed",
+    "B: SDK waits for visitor click",
+    "Opening A does not initialize B",
+    "Reopening preserves the same SDK session",
+    "Opening B does not reopen A",
+    "No JavaScript errors or inherited identity reaches the SDK"
+  ],
+  "errors": [],
+  "sdkSimulated": true,
+  "externalMessagesSent": false,
+  "scope": "Anonymous SDK initialization and window separation; service-side transcript isolation is provided by Tawk."
+}

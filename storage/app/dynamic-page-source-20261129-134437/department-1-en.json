@@ -1,0 +1,11 @@
+{
+  "url": "https://meuc.edu.iq/departs/1",
+  "file": "department-1-en.html",
+  "language": "en",
+  "status": 200,
+  "effective_url": "https://meuc.edu.iq/departs/1",
+  "error": null,
+  "fetched_at": "2026-11-29T10:50:28.923045+00:00",
+  "bytes": 75169,
+  "sha256": "3f7663d44e8d2a7ba242bb4205fc05fb98dea07511b0fd60d39c2652eca8bc93"
+}

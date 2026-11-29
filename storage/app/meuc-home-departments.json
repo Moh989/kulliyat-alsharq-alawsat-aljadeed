@@ -1,0 +1,79 @@
+{
+    "enabled": true,
+    "order": [
+        1,
+        2,
+        3,
+        4,
+        23,
+        5,
+        6,
+        24
+    ],
+    "items": {
+        "1": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-fb103f0f6aaa11e70c5f06be.jpg",
+            "image_small": "uploads/departs/meuc-depart-fb103f0f6aaa11e70c5f06be-sm.jpg",
+            "focal_x": 50,
+            "focal_y": 55,
+            "overlay": 55
+        },
+        "2": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-83a77be50cb489e3d781541c.jpg",
+            "image_small": "uploads/departs/meuc-depart-83a77be50cb489e3d781541c-sm.jpg",
+            "focal_x": 45,
+            "focal_y": 60,
+            "overlay": 55
+        },
+        "3": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-0b00870558fec760df5aa3c5.jpg",
+            "image_small": "uploads/departs/meuc-depart-0b00870558fec760df5aa3c5-sm.jpg",
+            "focal_x": 60,
+            "focal_y": 45,
+            "overlay": 55
+        },
+        "4": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-9555086bd0b433a1014d085b.jpg",
+            "image_small": "uploads/departs/meuc-depart-9555086bd0b433a1014d085b-sm.jpg",
+            "focal_x": 50,
+            "focal_y": 62,
+            "overlay": 55
+        },
+        "23": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-17ea48a8ea88eef334f69f08.jpg",
+            "image_small": "uploads/departs/meuc-depart-17ea48a8ea88eef334f69f08-sm.jpg",
+            "focal_x": 50,
+            "focal_y": 70,
+            "overlay": 55
+        },
+        "5": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-016a09650ca90e9169703801.jpg",
+            "image_small": "uploads/departs/meuc-depart-016a09650ca90e9169703801-sm.jpg",
+            "focal_x": 55,
+            "focal_y": 50,
+            "overlay": 55
+        },
+        "6": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-830a23279ff62eb1dd058905.jpg",
+            "image_small": "uploads/departs/meuc-depart-830a23279ff62eb1dd058905-sm.jpg",
+            "focal_x": 30,
+            "focal_y": 55,
+            "overlay": 55
+        },
+        "24": {
+            "visible": true,
+            "image": "uploads/departs/meuc-depart-9a5506c9873ca55481f9ec52.jpg",
+            "image_small": "uploads/departs/meuc-depart-9a5506c9873ca55481f9ec52-sm.jpg",
+            "focal_x": 50,
+            "focal_y": 50,
+            "overlay": 55
+        }
+    }
+}

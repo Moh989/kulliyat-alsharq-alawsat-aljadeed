@@ -1,0 +1,32 @@
+{
+    "settings": {
+        "enabled": true,
+        "autoplay": true,
+        "interval": 4,
+        "transition_ms": 1500
+    },
+    "slides": [
+        {
+            "id": "campus",
+            "image": "uploads/meuc-why-9767fb048887a02e339362f0a6a71e21.jpg",
+            "caption_ar": "الحرم الجامعي",
+            "caption_en": "Our campus",
+            "alt_ar": "حرم كلية الشرق الأوسط الجامعة",
+            "alt_en": "Middle East University College campus",
+            "enabled": true,
+            "focal_x": 50,
+            "focal_y": 65
+        },
+        {
+            "id": "9610e7db0f38ff044cf258ee",
+            "image": "uploads/meuc-why-352b41edf4ff6356faf0a197b551aa56.webp",
+            "caption_ar": "كلية الشرق الاوسط الجامعة",
+            "caption_en": "Middle East University College",
+            "alt_ar": "1244",
+            "alt_en": "3214124",
+            "enabled": true,
+            "focal_x": 90,
+            "focal_y": 100
+        }
+    ]
+}

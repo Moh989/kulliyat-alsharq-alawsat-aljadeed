@@ -1,0 +1,11 @@
+{
+  "url": "https://meuc.edu.iq/page-detail/123",
+  "file": "page-123.html",
+  "language": "ar",
+  "status": 200,
+  "effective_url": "https://meuc.edu.iq/page-detail/123",
+  "error": null,
+  "fetched_at": "2026-11-29T10:48:50.228250+00:00",
+  "bytes": 86221,
+  "sha256": "15e687798e6561bc221a8993c24ef975011bd69c8d8968d086d8993296f3f375"
+}

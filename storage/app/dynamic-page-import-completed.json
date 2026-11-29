@@ -1,0 +1,790 @@
+{
+    "source_pages": 66,
+    "canonical_pages": 49,
+    "bilingual_pairs": 17,
+    "new": 41,
+    "matched_existing": 8,
+    "files": 57,
+    "file_bytes": 153866245,
+    "missing_optional_images": [
+        {
+            "url": "https://meuc.edu.iq/uploads/page_photo_1727199844.jpg",
+            "error": "curl: (56) The requested URL returned error: 404",
+            "used_by": [
+                51
+            ]
+        }
+    ],
+    "rows": [
+        {
+            "source_id": 51,
+            "english_source_id": null,
+            "title": "الرؤيا والرسالة والاهداف",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10
+        },
+        {
+            "source_id": 52,
+            "english_source_id": null,
+            "title": "كلمة السيد العميد",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 20
+        },
+        {
+            "source_id": 53,
+            "english_source_id": 55,
+            "title": "الرؤية والرسالة والاهداف",
+            "department_id": 2,
+            "local_id": null,
+            "action": "create",
+            "source_order": 1010
+        },
+        {
+            "source_id": 56,
+            "english_source_id": 58,
+            "title": "اهدافنا",
+            "department_id": 27,
+            "local_id": null,
+            "action": "create",
+            "source_order": 11010
+        },
+        {
+            "source_id": 57,
+            "english_source_id": 59,
+            "title": "خدماتنا",
+            "department_id": 27,
+            "local_id": null,
+            "action": "create",
+            "source_order": 11020
+        },
+        {
+            "source_id": 60,
+            "english_source_id": 61,
+            "title": "لوائح وقواعد السلوك في شعبة تكنولوجيا المعلومات",
+            "department_id": 27,
+            "local_id": null,
+            "action": "create",
+            "source_order": 11030
+        },
+        {
+            "source_id": 64,
+            "english_source_id": null,
+            "title": "مواقع ذات صلة",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 900064
+        },
+        {
+            "source_id": 69,
+            "english_source_id": null,
+            "title": "مسار بولونيا",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 30
+        },
+        {
+            "source_id": 72,
+            "english_source_id": null,
+            "title": "مدخلات القبول للعام الدراسي 2024 - 2025",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 40
+        },
+        {
+            "source_id": 73,
+            "english_source_id": null,
+            "title": "رئيس القسم",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 900073
+        },
+        {
+            "source_id": 74,
+            "english_source_id": 106,
+            "title": "رئيس القسم",
+            "department_id": 4,
+            "local_id": null,
+            "action": "create",
+            "source_order": 2010
+        },
+        {
+            "source_id": 75,
+            "english_source_id": null,
+            "title": "رئيس القسم",
+            "department_id": 24,
+            "local_id": null,
+            "action": "create",
+            "source_order": 3010
+        },
+        {
+            "source_id": 76,
+            "english_source_id": null,
+            "title": "النماذج الادارية",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 50
+        },
+        {
+            "source_id": 81,
+            "english_source_id": null,
+            "title": "مؤتمر العلوم السياسية والقانون الدولي الاول",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 60
+        },
+        {
+            "source_id": 82,
+            "english_source_id": null,
+            "title": "الوصف الاكاديمي للمقررات الدراسية",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 70
+        },
+        {
+            "source_id": 86,
+            "english_source_id": 93,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4010
+        },
+        {
+            "source_id": 87,
+            "english_source_id": 88,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 6,
+            "local_id": null,
+            "action": "create",
+            "source_order": 7010
+        },
+        {
+            "source_id": 89,
+            "english_source_id": 90,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 4,
+            "local_id": null,
+            "action": "create",
+            "source_order": 2020
+        },
+        {
+            "source_id": 91,
+            "english_source_id": 92,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 24,
+            "local_id": null,
+            "action": "create",
+            "source_order": 3020
+        },
+        {
+            "source_id": 94,
+            "english_source_id": 95,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 23,
+            "local_id": null,
+            "action": "create",
+            "source_order": 5010
+        },
+        {
+            "source_id": 96,
+            "english_source_id": 97,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 1,
+            "local_id": 7,
+            "action": "preserve_and_link",
+            "source_order": 6010
+        },
+        {
+            "source_id": 98,
+            "english_source_id": 99,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 3,
+            "local_id": null,
+            "action": "create",
+            "source_order": 8010
+        },
+        {
+            "source_id": 100,
+            "english_source_id": 101,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 21,
+            "local_id": 12,
+            "action": "preserve_and_link",
+            "source_order": 10010
+        },
+        {
+            "source_id": 102,
+            "english_source_id": 103,
+            "title": "الرؤية والرسالة الاهداف",
+            "department_id": 26,
+            "local_id": 10,
+            "action": "preserve_and_link",
+            "source_order": 9010
+        },
+        {
+            "source_id": 104,
+            "english_source_id": 105,
+            "title": "رئيس القسم",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4020
+        },
+        {
+            "source_id": 107,
+            "english_source_id": 108,
+            "title": "رئيس القسم",
+            "department_id": 23,
+            "local_id": null,
+            "action": "create",
+            "source_order": 5020
+        },
+        {
+            "source_id": 109,
+            "english_source_id": 110,
+            "title": "رئيس القسم",
+            "department_id": 1,
+            "local_id": null,
+            "action": "create",
+            "source_order": 6020
+        },
+        {
+            "source_id": 111,
+            "english_source_id": null,
+            "title": "الأهداف الرئيسية لشعبة شؤون المواطنين",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21010
+        },
+        {
+            "source_id": 112,
+            "english_source_id": null,
+            "title": "المهام والأعمال الأساسية",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21020
+        },
+        {
+            "source_id": 113,
+            "english_source_id": null,
+            "title": "الوحدات التنظيمية المتخصصة",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21030
+        },
+        {
+            "source_id": 114,
+            "english_source_id": null,
+            "title": "للتواصل مع شعبة شؤون المواطنين",
+            "department_id": 37,
+            "local_id": null,
+            "action": "create",
+            "source_order": 21040
+        },
+        {
+            "source_id": 115,
+            "english_source_id": null,
+            "title": "الخطة الاستراتيجية لكلية الشرق الأوسط الجامعة",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 80
+        },
+        {
+            "source_id": 116,
+            "english_source_id": null,
+            "title": "مدخلات قبول الاقسام",
+            "department_id": 21,
+            "local_id": 13,
+            "action": "preserve_and_link",
+            "source_order": 10020
+        },
+        {
+            "source_id": 117,
+            "english_source_id": null,
+            "title": "المنحة المجانية",
+            "department_id": 21,
+            "local_id": 14,
+            "action": "preserve_and_link",
+            "source_order": 10030
+        },
+        {
+            "source_id": 118,
+            "english_source_id": null,
+            "title": "الدليل الارشادي للتقديم وضوابط القبول وشؤون الطلبة لعام 2025/2026",
+            "department_id": 21,
+            "local_id": 15,
+            "action": "preserve_and_link",
+            "source_order": 10040
+        },
+        {
+            "source_id": 119,
+            "english_source_id": null,
+            "title": "ضوابط النقل والاستضافة",
+            "department_id": 21,
+            "local_id": 16,
+            "action": "preserve_and_link",
+            "source_order": 10050
+        },
+        {
+            "source_id": 120,
+            "english_source_id": null,
+            "title": "استمارة نقل الطلبة الاوائل",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10060
+        },
+        {
+            "source_id": 121,
+            "english_source_id": null,
+            "title": "ضوابط المقاصة",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10070
+        },
+        {
+            "source_id": 122,
+            "english_source_id": null,
+            "title": "احصائية النشاطات",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10080
+        },
+        {
+            "source_id": 123,
+            "english_source_id": null,
+            "title": "دليل الطالب",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10090
+        },
+        {
+            "source_id": 125,
+            "english_source_id": null,
+            "title": "ما هي المستمسكات المطلوبة ؟",
+            "department_id": 21,
+            "local_id": null,
+            "action": "create",
+            "source_order": 10100
+        },
+        {
+            "source_id": 126,
+            "english_source_id": null,
+            "title": "العيادة القانونية الرقمية",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4030
+        },
+        {
+            "source_id": 127,
+            "english_source_id": null,
+            "title": "دليل ذوي الهمم",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 90
+        },
+        {
+            "source_id": 128,
+            "english_source_id": null,
+            "title": "هيكل قسم قانون",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4040
+        },
+        {
+            "source_id": 129,
+            "english_source_id": null,
+            "title": "امر تأسيس قسم القانون",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4050
+        },
+        {
+            "source_id": 130,
+            "english_source_id": null,
+            "title": "رابط المكتبة الالكترونية",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 100
+        },
+        {
+            "source_id": 131,
+            "english_source_id": null,
+            "title": "دليل آليات تقييم الطلبة في كلية الشرق الأوسط الجامعة",
+            "department_id": 0,
+            "local_id": null,
+            "action": "create",
+            "source_order": 110
+        },
+        {
+            "source_id": 132,
+            "english_source_id": null,
+            "title": "احصائية النشاطات",
+            "department_id": 26,
+            "local_id": 11,
+            "action": "preserve_and_link",
+            "source_order": 9020
+        },
+        {
+            "source_id": 133,
+            "english_source_id": null,
+            "title": "الجداول الامتحانية والجدول الاسبوعي",
+            "department_id": 5,
+            "local_id": null,
+            "action": "create",
+            "source_order": 4060
+        }
+    ],
+    "mapping": {
+        "51": {
+            "id": 51,
+            "locale": "ar"
+        },
+        "52": {
+            "id": 52,
+            "locale": "ar"
+        },
+        "53": {
+            "id": 53,
+            "locale": "ar"
+        },
+        "55": {
+            "id": 53,
+            "locale": "en"
+        },
+        "56": {
+            "id": 56,
+            "locale": "ar"
+        },
+        "58": {
+            "id": 56,
+            "locale": "en"
+        },
+        "57": {
+            "id": 57,
+            "locale": "ar"
+        },
+        "59": {
+            "id": 57,
+            "locale": "en"
+        },
+        "60": {
+            "id": 60,
+            "locale": "ar"
+        },
+        "61": {
+            "id": 60,
+            "locale": "en"
+        },
+        "64": {
+            "id": 64,
+            "locale": "ar"
+        },
+        "69": {
+            "id": 69,
+            "locale": "ar"
+        },
+        "72": {
+            "id": 72,
+            "locale": "ar"
+        },
+        "73": {
+            "id": 73,
+            "locale": "ar"
+        },
+        "74": {
+            "id": 74,
+            "locale": "ar"
+        },
+        "106": {
+            "id": 74,
+            "locale": "en"
+        },
+        "75": {
+            "id": 75,
+            "locale": "ar"
+        },
+        "76": {
+            "id": 76,
+            "locale": "ar"
+        },
+        "81": {
+            "id": 81,
+            "locale": "ar"
+        },
+        "82": {
+            "id": 82,
+            "locale": "ar"
+        },
+        "86": {
+            "id": 86,
+            "locale": "ar"
+        },
+        "93": {
+            "id": 86,
+            "locale": "en"
+        },
+        "87": {
+            "id": 87,
+            "locale": "ar"
+        },
+        "88": {
+            "id": 87,
+            "locale": "en"
+        },
+        "89": {
+            "id": 89,
+            "locale": "ar"
+        },
+        "90": {
+            "id": 89,
+            "locale": "en"
+        },
+        "91": {
+            "id": 91,
+            "locale": "ar"
+        },
+        "92": {
+            "id": 91,
+            "locale": "en"
+        },
+        "94": {
+            "id": 94,
+            "locale": "ar"
+        },
+        "95": {
+            "id": 94,
+            "locale": "en"
+        },
+        "96": {
+            "id": 7,
+            "locale": "ar"
+        },
+        "97": {
+            "id": 7,
+            "locale": "en"
+        },
+        "98": {
+            "id": 98,
+            "locale": "ar"
+        },
+        "99": {
+            "id": 98,
+            "locale": "en"
+        },
+        "100": {
+            "id": 12,
+            "locale": "ar"
+        },
+        "101": {
+            "id": 12,
+            "locale": "en"
+        },
+        "102": {
+            "id": 10,
+            "locale": "ar"
+        },
+        "103": {
+            "id": 10,
+            "locale": "en"
+        },
+        "104": {
+            "id": 104,
+            "locale": "ar"
+        },
+        "105": {
+            "id": 104,
+            "locale": "en"
+        },
+        "107": {
+            "id": 107,
+            "locale": "ar"
+        },
+        "108": {
+            "id": 107,
+            "locale": "en"
+        },
+        "109": {
+            "id": 109,
+            "locale": "ar"
+        },
+        "110": {
+            "id": 109,
+            "locale": "en"
+        },
+        "111": {
+            "id": 111,
+            "locale": "ar"
+        },
+        "112": {
+            "id": 112,
+            "locale": "ar"
+        },
+        "113": {
+            "id": 113,
+            "locale": "ar"
+        },
+        "114": {
+            "id": 114,
+            "locale": "ar"
+        },
+        "115": {
+            "id": 115,
+            "locale": "ar"
+        },
+        "116": {
+            "id": 13,
+            "locale": "ar"
+        },
+        "117": {
+            "id": 14,
+            "locale": "ar"
+        },
+        "118": {
+            "id": 15,
+            "locale": "ar"
+        },
+        "119": {
+            "id": 16,
+            "locale": "ar"
+        },
+        "120": {
+            "id": 120,
+            "locale": "ar"
+        },
+        "121": {
+            "id": 121,
+            "locale": "ar"
+        },
+        "122": {
+            "id": 122,
+            "locale": "ar"
+        },
+        "123": {
+            "id": 123,
+            "locale": "ar"
+        },
+        "125": {
+            "id": 125,
+            "locale": "ar"
+        },
+        "126": {
+            "id": 126,
+            "locale": "ar"
+        },
+        "127": {
+            "id": 127,
+            "locale": "ar"
+        },
+        "128": {
+            "id": 128,
+            "locale": "ar"
+        },
+        "129": {
+            "id": 129,
+            "locale": "ar"
+        },
+        "130": {
+            "id": 130,
+            "locale": "ar"
+        },
+        "131": {
+            "id": 131,
+            "locale": "ar"
+        },
+        "132": {
+            "id": 11,
+            "locale": "ar"
+        },
+        "133": {
+            "id": 133,
+            "locale": "ar"
+        }
+    },
+    "preserved": [
+        7,
+        12,
+        10,
+        13,
+        14,
+        15,
+        16,
+        11
+    ],
+    "created": [
+        51,
+        52,
+        53,
+        56,
+        57,
+        60,
+        64,
+        69,
+        72,
+        73,
+        74,
+        75,
+        76,
+        81,
+        82,
+        86,
+        87,
+        89,
+        91,
+        94,
+        98,
+        104,
+        107,
+        109,
+        111,
+        112,
+        113,
+        114,
+        115,
+        120,
+        121,
+        122,
+        123,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        133
+    ],
+    "unchanged": [],
+    "important_links": {
+        "preserved_other_links": 4,
+        "legacy_home_pages": 11,
+        "total": 15
+    },
+    "final_pages": 51,
+    "mode": "apply",
+    "isolated": false,
+    "completed_at": "2026-11-29T11:23:02+00:00"
+}

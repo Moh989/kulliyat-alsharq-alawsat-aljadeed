@@ -1,0 +1,16 @@
+@extends('admin.layout.app')
+@section('heading','بيانات الاتصال والفوتر')
+@section('main_content')
+@if(auth('admin')->user()->user_type==='admin')@include('admin.content.navigation')@else @include('admin.editorial.navigation')@endif
+<div class="card"><div class="card-body"><form method="post" action="{{ route('admin_content_contact_save') }}">@csrf
+<div class="row">
+@foreach(['ar'=>'العربية','en'=>'الإنكليزية'] as $lang=>$label)<div class="col-12 col-lg-6 mb-3"><label for="address-{{ $lang }}">عنوان الكلية — {{ $label }}</label><textarea class="form-control" id="address-{{ $lang }}" name="address_{{ $lang }}" required rows="3" maxlength="1000" dir="{{ $lang==='en'?'ltr':'rtl' }}">{{ old('address_'.$lang,\App\Support\SiteContent::address($lang==='en')) }}</textarea><label class="mt-3" for="footer-{{ $lang }}">النص التعريفي في الفوتر — {{ $label }}</label><textarea class="form-control" id="footer-{{ $lang }}" name="footer_{{ $lang }}" rows="3" maxlength="2000" dir="{{ $lang==='en'?'ltr':'rtl' }}">{{ old('footer_'.$lang,\App\Support\SiteContent::footerText($lang==='en')) }}</textarea></div>@endforeach
+<div class="col-12 col-lg-6 mb-3"><label for="content-email">البريد الرسمي</label><input class="form-control" type="email" id="content-email" name="email" required dir="ltr" value="{{ old('email',$setting->top_bar_email) }}"><label class="meuc-checkbox mt-2"><input type="hidden" name="email_visible" value="0"><input type="checkbox" name="email_visible" value="1" @checked(old('email_visible',$setting->top_bar_email_status==='Show'))> إظهار البريد في الموقع</label></div>
+<div class="col-12 col-lg-6 mb-3"><label for="content-phone">الهاتف</label><input class="form-control" type="tel" id="content-phone" name="phone" maxlength="60" dir="ltr" value="{{ old('phone',$setting->top_bar_tel) }}"></div>
+<div class="col-12 mb-3"><label for="content-map">رابط موقع الكلية على الخريطة</label><input class="form-control" type="url" name="map_url" id="content-map" required dir="ltr" value="{{ old('map_url',\App\Support\SiteContent::mapUrl()) }}"></div>
+</div><h2 class="h5 mt-3">الحسابات الاجتماعية</h2><p>أدخل الرابط الكامل للحساب الرسمي. اترك الحقل فارغاً لإخفاء حساب واحد.</p>
+<div class="row">@foreach(['facebook'=>['Facebook','https://facebook.com/'],'instagram'=>['Instagram','https://www.instagram.com/'],'youtube'=>['YouTube','https://www.youtube.com/'],'linkedin'=>['LinkedIn','https://www.linkedin.com/']] as $key=>$network)<div class="col-12 col-lg-6 mb-3"><label for="social-{{ $key }}">{{ $network[0] }}</label><input class="form-control" type="url" id="social-{{ $key }}" name="{{ $key }}" dir="ltr" placeholder="{{ $network[1] }}" value="{{ old($key,$setting->{'top_bar_'.$key}?$network[1].$setting->{'top_bar_'.$key}:'') }}"></div>@endforeach</div>
+<label class="meuc-checkbox"><input type="hidden" name="socials_visible" value="0"><input type="checkbox" name="socials_visible" value="1" @checked(old('socials_visible',$setting->top_bar_social_media_status==='Show'))> إظهار الحسابات الاجتماعية في الفوتر</label>
+<div class="mt-3"><button class="btn btn-primary">حفظ بيانات الاتصال والفوتر</button> <a class="btn btn-outline-primary" href="{{ route('admin_page_contact') }}">نص صفحة التواصل والخريطة المضمّنة</a></div>
+</form></div></div>
+@endsection

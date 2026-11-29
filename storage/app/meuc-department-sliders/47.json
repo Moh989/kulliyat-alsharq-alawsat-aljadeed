@@ -1,0 +1,46 @@
+{
+    "settings": {
+        "enabled": true,
+        "include_news": false,
+        "autoplay": true,
+        "pause_on_hover": true,
+        "show_controls": true,
+        "show_pagination": true,
+        "interval": 4,
+        "transition_ms": 1200,
+        "effect": "fade",
+        "mouse_effect": false,
+        "ken_burns": true,
+        "glyphs": true,
+        "mouse_strength": 18,
+        "height": 560,
+        "mobile_height": 600
+    },
+    "slides": [
+        {
+            "id": "department-intro",
+            "enabled": true,
+            "image": "uploads/meuc-dept-slide-47-cacf54556d88c2a9b9639e4aae33cfc7.jpg",
+            "position": "start",
+            "vertical": "center",
+            "title_size": "medium",
+            "overlay": "68",
+            "focal_x": "50",
+            "focal_y": "50",
+            "mobile_focal_x": "50",
+            "mobile_focal_y": "50",
+            "eyebrow_ar": "تشكيلات الكلية",
+            "eyebrow_en": "COLLEGE ADMINISTRATION",
+            "title_ar": "وحدة النشاطات الفنية",
+            "title_en": "Arts Activities Unit",
+            "description_ar": "",
+            "description_en": "",
+            "button_ar": "تعرّف على القسم",
+            "button_en": "About the department",
+            "button_url": "#department-overview",
+            "secondary_ar": "",
+            "secondary_en": "",
+            "secondary_url": ""
+        }
+    ]
+}

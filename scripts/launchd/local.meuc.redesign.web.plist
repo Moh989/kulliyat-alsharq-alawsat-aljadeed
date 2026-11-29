@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>local.meuc.redesign.web</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/caffeinate</string>
+		<string>-i</string>
+		<string>-s</string>
+		<string>/opt/homebrew/bin/php</string>
+		<string>-d</string>
+		<string>error_reporting=22527</string>
+		<string>-d</string>
+		<string>display_errors=0</string>
+		<string>-d</string>
+		<string>upload_max_filesize=32M</string>
+		<string>-d</string>
+		<string>post_max_size=48M</string>
+		<string>-S</string>
+		<string>0.0.0.0:8000</string>
+		<string>-t</string>
+		<string>/Users/photoshop/Desktop/موقع كلية الشرق الاوسط المطور/public</string>
+		<string>/Users/photoshop/Desktop/موقع كلية الشرق الاوسط المطور/scripts/local-preview-router.php</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/Users/photoshop</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>TZ</key>
+		<string>Asia/Baghdad</string>
+		<key>APP_ENV</key>
+		<string>local</string>
+		<key>MEUC_LOCAL_PREVIEW</key>
+		<string>true</string>
+		<key>DB_CONNECTION</key>
+		<string>sqlite</string>
+		<key>DB_DATABASE</key>
+		<string>/Users/photoshop/Desktop/موقع كلية الشرق الاوسط المطور/database/database.sqlite</string>
+		<key>MAIL_MAILER</key>
+		<string>log</string>
+		<key>QUEUE_CONNECTION</key>
+		<string>sync</string>
+		<key>LOG_CHANNEL</key>
+		<string>daily</string>
+	</dict>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>5</integer>
+	<key>ExitTimeOut</key>
+	<integer>10</integer>
+	<key>AbandonProcessGroup</key>
+	<false/>
+	<key>Umask</key>
+	<integer>63</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/photoshop/Desktop/موقع كلية الشرق الاوسط المطور/storage/logs/services/local-web.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/photoshop/Desktop/موقع كلية الشرق الاوسط المطور/storage/logs/services/local-web.err.log</string>
+</dict>
+</plist>

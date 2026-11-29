@@ -1,0 +1,6 @@
+<!DOCTYPE html><html lang="{{ $language }}" dir="{{ $language==='ar' ? 'rtl' : 'ltr' }}"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>معاينة السلايدر</title>
+<link rel="stylesheet" href="{{ asset('meuc-design/campus.css') }}?v={{ filemtime(public_path('meuc-design/campus.css')) }}"><style id="meuc-theme">{!! \App\Support\ThemePalette::fromSettings($global_setting_data)->frontCss() !!}</style><link rel="stylesheet" href="{{ asset('meuc-design/hero-slider.css') }}?v={{ filemtime(public_path('meuc-design/hero-slider.css')) }}">
+<style>html,body{margin:0;background:#102132}body{overflow-x:hidden}.meuc-hero-v3 .meuc-hero-bottom{bottom:26px}.meuc-hero-v3 .meuc-slides{height:100svh!important;min-height:100svh!important}</style>
+<script src="{{ asset('meuc-design/hero-slider.js') }}?v={{ filemtime(public_path('meuc-design/hero-slider.js')) }}" defer></script>
+</head><body class="meuc-site meuc-slider-preview">@include('front.partials.hero-slider',['heroDepartmentId'=>$department?->id,'heroLabel'=>$department?->{$language==='en'?'depart_title_en':'depart_title'}])<script src="{{ asset('meuc-design/slider-preview.js') }}" defer></script></body></html>

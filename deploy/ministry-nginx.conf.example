@@ -1,0 +1,49 @@
+# Deployment template for review; this file has NOT been installed on the live host.
+# The http{} block must contain these zones once, outside server{}:
+limit_req_zone $binary_remote_addr zone=meuc_pages:10m rate=20r/s;
+limit_req_zone $binary_remote_addr zone=meuc_forms:10m rate=6r/m;
+
+server {
+    listen 80;
+    server_name meuc.edu.iq www.meuc.edu.iq;
+    return 301 https://meuc.edu.iq$request_uri;
+}
+server {
+    listen 443 ssl;
+    server_name meuc.edu.iq www.meuc.edu.iq;
+    root /var/www/meuc/public;
+    index index.php;
+    ssl_certificate /etc/letsencrypt/live/meuc.edu.iq/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/meuc.edu.iq/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    server_tokens off;
+    client_max_body_size 48m;
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy strict-origin-when-cross-origin always;
+    add_header X-Frame-Options SAMEORIGIN always;
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    location ~ /\.(?!well-known) { deny all; }
+    location ~* ^/uploads/.*\.(php|phtml|phar|cgi|pl|py|sh)$ { deny all; }
+    location ~ ^/(storage|vendor|\.env|artisan|composer\.) { deny all; }
+    location ~ ^/(contact/send-email|feedback/(alumni|employer)|admin/login-submit)$ {
+        limit_req zone=meuc_forms burst=3 nodelay;
+        limit_req_status 429;
+        try_files $uri /index.php?$query_string;
+    }
+    location / {
+        limit_req zone=meuc_pages burst=40 nodelay;
+        try_files $uri $uri/ /index.php?$query_string;
+    }
+    location ~ \.php$ {
+        try_files $uri =404;
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass unix:/run/php/meuc-fpm.sock;
+        fastcgi_hide_header X-Powered-By;
+    }
+}
+# These controls do not substitute for a verified hosting firewall/WAF, upstream
+# DDoS protection, penetration testing, certificate monitoring, or tested backups.
+# Before deployment: adapt paths/socket, use a currently supported PHP/Laravel stack,
+# set APP_ENV=production, APP_DEBUG=false, SESSION_SECURE_COOKIE=true and configure SMTP.
+# Run nginx -t and stage a certificate/headers/restore test before enabling this server.

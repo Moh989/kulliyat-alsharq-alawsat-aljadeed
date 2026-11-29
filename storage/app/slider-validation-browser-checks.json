@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-28T09:48:26.865Z",
+  "passed": [
+    "Sign in to isolated admin",
+    "New slide form opens",
+    "Missing button links return to editor",
+    "Both server errors are distinct and readable in Arabic",
+    "Errors appear beside both link fields",
+    "Rejected addition preserves slider configuration",
+    "Main link becomes required for Arabic label",
+    "Secondary link becomes required for English-only label",
+    "Browser focuses the missing link before submitting",
+    "Client validation prevents an incomplete submission",
+    "Error form fits phone",
+    "New slide saves after entering valid links",
+    "Both destinations are saved correctly",
+    "Clearing labels makes the button optional",
+    "Slide edits retain the current image",
+    "New slide form opens",
+    "A second slide saves with no action buttons",
+    "Added slide is present in the public homepage",
+    "Empty buttons stay hidden publicly",
+    "No browser JavaScript errors"
+  ],
+  "errors": []
+}

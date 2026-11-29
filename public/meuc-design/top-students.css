@@ -1,0 +1,37 @@
+/* Compact filters and a quiet, manually browsed honours gallery. */
+.meuc-home-top-students{scroll-margin-top:140px}
+.meuc-home-top-students .meuc-section-heading{flex-direction:row;justify-content:space-between;align-items:center;gap:18px;text-align:start;margin-bottom:26px}
+.meuc-home-top-students .meuc-section-heading>div:first-child{min-width:0}
+.meuc-student-filters{display:flex;flex-direction:column;gap:8px;padding:0 0 14px;border-bottom:1px solid var(--meuc-rule);min-width:0}
+.meuc-student-filter-row{display:grid;grid-template-columns:120px minmax(0,1fr);align-items:center;gap:12px;min-width:0}
+.meuc-student-filter-label{margin:0;font-size:.8rem;font-weight:500;color:var(--meuc-muted)}
+.meuc-student-filter-options{display:flex;align-items:center;gap:4px;min-width:0;overflow-x:auto;scrollbar-width:thin;overscroll-behavior-x:contain}
+body.meuc-site .meuc-student-filter-button{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;min-height:44px;padding:10px 14px;border:0;border-bottom:2px solid transparent;border-radius:0;background:transparent;color:var(--meuc-muted)!important;font-size:.83rem;font-weight:500;line-height:1.6;white-space:nowrap;text-decoration:none!important;transition:color .16s ease,background-color .16s ease}
+body.meuc-site .meuc-student-filter-button:hover{color:var(--meuc-ink)!important;background:var(--meuc-paper)}
+body.meuc-site .meuc-student-filter-button[aria-current=true]{color:var(--meuc-ink)!important;border-bottom-color:var(--meuc-gold);font-weight:700}
+.meuc-student-results-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:12px 0 20px}
+.meuc-student-results-bar .meuc-student-results{margin:0;font-size:.78rem;color:var(--meuc-muted)}
+.meuc-student-results [data-student-count]{color:var(--meuc-ink);font-weight:700;font-variant-numeric:tabular-nums}
+.meuc-student-reset{display:inline-flex;align-items:center;min-height:40px;font-size:.78rem;color:var(--meuc-muted)!important;text-decoration:underline;text-underline-offset:4px}
+.meuc-student-reset:hover{color:var(--meuc-ink)!important}
+.meuc-student-navigation{display:flex;align-items:center;gap:8px;flex-shrink:0}
+body.meuc-site .meuc-student-step{display:grid;place-content:center;width:44px;height:44px;padding:0;border:1px solid var(--meuc-rule);border-radius:10px;background:#fff;color:var(--meuc-ink);font-size:.9rem;cursor:pointer;transition:background-color .16s ease,border-color .16s ease}
+.meuc-student-step:disabled{opacity:.3;cursor:default}
+body.meuc-site .meuc-student-step:not(:disabled):hover{background:var(--meuc-paper);border-color:var(--meuc-ink)}
+.meuc-home-top-students .meuc-student-track{display:flex;align-items:stretch;gap:20px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:2px;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#c5cdd6 transparent;padding:4px 2px 14px;min-width:0}
+.meuc-student-track::-webkit-scrollbar{height:5px}
+.meuc-student-track::-webkit-scrollbar-thumb{background:#c5cdd6;border-radius:5px}
+.meuc-home-top-students .meuc-student-card{flex:0 0 calc((100% - 60px)/4);min-width:0;padding:0;border:0;border-radius:0;background:transparent;text-align:start;scroll-snap-align:start;box-shadow:none;transition:none}
+.meuc-home-top-students .meuc-student-card:hover{transform:none;box-shadow:none}
+.meuc-home-top-students .meuc-student-portrait{aspect-ratio:1;border:1px solid var(--meuc-rule);border-radius:12px;overflow:hidden;background:var(--meuc-paper)}
+.meuc-home-top-students .meuc-student-portrait img{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:contain;border-radius:0}
+.meuc-home-top-students .meuc-student-placeholder{height:100%;border-radius:0;font-size:3rem}
+.meuc-home-top-students .meuc-student-rank{inset-inline-start:10px;inset-block-end:10px;padding:5px 10px;font-size:.66rem;border-radius:6px}
+.meuc-student-caption{padding:14px 2px 0}
+.meuc-home-top-students .meuc-student-caption h3{margin:0 0 5px;font-size:.96rem;line-height:1.8;color:var(--meuc-ink)}
+.meuc-home-top-students .meuc-student-caption p{font-size:.79rem;line-height:1.8}
+.meuc-home-top-students .meuc-student-caption .meuc-student-year,.meuc-home-top-students .meuc-student-caption .meuc-student-gpa{margin-top:4px;font-size:.75rem}
+@media(max-width:1100px){.meuc-home-top-students .meuc-student-card{flex-basis:calc((100% - 40px)/3)}}
+@media(max-width:800px){.meuc-home-top-students .meuc-student-card{flex-basis:calc((100% - 20px)/2)}.meuc-student-filter-row{grid-template-columns:100px minmax(0,1fr)}}
+@media(max-width:575px){.meuc-home-top-students{scroll-margin-top:110px}.meuc-home-top-students .meuc-section-heading{gap:14px;margin-bottom:20px}.meuc-student-navigation{gap:6px}.meuc-student-filter-row{grid-template-columns:minmax(0,1fr);gap:0}.meuc-student-filters{gap:8px;padding-bottom:10px}.meuc-student-filter-label{font-size:.74rem}.meuc-student-results-bar{margin:8px 0 14px}.meuc-home-top-students .meuc-student-track{gap:16px}.meuc-home-top-students .meuc-student-card{flex-basis:82%}.meuc-student-caption{padding-top:12px}}
+@media(prefers-reduced-motion:reduce){body.meuc-site .meuc-student-filter-button,body.meuc-site .meuc-student-step{transition:none!important}.meuc-home-top-students .meuc-student-track{scroll-behavior:auto;scroll-snap-type:none}}

@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "Temporary administrator authentication",
+    "Real programme document exceeds previous upload limit",
+    "32 MiB upload configuration accepts 25806073 byte programme PDF",
+    "Draft upload remains inaccessible to the public",
+    "Reviewed document can be published",
+    "Published download matches original SHA256",
+    "Archive action succeeds",
+    "Archived document is no longer publicly accessible",
+    "Ministry admin fits 390: /admin/ministry",
+    "Ministry admin fits 390: /admin/ministry/resources/154/edit",
+    "Ministry admin fits 1440: /admin/ministry",
+    "Ministry admin fits 1440: /admin/ministry/resources/154/edit"
+  ],
+  "uploadBytes": 25806073
+}

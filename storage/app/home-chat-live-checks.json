@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "No Tawk network request before click",
+    "Real Tawk SDK loads and opens from launcher",
+    "Real conversation panel fits the mobile viewport",
+    "Opening the mobile menu minimizes the native chat without losing the conversation",
+    "Native minimize restores branded launcher",
+    "Real widget opens on desktop"
+  ],
+  "csp": [],
+  "errors": [],
+  "externalMessagesSent": false,
+  "engine": "WebKit",
+  "status": "online",
+  "requests": 42,
+  "passed": 6
+}

@@ -1,0 +1,48 @@
+/* استوديو الأقسام: builds on slider-admin.css (.slider-studio / .studio-*) and adds the department preview. */
+.dept-studio .studio-slide-item.is-hidden > a { opacity: .55; }
+.dept-studio .studio-slide-item > a[aria-current=page] { background: #faf6ef; }
+.dept-thumb { display: grid; place-content: center; width: 55px; height: 48px; flex-shrink: 0; border-radius: 3px; background: #1c3247; color: #e0b04b; font-size: 17px; }
+.dept-section-toggle { display: flex; flex-direction: column; gap: 12px; }
+.dept-section-toggle .studio-switch { font-size: 11px; }
+.dept-section-toggle .studio-secondary { min-height: 36px; padding: 6px 14px; align-self: flex-start; }
+.dept-section-toggle p { margin: 0; }
+.dept-empty { text-align: center; padding: 48px 24px; }
+.dept-empty h3 { font-size: 16px; }
+.dept-empty .studio-primary { display: inline-block; margin-top: 18px; color: #fff !important; }
+.dept-remove { margin-top: 14px; color: #8a4a40; }
+.dept-link { display: inline-flex; align-items: center; color: #1c3247 !important; }
+
+/* Preview: the large desktop panel and the phone card, both drawn from the same settings. */
+.dept-preview-stage { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 18px; align-items: end; padding: 18px; background: #e9edf0; }
+.dept-frame { margin: 0; min-width: 0; }
+.dept-frame figcaption { margin-top: 8px; font-size: 10px; color: #6f7d88; text-align: center; }
+.dept-mock {
+    position: relative; overflow: hidden; isolation: isolate; cursor: crosshair;
+    border-radius: 8px; background: linear-gradient(150deg, #2c567e 0%, #1c3247 46%, #182b3c 100%);
+    box-shadow: 0 18px 40px -24px #0b1724; color: #fff;
+}
+.dept-frame-desktop .dept-mock { aspect-ratio: 760 / 540; }
+.dept-frame-mobile .dept-mock { aspect-ratio: 335 / 420; }
+.dept-mock::before { content: ''; position: absolute; inset: 0 0 auto; height: 2px; z-index: 2; background: linear-gradient(90deg, transparent, #c88d33 30%, #c88d33 70%, transparent); }
+.dept-mock img { position: absolute; inset: 0; z-index: -3; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: var(--x) var(--y); }
+.dept-mock-shade { position: absolute; inset: 0; z-index: -2; display: none; pointer-events: none;
+    background:
+        linear-gradient(to left, rgb(20 35 50 / .55), rgb(20 35 50 / 0) 68%),
+        linear-gradient(0deg, rgb(20 35 50 / calc(var(--shade) + .3)) 0%, rgb(20 35 50 / var(--shade)) 48%, rgb(20 35 50 / calc(var(--shade) * .35)) 100%);
+}
+.dept-mock.has-photo .dept-mock-shade { display: block; }
+.dept-mock-art { position: absolute; z-index: -1; inset-inline-end: 4%; inset-block-end: -6%; font-size: 9em; line-height: 1; color: #c88d33; opacity: .1; transform: rotate(-8deg); pointer-events: none; }
+.dept-frame-desktop .dept-mock-art { font-size: 13em; }
+.dept-mock.has-photo .dept-mock-art { display: none; }
+.dept-mock-icon { position: absolute; inset-inline-start: 6%; inset-block-start: 7%; display: grid; place-content: center; width: 38px; height: 38px; border-radius: 5px; background: #c88d33; color: #142332; font-size: 16px; }
+.dept-mock-copy { position: absolute; inset-inline: 6%; inset-block-end: 8%; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; pointer-events: none; }
+.dept-mock-copy small { font-size: 8px; letter-spacing: .14em; text-transform: uppercase; color: #e0b04b; direction: ltr; }
+.dept-mock-copy strong { font-size: 19px; font-weight: 700; line-height: 1.5; color: #fff; }
+.dept-frame-mobile .dept-mock-copy strong { font-size: 14px; }
+.dept-mock-copy em { font-style: normal; margin-top: 8px; padding: 6px 12px; border-radius: 4px; background: #c88d33; color: #142332; font-size: 10px; font-weight: 600; }
+.dept-mock-dot { position: absolute; z-index: 3; display: none; left: var(--x); top: var(--y); width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 2px #c88d33, 0 2px 8px #0008; pointer-events: none; }
+.dept-mock.has-photo .dept-mock-dot { display: block; }
+.dept-mock:not(.has-photo) { cursor: default; }
+
+@media (max-width: 1199px) { .dept-preview-stage { grid-template-columns: minmax(0, 1fr) 170px; } }
+@media (max-width: 767px) { .dept-preview-stage { grid-template-columns: 1fr; } .dept-frame-mobile { max-width: 240px; margin-inline: auto; } }

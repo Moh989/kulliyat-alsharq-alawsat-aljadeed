@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-11-29T11:26:46.737307+00:00",
+  "isolated": false,
+  "source_urls_checked": 66,
+  "files_sha256_checked": 57,
+  "existing_pages_preserved": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "final_pages": 51,
+  "errors": []
+}
