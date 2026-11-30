@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 class InstitutionalResource extends Model
 {
     protected $guarded = ['id'];
-    protected $casts = ['metadata' => 'array', 'published_at' => 'date', 'reviewed_at' => 'datetime', 'show_on_home'=>'boolean', 'sort_order'=>'integer'];
+    protected $casts = ['metadata' => 'array', 'published_at' => 'date', 'reviewed_at' => 'datetime', 'show_on_home'=>'boolean', 'sort_order'=>'integer', 'department_id'=>'integer'];
 
     public function department()
     {

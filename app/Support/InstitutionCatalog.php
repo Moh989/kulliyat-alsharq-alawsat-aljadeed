@@ -27,6 +27,8 @@ final class InstitutionCatalog
     {
         return [
             'official_email' => ['البريد الرسمي', 'Official email'],
+            'lecturer' => ['اسم التدريسي (للمحاضرات)', 'Lecturer (for lectures)'],
+            'faculty_id' => ['البروفايل المرتبط بالمحاضرة', 'Linked faculty profile'],
             'specialism' => ['التخصص العام والدقيق', 'Specialism'],
             'qualification' => ['الشهادة واللقب العلمي', 'Qualification and academic rank'],
             'scholar_url' => ['رابط Google Scholar', 'Google Scholar profile'],

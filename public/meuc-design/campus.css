@@ -149,133 +149,139 @@ html[dir=ltr] .meuc-resource::after, html[dir=ltr] .meuc-path-arrow::before,
 html[dir=ltr] .meuc-aside-link::after, html[dir=ltr] .meuc-footer-links a::before { content: "\f061"; }
 
 /* ----- Header ----------------------------------------------------------- */
-/* v3: gold utility strip over a solid navy header (was navy strip over a white header). */
+/* v4 navbar (2026-11-30): a quieter, typographic header. Hairlines instead of boxed buttons,
+   plain text instead of icon chips, and a single gold accent: the line under the current or
+   open menu item. v3 is kept in .design-backup/navbar-refine-*. */
 .meuc-header {
+    --meuc-on-ink-soft: rgb(255 255 255 / .78);
+    --meuc-on-ink-faint: rgb(255 255 255 / .6);
+    --meuc-ink-line: rgb(255 255 255 / .12);
     position: sticky;
     inset-block-start: 0;
     z-index: 50;
     background: var(--meuc-ink);
     color: #fff;
-    border-block-end: 0;
-    transition: box-shadow .35s var(--meuc-ease), background-color .35s;
+    transition: box-shadow .3s var(--meuc-ease);
 }
-.meuc-header.is-scrolled { background: var(--meuc-ink-800); box-shadow: 0 10px 28px -16px rgb(var(--meuc-shade-rgb) / .7); }
+.meuc-header.is-scrolled { box-shadow: 0 14px 30px -20px rgb(var(--meuc-shade-rgb) / .9); }
+
+/* Utility strip: small text links divided by hairlines; no icons. */
 .meuc-utility {
     background: var(--meuc-ink-900);
-    color: #dfe6ec;
-    font-size: .8rem;
-    position: relative;
-    border-block-end: 1px solid rgb(255 255 255 / .08);
+    color: var(--meuc-on-ink-faint);
+    font-size: .76rem;
+    border-block-end: 1px solid var(--meuc-ink-line);
 }
-.meuc-utility::after { content: none; }
-.meuc-utility-inner {
-    display: flex; justify-content: space-between; gap: 20px; align-items: center; min-height: 38px;
-}
-.meuc-utility-place { display: inline-flex; align-items: center; gap: 9px; }
-.meuc-utility-place i { color: var(--meuc-light-gold); font-size: .8rem; }
-.meuc-utility-links { display: flex; align-items: center; gap: 4px; }
-.meuc-utility-links a {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 5px 12px; border-radius: var(--meuc-r-sm); color: #dfe6ec;
-}
-.meuc-utility-links a:hover { background: rgb(255 255 255 / .08); color: #fff !important; }
-.meuc-utility-links i { color: var(--meuc-light-gold); font-size: .78rem; }
+.meuc-utility-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 36px; }
+.meuc-utility i { display: none; }
+.meuc-utility-place { display: inline-flex; align-items: center; }
+.meuc-utility-links { display: flex; align-items: center; margin-inline-end: -14px; }
+.meuc-utility-links a { display: block; padding: 1px 14px; line-height: 1.5; color: var(--meuc-on-ink-soft); }
+html[dir=rtl] .meuc-utility-links a + a { border-right: 1px solid var(--meuc-ink-line); }
+html[dir=ltr] .meuc-utility-links a + a { border-left: 1px solid var(--meuc-ink-line); }
+.meuc-utility-links a:hover { color: #fff !important; }
 .meuc-utility-links .meuc-ltr { direction: ltr; }
+
 .meuc-header-inner {
-    display: flex; align-items: center; justify-content: space-between; gap: 22px;
+    display: flex; align-items: center; justify-content: space-between; gap: 24px;
     min-height: var(--meuc-header-h);
-    transition: min-height .35s var(--meuc-ease);
+    transition: min-height .3s var(--meuc-ease);
 }
-.meuc-header.is-scrolled .meuc-header-inner { min-height: 76px; }
+.meuc-header.is-scrolled .meuc-header-inner { min-height: 68px; }
+
+/* Brand. The base rules are shared with the footer; the header refines them below. */
 .meuc-brand { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
 .meuc-brand img {
     width: 66px; height: 66px; object-fit: contain;
     background: #fff; border-radius: 50%; box-shadow: 0 0 0 3px rgb(var(--meuc-accent-rgb) / .55);
-    transition: width .35s var(--meuc-ease), height .35s var(--meuc-ease);
+    transition: width .3s var(--meuc-ease), height .3s var(--meuc-ease);
 }
-.meuc-header.is-scrolled .meuc-brand img { width: 54px; height: 54px; }
 .meuc-brand > span { max-width: 250px; display: block; }
 .meuc-brand strong { display: block; font-size: 1.12rem; font-weight: 700; line-height: 1.5; color: #fff; }
 .meuc-brand small {
     display: block; font-size: .6rem; letter-spacing: .16em; margin-block-start: 4px;
     direction: ltr; color: var(--meuc-light-gold); font-weight: 700;
 }
-.meuc-header .meuc-brand:hover strong { color: var(--meuc-light-gold); }
-.meuc-header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+/* Header lock-up: crest, a hairline, then the name. */
+.meuc-header .meuc-brand { gap: 16px; }
+.meuc-header .meuc-brand img { width: 58px; height: 58px; box-shadow: 0 0 0 1px rgb(255 255 255 / .18); }
+.meuc-header.is-scrolled .meuc-brand img { width: 46px; height: 46px; }
+.meuc-header .meuc-brand > span { max-width: 290px; padding-inline-start: 16px; border-inline-start: 1px solid var(--meuc-ink-line); }
+.meuc-header .meuc-brand strong { font-size: 1.1rem; line-height: 1.45; }
+.meuc-header .meuc-brand small { font-size: .58rem; letter-spacing: .2em; margin-block-start: 6px; text-transform: uppercase; }
+
+/* Actions: borderless controls; on desktop the search becomes a quiet field and the language a word. */
+.meuc-header-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
 .meuc-language button, .meuc-icon-button {
-    display: grid; place-content: center; min-width: 44px; min-height: 44px;
-    background: transparent; border: 1px solid rgba(255, 255, 255, .35); border-radius: var(--meuc-r-control);
-    color: #fff; font-size: .9rem;
-    transition: background-color .2s, border-color .2s, color .2s;
+    display: inline-grid; place-content: center; min-width: 44px; min-height: 44px; padding: 0;
+    background: transparent; border: 0; border-radius: var(--meuc-r-control);
+    color: var(--meuc-on-ink-soft); font-size: .95rem;
+    transition: color .2s, background-color .2s, border-color .2s;
 }
-.meuc-language button { font-weight: 700; padding-inline: 14px; font-size: .85rem; letter-spacing: .02em; }
-.meuc-icon-button:hover, .meuc-language button:hover { background: rgba(255, 255, 255, .1); border-color: #fff; color: #fff; }
-.meuc-icon-button:active, .meuc-language button:active { background: rgba(255, 255, 255, .18); }
-.meuc-icon-button[aria-expanded=true] { background: var(--meuc-light-gold); border-color: var(--meuc-light-gold); color: var(--meuc-on-accent); }
+.meuc-language button { padding-inline: 10px; font-size: .84rem; font-weight: 700; letter-spacing: .03em; }
+.meuc-icon-button:hover, .meuc-language button:hover { color: #fff; background: rgb(255 255 255 / .07); }
+.meuc-icon-button:active, .meuc-language button:active { background: rgb(255 255 255 / .12); }
+.meuc-icon-button[aria-expanded=true] { color: #fff; background: rgb(255 255 255 / .1); }
+.meuc-lang-long, .meuc-search-hint { display: none; }
 /* Keyboard focus on the navy header uses gold; inside the white dropdowns / drawer it stays navy-blue. */
 body.meuc-site .meuc-brand:focus-visible, body.meuc-site .meuc-header-actions :focus-visible { outline-color: var(--meuc-light-gold); }
 body.meuc-site .meuc-utility :focus-visible { outline-color: var(--meuc-light-gold); }
 
-/* Primary navigation */
-.meuc-nav-list { display: flex; align-items: center; gap: 26px; list-style: none; margin: 0; padding: 0; }
+/* Primary navigation (shared by the desktop bar and the drawer; colours for the bar are set ≥ 1280px). */
+.meuc-nav-list { display: flex; align-items: center; gap: 30px; list-style: none; margin: 0; padding: 0; }
 .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary {
-    font-size: .9rem; font-weight: 700; white-space: nowrap;
-    padding: 24px 0; display: block; position: relative; color: var(--meuc-ink);
-    transition: color .25s;
+    display: flex; align-items: center; position: relative; white-space: nowrap;
+    padding: 15px 0; font-size: .92rem; font-weight: 400; color: var(--meuc-ink);
+    transition: color .2s !important;
 }
+/* The accent line: shown for the open menu and the current page, never as a hover effect. */
 .meuc-nav-list > li > a::before, .meuc-nav-list > li > details > summary::before {
-    content: ''; position: absolute; inset-inline: 0; inset-block-end: 12px; height: 3px;
-    background: var(--meuc-light-gold);
-    border-radius: 0; transform: scaleX(0); transition: transform .25s var(--meuc-ease);
+    content: ''; position: absolute; inset-inline: 0; inset-block-end: 0; height: 2px;
+    background: var(--meuc-light-gold); opacity: 0; transition: opacity .2s;
 }
-.meuc-nav-list > li > a:hover::before, .meuc-nav-list > li > details > summary:hover::before,
-.meuc-nav-list > li > a[aria-current=page]::before, .meuc-nav-list > li > details[open] > summary::before { transform: scaleX(1); }
-.meuc-nav-list > li > a:hover, .meuc-nav-list > li > details > summary:hover, .meuc-nav-list > li > details[open] > summary { color: var(--meuc-ink-700); }
-.meuc-nav-list a[aria-current=page] { color: var(--meuc-ink); }
+.meuc-nav-list > li > details > summary::before { inset-inline-end: 14px; }
+.meuc-nav-list > li > a[aria-current=page]::before,
+.meuc-nav-list > li > details:has([aria-current=page]) > summary::before,
+.meuc-nav-list > li > details[open] > summary::before { opacity: 1; }
 .meuc-navigation ul { list-style: none; }
 .meuc-navigation summary { list-style: none; }
 .meuc-navigation summary::-webkit-details-marker { display: none; }
 .meuc-navigation summary::after {
-    content: ''; display: inline-block; width: 6px; height: 6px;
-    border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor;
-    transform: rotate(45deg); margin-inline-start: 9px; vertical-align: 4px;
-    transition: transform .25s var(--meuc-ease);
+    content: ''; display: inline-block; flex: 0 0 auto; width: 5px; height: 5px;
+    border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+    transform: translateY(-2px) rotate(45deg); margin-inline-start: 9px; opacity: .65;
+    transition: transform .2s var(--meuc-ease), opacity .2s;
 }
-.meuc-navigation details[open] > summary::after { transform: rotate(225deg); vertical-align: 0; }
+.meuc-navigation details[open] > summary::after { transform: translateY(1px) rotate(225deg); opacity: 1; }
 .meuc-nav-group { position: relative; }
+
+/* Dropdowns: a plain white sheet hanging from the bar; the item text lines up with the menu label. */
 .meuc-dropdown {
-    position: absolute; inset-block-start: calc(100% - 4px); inset-inline-start: 0;
-    background: #fff; color: var(--meuc-ink); border: 1px solid var(--meuc-rule); border-radius: 0 0 var(--meuc-r-lg) var(--meuc-r-lg);
-    width: 300px; box-shadow: 0 24px 48px -20px rgb(var(--meuc-ink-900-rgb) / .45); padding: 8px; margin: 0;
+    position: absolute; inset-block-start: 100%; inset-inline-start: -20px;
+    width: 300px; margin: 0; padding: 8px;
+    background: #fff; color: var(--meuc-ink);
+    border: 1px solid rgb(var(--meuc-ink-900-rgb) / .08); border-block-start: 0;
+    border-radius: 0 0 var(--meuc-r-lg) var(--meuc-r-lg);
+    box-shadow: 0 2px 4px rgb(var(--meuc-ink-900-rgb) / .04), 0 22px 44px -16px rgb(var(--meuc-ink-900-rgb) / .32);
     max-height: 68vh; overflow-y: auto; overscroll-behavior: contain;
-    animation: meuc-drop .26s var(--meuc-ease);
+    animation: meuc-sheet .18s var(--meuc-ease);
 }
-.meuc-dropdown { border-block-start: 3px solid var(--meuc-light-gold); }
-.meuc-dropdown::before { content: none; }
-.meuc-dropdown-end { inset-inline-start: auto; inset-inline-end: 0; }
-/* Academic departments: a two-column panel on wide screens. */
-.meuc-dropdown-wide { width: 560px; }
-@media (min-width: 1280px) { .meuc-dropdown-wide { display: grid; grid-template-columns: 1fr 1fr; column-gap: 6px; } .meuc-dropdown.meuc-dropdown-wide > li + li { border-block-start: 0; } .meuc-dropdown.meuc-dropdown-wide > li { border-block-end: 1px solid var(--meuc-paper); } }
+.meuc-dropdown-end { inset-inline-start: auto; inset-inline-end: -20px; }
+/* Academic departments: a two-column sheet on wide screens. */
+.meuc-dropdown-wide { width: 580px; }
+@media (min-width: 1280px) { .meuc-dropdown-wide { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4px; align-items: start; } }
 .meuc-dropdown a, .meuc-dropdown summary {
     position: relative; display: flex; align-items: center; gap: 10px;
-    padding: 10px 14px; font-size: .9rem; font-weight: 400; white-space: normal;
+    padding: 9px 12px; font-size: .9rem; font-weight: 400; white-space: normal;
     border-radius: var(--meuc-r-sm); line-height: 1.6; color: var(--meuc-ink);
+    transition: background-color .15s, color .15s !important;
 }
-/* Small accent diamond before each link (decorative). */
-.meuc-dropdown a::before {
-    content: ''; flex: 0 0 auto; width: 6px; height: 6px; transform: rotate(45deg);
-    background: var(--meuc-light-gold); opacity: .55; transition: opacity .15s;
-}
-.meuc-dropdown a:hover::before, .meuc-dropdown a[aria-current=page]::before { opacity: 1; }
-.meuc-dropdown li + li { border-block-start: 1px solid var(--meuc-paper); }
 .meuc-navigation .meuc-dropdown, .meuc-navigation .meuc-dropdown summary { color: var(--meuc-ink); }
-.meuc-dropdown summary { display: flex; align-items: center; justify-content: space-between; font-weight: 700; }
-.meuc-dropdown a, .meuc-dropdown summary { transition: background-color .15s, color .15s, box-shadow .15s, padding .2s var(--meuc-ease) !important; }
-.meuc-dropdown a:hover, .meuc-dropdown summary:hover { background: var(--meuc-blue-tint); color: var(--meuc-ink); box-shadow: inset 3px 0 0 var(--meuc-light-gold); padding-inline-start: 18px; }
-html[dir=rtl] .meuc-dropdown a:hover, html[dir=rtl] .meuc-dropdown summary:hover { box-shadow: inset -3px 0 0 var(--meuc-light-gold); }
-.meuc-dropdown a[aria-current=page] { background: var(--meuc-blue-tint); box-shadow: inset 3px 0 0 var(--meuc-light-gold); }
-html[dir=rtl] .meuc-dropdown a[aria-current=page] { box-shadow: inset -3px 0 0 var(--meuc-light-gold); }
-.meuc-dropdown ul { margin: 2px 0 6px; margin-inline-start: 14px; padding: 0; padding-inline-start: 6px; border-inline-start: 1px solid var(--meuc-rule); }
+.meuc-dropdown summary { justify-content: space-between; font-weight: 700; }
+.meuc-dropdown a:hover, .meuc-dropdown summary:hover { background: var(--meuc-paper); color: var(--meuc-ink); }
+.meuc-dropdown a[aria-current=page] { background: var(--meuc-blue-tint); font-weight: 700; }
+.meuc-dropdown ul { margin: 2px 0 6px; margin-inline-start: 12px; padding: 0; padding-inline-start: 8px; border-inline-start: 1px solid var(--meuc-rule); }
+
 .meuc-menu-toggle, .meuc-mobile-nav-title, .meuc-mobile-nav-bottom { display: none; }
 .meuc-menu-lines, .meuc-menu-lines::after, .meuc-menu-lines::before {
     display: block; width: 20px; height: 2px; background: currentColor; border-radius: 2px;
@@ -287,31 +293,41 @@ html[dir=rtl] .meuc-dropdown a[aria-current=page] { box-shadow: inset -3px 0 0 v
 .meuc-menu-toggle[aria-expanded=true] .meuc-menu-lines::before { inset-block-start: 0; transform: rotate(45deg); }
 .meuc-menu-toggle[aria-expanded=true] .meuc-menu-lines::after { inset-block-start: 0; transform: rotate(-45deg); }
 
-/* Desktop: top-level links sit on the navy bar. (Below 1280px they live in the white drawer.) */
+/* Desktop: two tiers on the navy bar — brand and actions, then the menu under a hairline.
+   (Below 1280px the menu lives in the white drawer.) */
 @media (min-width: 1280px) {
-    .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary { color: #fff; }
+    .meuc-header .meuc-header-inner { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; row-gap: 0; min-height: 0; }
+    .meuc-header-inner > .meuc-brand { grid-area: 1 / 1; justify-self: start; padding-block: 16px; }
+    .meuc-header-inner > .meuc-header-actions { grid-area: 1 / 2; }
+    .meuc-header-inner > .meuc-navigation { grid-area: 2 / 1 / 3 / 3; min-width: 0; border-block-start: 1px solid var(--meuc-ink-line); }
+    .meuc-header.is-scrolled .meuc-header-inner > .meuc-brand { padding-block: 10px; }
+
+    .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary { color: var(--meuc-on-ink-soft); }
     .meuc-nav-list > li > a:hover, .meuc-nav-list > li > details > summary:hover,
-    .meuc-nav-list > li > details[open] > summary { color: var(--meuc-light-gold); }
-    .meuc-nav-list > li > a[aria-current=page] { color: #fff; }
-    .meuc-nav-list > li > a::before, .meuc-nav-list > li > details > summary::before { inset-block-end: 0; height: 4px; }
-    /* Hover: each item is a full-height tab, with a soft highlight and the gold bar growing from the centre.
-       The side padding replaces the old gap, so the bar's overall width is unchanged. */
-    .meuc-nav-list { gap: 2px; }
-    .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary {
-        padding-block: 34px; padding-inline: 12px;
-        transition: color .2s, background-color .2s !important;
-    }
-    .meuc-nav-list > li > a:hover, .meuc-nav-list > li > details > summary:hover,
-    .meuc-nav-list > li > details[open] > summary { background-color: rgba(255, 255, 255, .08); }
-    .meuc-nav-list > li > a[aria-current=page] { background-color: rgba(255, 255, 255, .04); }
-    .meuc-nav-list > li > details > summary:hover::after, .meuc-nav-list > li > details[open] > summary::after { border-color: var(--meuc-light-gold); }
-    .meuc-header.is-scrolled .meuc-nav-list > li > a, .meuc-header.is-scrolled .meuc-nav-list > li > details > summary { padding-block: 24px; }
-    .meuc-dropdown { inset-block-start: 100%; }
-    html[dir=ltr] .meuc-header-inner { gap: 14px; }
-    html[dir=ltr] .meuc-header .meuc-brand > span { max-width: 160px; }
-    html[dir=ltr] .meuc-nav-list > li > a,
-    html[dir=ltr] .meuc-nav-list > li > details > summary { font-size: .82rem; padding-inline: 6px; }
+    .meuc-nav-list > li > details[open] > summary,
+    .meuc-nav-list > li > a[aria-current=page],
+    .meuc-nav-list > li > details:has([aria-current=page]) > summary { color: #fff; }
+    .meuc-header.is-scrolled .meuc-nav-list > li > a, .meuc-header.is-scrolled .meuc-nav-list > li > details > summary { padding-block: 12px; }
     body.meuc-site .meuc-nav-list > li > a:focus-visible, body.meuc-site .meuc-nav-list > li > details > summary:focus-visible { outline-color: var(--meuc-light-gold); }
+
+    .meuc-header .meuc-search-toggle {
+        order: 1; display: inline-flex; align-items: center; justify-content: flex-start; gap: 10px;
+        min-width: 232px; min-height: 40px; padding-inline: 14px;
+        border: 1px solid var(--meuc-ink-line); background: rgb(255 255 255 / .05);
+        color: var(--meuc-on-ink-faint); font-size: .84rem;
+    }
+    .meuc-header .meuc-search-toggle i { font-size: .8rem; }
+    .meuc-header .meuc-search-toggle:hover { border-color: rgb(255 255 255 / .26); background: rgb(255 255 255 / .08); color: var(--meuc-on-ink-soft); }
+    .meuc-header .meuc-search-toggle[aria-expanded=true] { border-color: rgb(255 255 255 / .32); background: rgb(255 255 255 / .1); color: #fff; }
+    .meuc-search-hint { display: inline; }
+    .meuc-header .meuc-language { order: 2; margin-inline-start: 10px; padding-inline-start: 10px; border-inline-start: 1px solid var(--meuc-ink-line); }
+    .meuc-header .meuc-language button { font-weight: 400; font-size: .86rem; letter-spacing: 0; padding-inline: 8px; }
+    .meuc-lang-long { display: inline; }
+    .meuc-lang-short { display: none; }
+
+    html[dir=ltr] .meuc-nav-list { gap: 24px; }
+    html[dir=ltr] .meuc-nav-list > li > a, html[dir=ltr] .meuc-nav-list > li > details > summary { font-size: .86rem; }
+    html[dir=ltr] .meuc-header .meuc-brand > span { max-width: 440px; }
 }
 
 /* Search panel */
@@ -1017,6 +1033,133 @@ html[dir=ltr] .meuc-resource:hover::after { transform: translateX(4px); }
 }
 .meuc-resource > img { flex: 0 0 auto; width: 46px; height: 46px; object-fit: contain; border-radius: var(--meuc-r-md); }
 
+/* ----- Department guide (administrative departments) -------------------- */
+/* A navy title panel beside a numbered index of the department's pages, inside one white sheet.
+   Six or more items split into two columns that read downwards. Below 992px the panel sits on top. */
+.meuc-dept-guide {
+    display: grid; grid-template-columns: minmax(260px, 4fr) minmax(0, 8fr);
+    background: #fff; border: 1px solid var(--meuc-rule); border-radius: var(--meuc-r-lg);
+    box-shadow: var(--meuc-shadow-sm); overflow: hidden;
+}
+.meuc-dept-guide-head {
+    display: flex; flex-direction: column; justify-content: space-between; gap: 40px;
+    padding: 38px 36px; background: var(--meuc-ink); color: #fff;
+}
+.meuc-dept-guide-kicker { margin: 0 0 12px; color: var(--meuc-light-gold); font-size: .8rem; font-weight: 700; letter-spacing: .02em; }
+body.meuc-site .meuc-dept-guide-head h2 { margin: 0; color: #fff; font-size: clamp(1.45rem, 2vw, 1.85rem); font-weight: var(--meuc-heavy); line-height: 1.5; }
+.meuc-dept-guide-count { display: flex; align-items: baseline; gap: 12px; margin: 0; padding-block-start: 22px; border-block-start: 1px solid rgb(255 255 255 / .14); }
+.meuc-dept-guide-count strong { font-size: 3.4rem; font-weight: var(--meuc-heavy); line-height: 1; color: var(--meuc-light-gold); font-variant-numeric: tabular-nums; }
+.meuc-dept-guide-count span { color: rgb(255 255 255 / .72); font-size: .95rem; }
+
+.meuc-dept-index { list-style: none; margin: 0; padding: 14px 36px; display: grid; grid-template-columns: minmax(0, 1fr); align-content: center; }
+.meuc-dept-index > li { border-block-start: 1px solid var(--meuc-rule); }
+.meuc-dept-index > li:first-child { border-block-start: 0; }
+@media (min-width: 1200px) {
+    .meuc-dept-index.is-split { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(var(--rows), auto); grid-auto-flow: column; column-gap: 44px; }
+    .meuc-dept-index.is-split > li.is-column-start { border-block-start: 0; }
+}
+.meuc-dept-link {
+    display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) auto; align-items: center; gap: 14px;
+    min-height: 74px; padding: 16px 12px; margin-inline: -12px; border-radius: var(--meuc-r-sm);
+    color: var(--meuc-ink);
+}
+.meuc-dept-link:hover { background: var(--meuc-paper); color: var(--meuc-ink); }
+.meuc-dept-link-no { font-size: 1.05rem; font-weight: var(--meuc-heavy); line-height: 1; color: var(--meuc-gold); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.meuc-dept-link-title { font-size: 1rem; font-weight: var(--meuc-bold); line-height: 1.75; overflow-wrap: anywhere; transition: color .2s; }
+.meuc-dept-link:hover .meuc-dept-link-title { color: var(--meuc-ink-700); }
+.meuc-dept-link-go { color: var(--meuc-gold); font-size: .78rem; opacity: 0; transform: translateX(6px); transition: opacity .2s, transform .25s var(--meuc-ease); }
+html[dir=ltr] .meuc-dept-link-go { transform: rotate(180deg) translateX(6px); }
+.meuc-dept-link:hover .meuc-dept-link-go, .meuc-dept-link:focus-visible .meuc-dept-link-go { opacity: 1; transform: none; }
+html[dir=ltr] .meuc-dept-link:hover .meuc-dept-link-go, html[dir=ltr] .meuc-dept-link:focus-visible .meuc-dept-link-go { transform: rotate(180deg); }
+.meuc-dept-link-tag { padding: 2px 9px; border: 1px solid var(--meuc-rule); border-radius: 999px; color: var(--meuc-muted); font-size: .7rem; font-weight: 700; letter-spacing: .05em; line-height: 1.6; }
+@media (hover: none) { .meuc-dept-link-go { opacity: .55; transform: none; } html[dir=ltr] .meuc-dept-link-go { transform: rotate(180deg); } }
+
+/* One or two items: no count, so the panel only carries the title. */
+.meuc-dept-guide.is-compact .meuc-dept-guide-head { justify-content: center; padding-block: 34px; }
+@media (max-width: 991px) {
+    .meuc-dept-guide { grid-template-columns: minmax(0, 1fr); }
+    .meuc-dept-guide-head { flex-direction: row; align-items: flex-end; gap: 24px; padding: 28px 28px; }
+    .meuc-dept-guide-count { flex-direction: column; align-items: flex-end; gap: 6px; padding: 0; border: 0; flex-shrink: 0; }
+    .meuc-dept-guide-count strong { font-size: 2.6rem; }
+    .meuc-dept-guide-count span { font-size: .8rem; }
+    .meuc-dept-index { padding: 6px 28px; }
+}
+@media (max-width: 575px) {
+    .meuc-dept-guide-head, .meuc-dept-guide.is-compact .meuc-dept-guide-head { padding: 24px 20px; }
+    .meuc-dept-index { padding: 4px 20px; }
+    .meuc-dept-link { grid-template-columns: 2.1rem minmax(0, 1fr) auto; gap: 10px; min-height: 64px; padding: 14px 8px; margin-inline: -8px; }
+    .meuc-dept-link-no { font-size: .92rem; }
+    .meuc-dept-link-title { font-size: .95rem; }
+}
+
+/* ----- Study lectures ------------------------------------------------------ */
+/* /institution/lectures, the lecture page and the lecturer's profile panel. Each department is one white
+   sheet with a navy title bar; a row is a small document tile with the file type, the title with its
+   lecturer and date, then View (PDFs only) and Download. */
+.meuc-lectures-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; margin-block-end: 30px; }
+.meuc-lectures-lead { max-width: 560px; margin: 0; color: var(--meuc-text); font-size: 1.02rem; line-height: 2; }
+.meuc-lectures-totals { display: flex; margin: 0; flex-shrink: 0; }
+.meuc-lectures-totals > div { display: flex; flex-direction: column-reverse; gap: 2px; padding-inline: 26px; border-inline-start: 1px solid var(--meuc-rule); }
+.meuc-lectures-totals > div:first-child { padding-inline-start: 0; border-inline-start: 0; }
+.meuc-lectures-totals dd { margin: 0; color: var(--meuc-ink); font-size: 2.1rem; font-weight: var(--meuc-heavy); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.meuc-lectures-totals dt { color: var(--meuc-muted); font-size: .82rem; font-weight: 400; }
+.meuc-lectures-filter { margin-block-end: 34px; }
+
+.meuc-lecture-group { margin-block-end: 28px; background: #fff; border: 1px solid var(--meuc-rule); border-radius: var(--meuc-r-lg); box-shadow: var(--meuc-shadow-sm); overflow: hidden; }
+.meuc-lecture-group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 16px 28px; background: var(--meuc-ink); }
+body.meuc-site .meuc-lecture-group-head h2 { margin: 0; color: #fff; font-size: 1.12rem; font-weight: var(--meuc-bold); line-height: 1.6; }
+.meuc-lecture-group-head span { color: rgb(255 255 255 / .72); font-size: .85rem; white-space: nowrap; }
+
+.meuc-lecture-list { list-style: none; margin: 0; padding: 2px 28px; }
+.meuc-lecture { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 18px 20px; padding: 18px 0; }
+.meuc-lecture + .meuc-lecture { border-block-start: 1px solid var(--meuc-rule); }
+/* A small page with a folded corner, carrying the file type. */
+.meuc-lecture-type {
+    position: relative; display: grid; place-items: end center; width: 44px; height: 54px; padding-block-end: 9px;
+    background: linear-gradient(225deg, transparent 11px, var(--meuc-stone) 11px); border-radius: 3px;
+    color: var(--meuc-ink); font-size: .6rem; font-weight: var(--meuc-heavy); letter-spacing: .05em; line-height: 1; direction: ltr;
+}
+.meuc-lecture-type::before { content: ''; position: absolute; inset-block-start: 0; right: 0; width: 15px; height: 15px; background: linear-gradient(225deg, transparent 50%, var(--meuc-rule) 50%); border-end-start-radius: 3px; }
+.meuc-lecture-body { min-width: 0; }
+body.meuc-site .meuc-lecture-body h3 { margin: 0 0 3px; font-size: 1rem; font-weight: var(--meuc-bold); line-height: 1.7; overflow-wrap: anywhere; }
+.meuc-lecture-body h3 a { color: var(--meuc-ink); }
+.meuc-lecture-body h3 a:hover { color: var(--meuc-ink-700); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.meuc-lecture-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 0; margin: 0; color: var(--meuc-muted); font-size: .85rem; line-height: 1.8; }
+.meuc-lecture-meta > :not(.sr-only) + :not(.sr-only)::before { content: '·'; margin-inline: 10px; color: var(--meuc-field); }
+.meuc-lecture-meta a { color: var(--meuc-ink-700); }
+.meuc-lecture-meta a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.meuc-lecture-meta time { font-variant-numeric: tabular-nums; unicode-bidi: isolate; direction: ltr; }
+.meuc-lecture-actions { display: flex; align-items: center; gap: 8px; }
+.meuc-lecture-action {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px;
+    border: 1px solid var(--meuc-rule); border-radius: var(--meuc-r-control);
+    color: var(--meuc-ink); font-size: .85rem; font-weight: var(--meuc-bold); white-space: nowrap;
+}
+.meuc-lecture-action:hover { border-color: var(--meuc-ink-700); color: var(--meuc-ink-700); }
+.meuc-lecture-action.is-primary { background: var(--meuc-ink); border-color: var(--meuc-ink); color: #fff !important; }
+.meuc-lecture-action.is-primary:hover { background: var(--meuc-ink-700); border-color: var(--meuc-ink-700); }
+.meuc-lecture-action i { font-size: .72rem; }
+.meuc-lecture-size { font-size: .76rem; font-weight: 400; opacity: .78; }
+.meuc-lecture-missing { color: var(--meuc-muted); font-size: .82rem; }
+.meuc-lecture-list.is-compact { padding: 0; }
+.meuc-lecture-list.is-compact .meuc-lecture { padding-block: 14px; }
+.meuc-button-quiet { background: transparent; border-color: var(--meuc-ink); color: var(--meuc-ink) !important; }
+.meuc-button-quiet:hover { background: var(--meuc-blue-tint); border-color: var(--meuc-ink); }
+.meuc-lecture-facts { max-width: 760px; }
+@media (max-width: 991px) {
+    .meuc-lectures-top { flex-direction: column; align-items: flex-start; gap: 22px; }
+}
+@media (max-width: 767px) {
+    .meuc-lectures-totals > div { padding-inline: 18px; }
+    .meuc-lectures-totals dd { font-size: 1.7rem; }
+    .meuc-lecture-group-head { padding: 14px 18px; }
+    .meuc-lecture-list { padding: 0 18px; }
+    .meuc-lecture { grid-template-columns: 38px minmax(0, 1fr); gap: 12px 14px; padding-block: 16px; }
+    .meuc-lecture-type { width: 38px; height: 46px; padding-block-end: 7px; font-size: .55rem; }
+    .meuc-lecture-actions { grid-column: 2; flex-wrap: wrap; }
+    .meuc-lecture-action { min-height: 44px; }
+}
+
 /* ----- People & videos -------------------------------------------------- */
 .meuc-people-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .meuc-person { display: block; text-align: center; }
@@ -1616,6 +1759,7 @@ html.meuc-reveal [data-reveal].is-visible { opacity: 1; transform: none; }
 @keyframes meuc-rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
 @keyframes meuc-fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes meuc-drop { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes meuc-sheet { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
 @keyframes meuc-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes meuc-drawer { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
 @keyframes meuc-drawer-ltr { from { opacity: 0; transform: translateX(24px); } to { opacity: 1; transform: none; } }
@@ -1624,23 +1768,18 @@ html.meuc-reveal [data-reveal].is-visible { opacity: 1; transform: none; }
    Responsive
    ========================================================================== */
 @media (min-width: 1280px) and (max-width: 1439px) {
-    .meuc-nav-list { gap: 2px; }
-    .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary { padding-inline: 8px; }
-    .meuc-brand > span { max-width: 205px; }
-    .meuc-brand strong { font-size: 1rem; }
-    .meuc-header-inner { gap: 14px; }
-    .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary { font-size: .83rem; }
-    .meuc-language button { padding-inline: 10px; }
+    .meuc-nav-list { gap: 26px; }
+    html[dir=ltr] .meuc-nav-list { gap: 20px; }
 }
 
 @media (max-width: 1279px) {
-    :root { --meuc-header-h: 90px; }
-    .meuc-menu-toggle { display: grid; }
+    :root { --meuc-header-h: 84px; }
+    .meuc-menu-toggle { display: inline-grid; }
     .meuc-navigation {
         display: none; position: fixed; z-index: 52;
         inset-block-start: var(--header-bottom, 128px); inset-block-end: 0; inset-inline-end: 0;
-        width: min(100%, 440px); padding: 22px 28px 40px; overflow: auto; overscroll-behavior: contain;
-        background: #fff; box-shadow: 0 30px 60px rgb(var(--meuc-ink-900-rgb) / .25);
+        width: min(100%, 420px); padding: 8px 28px 36px; overflow: auto; overscroll-behavior: contain;
+        background: #fff; box-shadow: 0 30px 60px rgb(var(--meuc-ink-900-rgb) / .22);
     }
     .meuc-navigation.is-open { display: block; animation: meuc-drawer .35s var(--meuc-ease); }
     html[dir=ltr] .meuc-navigation.is-open { animation-name: meuc-drawer-ltr; }
@@ -1649,30 +1788,34 @@ html.meuc-reveal [data-reveal].is-visible { opacity: 1; transform: none; }
         background: rgb(var(--meuc-ink-900-rgb) / .55); animation: meuc-fade .3s;
     }
     @supports (backdrop-filter: blur(4px)) { .meuc-menu-backdrop { backdrop-filter: blur(3px); } }
-    .meuc-mobile-nav-title {
-        display: flex; align-items: center; gap: 10px; font-size: .82rem; font-weight: 700; color: var(--meuc-gold);
-        padding-block: 4px 18px; border-block-end: 1px solid var(--meuc-rule);
-    }
-    .meuc-mobile-nav-title::before { content: ''; width: 24px; height: 2px; background: currentColor; border-radius: 2px; }
+    /* Drawer: a plain list with hairlines; the open item turns bold, the current page gets a gold mark. */
     .meuc-nav-list { display: block; }
     .meuc-nav-list > li { border-block-end: 1px solid var(--meuc-rule); }
-    .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary { font-size: 1rem; padding: 16px 4px; white-space: normal; }
-    .meuc-nav-list > li > a::before, .meuc-nav-list > li > details > summary::before { display: none; }
-    .meuc-nav-list a[aria-current=page] { color: var(--meuc-ink-700); font-weight: 700; }
-    .meuc-nav-list summary { display: flex !important; align-items: center; justify-content: space-between; }
+    .meuc-nav-list > li > a, .meuc-nav-list > li > details > summary { font-size: 1.02rem; padding: 16px 0; white-space: normal; justify-content: space-between; }
+    .meuc-nav-list > li > details[open] > summary { font-weight: 700; }
+    .meuc-nav-list > li > a::before, .meuc-nav-list > li > details > summary::before {
+        inset-block: 17px; inset-inline-start: -28px; inset-inline-end: auto; width: 3px; height: auto; border-radius: 0 2px 2px 0;
+    }
+    html[dir=rtl] .meuc-nav-list > li > a::before, html[dir=rtl] .meuc-nav-list > li > details > summary::before { border-radius: 2px 0 0 2px; }
+    .meuc-nav-list > li > details[open] > summary::before { opacity: 0; }
+    .meuc-nav-list > li > details:has([aria-current=page]) > summary::before { opacity: 1; }
+    .meuc-nav-list a[aria-current=page] { color: var(--meuc-ink); font-weight: 700; }
+    .meuc-navigation summary::after { margin-inline-end: 4px; }
     .meuc-dropdown {
-        position: static; inset: auto; width: 100%; max-height: none; box-shadow: none; animation: meuc-fade .25s;
+        position: static; inset: auto; width: 100%; max-height: none; box-shadow: none; animation: meuc-fade .2s;
         border: 0; border-radius: var(--meuc-r-md); padding: 6px; margin-block: 0 16px; background: var(--meuc-paper);
     }
-    .meuc-dropdown::before { display: none; }
-    .meuc-dropdown a, .meuc-dropdown summary { padding: 11px 14px; font-size: .95rem; }
+    .meuc-dropdown a, .meuc-dropdown summary { padding: 11px 12px; font-size: .95rem; }
+    .meuc-dropdown a:hover, .meuc-dropdown summary:hover { background: #fff; }
+    .meuc-dropdown a[aria-current=page] { background: #fff; }
     .meuc-dropdown ul { margin-inline-start: 12px; }
     .meuc-mobile-nav-bottom {
-        display: flex; align-items: center; justify-content: center; gap: 10px; margin-block-start: 26px;
-        padding: 14px 18px; border-radius: var(--meuc-r-control); font-size: .92rem; font-weight: 700;
-        background: var(--meuc-ink); color: #fff !important;
+        display: flex; align-items: center; justify-content: center; gap: 10px; margin-block-start: 28px;
+        padding: 13px 18px; border: 1px solid var(--meuc-rule); border-radius: var(--meuc-r-control);
+        font-size: .92rem; font-weight: 700; background: #fff; color: var(--meuc-ink) !important;
     }
-    .meuc-mobile-nav-bottom:hover { background: var(--meuc-ink-700); }
+    .meuc-mobile-nav-bottom i { color: var(--meuc-gold); }
+    .meuc-mobile-nav-bottom:hover { background: var(--meuc-paper); border-color: var(--meuc-field); }
     .meuc-brand > span { max-width: 300px; }
     .meuc-footer-grid { gap: 36px; }
     .meuc-about-grid { gap: 60px; }
@@ -1722,22 +1865,27 @@ html.meuc-reveal [data-reveal].is-visible { opacity: 1; transform: none; }
 @media (max-width: 767px) {
     html { scroll-padding-top: 120px; }
     .meuc-container, body.meuc-site .container { width: calc(100% - 40px); }
-    .meuc-utility-inner { min-height: 36px; font-size: .68rem; gap: 6px; }
-    .meuc-utility-links { gap: 2px; white-space: nowrap; min-width: 0; max-width: 100%; }
-    .meuc-utility-links a { padding: 4px 6px; min-width: 0; overflow: hidden; text-overflow: ellipsis; display: block; }
-    .meuc-utility-links a i { margin-inline-end: 6px; }
+    .meuc-utility-inner { min-height: 32px; font-size: .72rem; gap: 6px; }
+    .meuc-utility-links { white-space: nowrap; min-width: 0; max-width: 100%; margin-inline-end: 0; }
+    .meuc-utility-links a { padding: 3px 6px; min-width: 0; overflow: hidden; text-overflow: ellipsis; display: block; }
     .meuc-utility-links .meuc-hide-sm { display: none; }
-    .meuc-header-inner { min-height: 78px; gap: 8px; }
-    .meuc-header.is-scrolled .meuc-header-inner { min-height: 68px; }
+    .meuc-header-inner { min-height: 72px; gap: 8px; }
+    .meuc-header.is-scrolled .meuc-header-inner { min-height: 62px; }
     .meuc-brand { gap: 9px; flex-shrink: 1; min-width: 0; }
     .meuc-brand img, .meuc-header.is-scrolled .meuc-brand img { width: 48px; height: 48px; flex-shrink: 0; }
     .meuc-brand > span { max-width: 160px; }
     .meuc-brand strong { font-size: .86rem; line-height: 1.7; }
     .meuc-brand small { font-size: .45rem; letter-spacing: .04em; }
-    .meuc-header-actions { gap: 5px; }
-    .meuc-icon-button, .meuc-language button { min-width: 40px; min-height: 40px; font-size: .84rem; }
-    .meuc-language button { padding-inline: 8px; }
-    .meuc-navigation { padding: 18px 22px 36px; }
+    .meuc-header .meuc-brand { gap: 12px; }
+    .meuc-header .meuc-brand img, .meuc-header.is-scrolled .meuc-brand img { width: 44px; height: 44px; }
+    .meuc-header .meuc-brand > span { max-width: 170px; padding-inline-start: 12px; }
+    .meuc-header .meuc-brand strong { font-size: .9rem; line-height: 1.55; }
+    .meuc-header .meuc-brand small { display: none; }
+    .meuc-header-actions { gap: 0; margin-inline-end: -8px; }
+    .meuc-icon-button, .meuc-language button { min-width: 44px; min-height: 44px; font-size: .9rem; }
+    .meuc-language button { padding-inline: 8px; font-size: .8rem; }
+    .meuc-navigation { padding: 4px 20px 32px; }
+    .meuc-nav-list > li > a::before, .meuc-nav-list > li > details > summary::before { inset-inline-start: -20px; }
     .meuc-search { padding-block: 18px; }
     .meuc-search input { width: 100%; font-size: 1rem; padding-inline: 12px; }
     .meuc-search .meuc-button { padding-inline: 18px; min-height: 44px; }
@@ -1861,6 +2009,16 @@ html.meuc-reveal [data-reveal].is-visible { opacity: 1; transform: none; }
     .meuc-site .page-content .col-md-6 { width: 100%; }
     .owl-carousel:not(.owl-loaded) { grid-template-columns: 1fr; }
 }
+
+@media (max-width: 379px) {
+    /* Narrow phones: keep the college name to two lines next to the three controls. */
+    .meuc-header .meuc-brand { gap: 10px; }
+    .meuc-header .meuc-brand img, .meuc-header.is-scrolled .meuc-brand img { width: 40px; height: 40px; }
+    .meuc-header .meuc-brand > span { padding-inline-start: 0; border-inline-start: 0; }
+    .meuc-header .meuc-brand strong { font-size: .8rem; }
+    .meuc-header .meuc-language button { min-width: 36px; padding-inline: 4px; }
+}
+
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }

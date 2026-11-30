@@ -1,6 +1,6 @@
 # استعادة نسخة الموقع الكاملة منGitHub
 
-افتح إصدار **Full site snapshot** في **Releases** بمستودع `Moh989/meuc-website`، ونزّل ملف `.tar.gz.enc` وملف `.auth.json` وملف `.manifest.json` و`SHA256SUMS`.
+افتح إصدار **Full site snapshot** في **Releases** بمستودع [كلية الشرق الاوسط الجديد](https://github.com/Moh989/kulliyat-alsharq-alawsat-aljadeed/releases)، ونزّل ملف `.tar.gz.enc` وملف `.auth.json` وملف `.manifest.json` و`SHA256SUMS`.
 
 مفتاح الاستعادة هو ملف `.key` داخل مجلد `.github-backup-private` المحلي في فولدر الموقع الأصلي. احتفظ بنسخة منه في مكان منفصل. لا يوجد المفتاح علىGitHub؛ يحتاج فك التشفير إلى هذا الملف.
 

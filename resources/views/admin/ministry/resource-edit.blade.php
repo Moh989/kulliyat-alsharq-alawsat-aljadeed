@@ -1,6 +1,6 @@
 @extends('admin.layout.app')
-@section('heading',$item->exists?'تعديل مادة مؤسسية':'إضافة مادة مؤسسية')
-@section('button')<a class="btn btn-primary" href="{{ route('admin_ministry_resources') }}">عرض المواد</a>@endsection
+@section('heading',$item->kind==='lecture'?($item->exists?'تعديل محاضرة دراسية':'إضافة محاضرة دراسية'):($item->exists?'تعديل مادة مؤسسية':'إضافة مادة مؤسسية'))
+@section('button')<a class="btn btn-primary" href="{{ route('admin_ministry_resources',$item->kind==='lecture'?['kind'=>'lecture']:[]) }}">{{ $item->kind==='lecture'?'عرض المحاضرات':'عرض المواد' }}</a>@endsection
 @section('main_content')
 @php $isOrganization=\App\Support\ResourceDocuments::organization($item); @endphp
 @include('admin.editorial.navigation')
@@ -19,8 +19,13 @@
 </div></div></div>
 <div class="card"><div class="card-body"><h2 class="h5">الصورة والملف المرافق</h2><div class="row">
 <div class="col-12 col-lg-6 mb-3">@if($item->image)<img class="meuc-edit-image" src="{{ asset($item->image) }}" alt="الصورة الحالية"><label class="meuc-checkbox mt-2"><input type="checkbox" name="remove_image" value="1"> إزالة الصورة من المادة</label>@endif<label for="resource-image">{{ $item->kind==='faculty'?'صورة التدريسي':'الصورة الرئيسية' }} — JPG أو PNG أو WebP حتى5 ميغابايت</label><input class="form-control" type="file" id="resource-image" name="image" accept="image/jpeg,image/png,image/webp"></div>
-@unless($isOrganization)<div class="col-12 col-lg-6 mb-3"><label for="resource-document">ملف مرافق حتى32 ميغابايت</label><input class="form-control" type="file" id="resource-document" name="document" accept=".pdf,.docx,.xlsx,.csv,.txt,.jpg,.jpeg,.png,.webp">@if($item->document)<a class="btn btn-outline-primary mt-3" href="{{ route('admin_ministry_resource_document',$item) }}">تنزيل الملف الحالي</a><label class="meuc-checkbox mt-2"><input type="checkbox" name="remove_document" value="1"> إزالة الملف المرافق</label>@endif</div>@endunless
+@unless($isOrganization)<div class="col-12 col-lg-6 mb-3"><label for="resource-document">ملف مرافق حتى32 ميغابايت — PDF أو Word أو PowerPoint</label><input class="form-control" type="file" id="resource-document" name="document" accept=".pdf,.doc,.docx,.ppt,.pptx,.xlsx,.csv,.txt,.jpg,.jpeg,.png,.webp">@if($item->document)<a class="btn btn-outline-primary mt-3" href="{{ route('admin_ministry_resource_document',$item) }}">تنزيل الملف الحالي</a><label class="meuc-checkbox mt-2"><input type="checkbox" name="remove_document" value="1"> إزالة الملف المرافق</label>@endif</div>@endunless
 </div></div></div>
+<section class="card" data-lecture-field @if(old('kind',$item->kind)!=='lecture') hidden @endif><fieldset class="card-body border-0" @disabled(old('kind',$item->kind)!=='lecture')><h2 class="h5">التدريسي وملفات المحاضرة</h2><p>اربط المحاضرة بالبروفايل لتظهر فيه تلقائياً، أو اكتب اسم التدريسي إذا لم يكن له بروفايل بعد. حدّد القسم والترتيب من الخانات أعلاه.</p><div class="row">
+<div class="col-12 col-lg-6 mb-3"><label for="metadata-faculty_id">البروفايل الأكاديمي المرتبط</label><select class="form-control" id="metadata-faculty_id" name="metadata[faculty_id]"><option value="">بدون ربط — أكتب الاسم يدوياً</option>@foreach($facultyProfiles as $profile)<option value="{{ $profile->id }}" @selected(old('metadata.faculty_id',$item->metadata['faculty_id']??'')==$profile->id)>{{ $profile->title_ar }}</option>@endforeach</select></div>
+<div class="col-12 col-lg-6 mb-3"><label for="metadata-lecturer">اسم التدريسي</label><input class="form-control" id="metadata-lecturer" name="metadata[lecturer]" maxlength="250" value="{{ old('metadata.lecturer',$item->metadata['lecturer']??'') }}"><small class="d-block mt-2">عند اختيار بروفايل، يعتمد اسم التدريسي من البروفايل تلقائياً.</small></div>
+<div class="col-12 mb-3"><label for="lecture-document-en">ملف إنكليزي منفصل (اختياري)، حتى32 ميغابايت</label><input class="form-control" id="lecture-document-en" type="file" name="document_en" accept=".pdf,.doc,.docx,.ppt,.pptx"><small class="d-block mt-2 mb-2">إذا لم ترفع نسخة إنكليزية، يعرض ملف المحاضرة الأساسي باللغتين.</small>@if($item->document_en)<a class="btn btn-outline-primary mt-2" href="{{ route('admin_ministry_resource_document',[$item,'lang'=>'en']) }}">تنزيل الملف الإنكليزي</a><label class="meuc-checkbox mt-2"><input type="checkbox" name="remove_document_en" value="1">إزالة النسخة الإنكليزية فقط</label>@endif</div>
+</div>@if($item->exists&&$item->kind==='lecture'&&!\App\Support\ResourceDocuments::path($item,'ar'))<p class="alert alert-warning mb-0">ملف هذه المحاضرة غير متوفر. ارفعه من حقل «ملف مرافق» ليظهر زر التنزيل مباشرة للزائر.</p>@endif</fieldset></section>
 @if($isOrganization)
 <section class="card" id="organization-documents"><div class="card-body"><h2 class="h5">ملفات الهيكل التنظيمي حسب اللغة</h2><p>تعرض النسخة العربية للزائر باللغة العربية والنسخة الإنكليزية للزائر باللغة الإنكليزية. ارفع PDF أو صورة JPG أو PNG أو WebP واضحة، حتى32 ميغابايت لكل ملف. ترك حقل الرفع فارغاً يبقي الملف الحالي محفوظاً.</p><div class="row">
 @foreach(['ar'=>'الهيكل التنظيمي بالعربي','en'=>'الهيكل التنظيمي بالإنكليزي'] as $lang=>$label)
@@ -46,6 +51,7 @@
 <details class="card" @if($item->kind==='faculty') open @endif><summary class="card-header">البيانات الأكاديمية والوصفية</summary><div class="card-body"><p>أدخل الحقول المناسبة للمادة فقط. تبقى بيانات الاستيراد الأخرى محفوظة.</p><div class="row">
 @php $facultyAccounts=$item->exists&&$item->kind==='faculty'?\App\Support\FacultyProfiles::content($item)['accounts']:[]; @endphp
 @foreach($metadataFields as $key=>$label)
+@continue(in_array($key,['lecturer','faculty_id'],true))
 @php $isNetwork=array_key_exists($key,\App\Support\FacultyProfiles::NETWORKS);$default=array_key_exists($key,$item->metadata??[])?$item->metadata[$key]:($facultyAccounts[$key]['url']??''); @endphp
 <div class="col-12 col-lg-6 mb-3" @if($isNetwork) data-faculty-field @if($item->kind!=='faculty') hidden @endif @endif>
 <label for="metadata-{{ $key }}">{{ $label[0] }}</label><input class="form-control" type="{{ $isNetwork?'url':'text' }}" @if($isNetwork) dir="ltr" @disabled($item->kind!=='faculty') @endif id="metadata-{{ $key }}" name="metadata[{{ $key }}]" maxlength="1000" value="{{ old('metadata.'.$key,$default) }}">

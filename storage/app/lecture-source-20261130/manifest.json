@@ -1,0 +1,269 @@
+{
+  "source": "https://academic.meuc.edu.iq/showlectures",
+  "index_sha256": "1edf96d852074cf2d23d960e849174120d3e33b39db36a3c34c35a7329954e46",
+  "lectures": [
+    {
+      "source_id": 657,
+      "sort_order": 1,
+      "title_ar": "محاضرة 1 احصاء حياتي",
+      "lecturer": "فريد مصحب مهدي",
+      "url": "https://academic.meuc.edu.iq/storage/1090/670426899e23a_%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-1-%D8%A7%D8%AD%D8%B5%D8%A7%D8%A1.pdf",
+      "http_status": 200,
+      "file": "lecture-657.pdf",
+      "bytes": 285671,
+      "sha256": "5d6e70623a4abb22dcc305018e606650ebd260570a72f058827f749574aad45e"
+    },
+    {
+      "source_id": 658,
+      "sort_order": 2,
+      "title_ar": "محاضرة 1 رياضيات",
+      "lecturer": "فريد مصحب مهدي",
+      "url": "https://academic.meuc.edu.iq/storage/1091/6706c53922427_%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA.pdf",
+      "http_status": 200,
+      "file": "lecture-658.pdf",
+      "bytes": 235000,
+      "sha256": "7cdccb36acf186624c7514a1324798404201d08726b7e067ca282eca9d64d3d7"
+    },
+    {
+      "source_id": 659,
+      "sort_order": 3,
+      "title_ar": "محاضرة 1 الفيزياء الحياتية",
+      "lecturer": "فريد مصحب مهدي",
+      "url": "https://academic.meuc.edu.iq/storage/1092/6706c56f23df0_%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89-%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1.docx",
+      "http_status": 200,
+      "file": "lecture-659.docx",
+      "bytes": 18757,
+      "sha256": "dc225bc365367b591377dd03a378cf5ab8ede1bc377ea03da9653fc22d5f1b1b"
+    },
+    {
+      "source_id": 683,
+      "sort_order": 4,
+      "title_ar": "مناهج دراسة الاديان",
+      "lecturer": "ا. د حازم عدنان أحمد",
+      "url": "https://academic.meuc.edu.iq/storage/1109/673055cd99a03_%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A7%D8%AA-%D9%85%D9%86%D8%A7%D9%87%D8%AC.docx",
+      "http_status": 200,
+      "file": "lecture-683.docx",
+      "bytes": 59465,
+      "sha256": "496c7ff919a2d4ff42914cf483b01a3f5f00e446672660c85ca06115d9a87764"
+    },
+    {
+      "source_id": 684,
+      "sort_order": 5,
+      "title_ar": "علم اللاهوت",
+      "lecturer": "ا. د حازم عدنان أحمد",
+      "url": "https://academic.meuc.edu.iq/storage/1110/6730562a73c78_%D9%84%D8%A7%D9%87%D9%88%D8%AA.docx",
+      "http_status": 200,
+      "file": "lecture-684.docx",
+      "bytes": 38508,
+      "sha256": "a8f80864983c7ed00ff3d2b215ddc5f2e787e5f7827e2a52f9c2374a6f1fefab"
+    },
+    {
+      "source_id": 694,
+      "sort_order": 6,
+      "title_ar": "الادب العربي في الاندلس",
+      "lecturer": "أ.د. عامر نايف الهيتاوي",
+      "url": "https://academic.meuc.edu.iq/storage/1140/6739968b1c80e_%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%AF%D8%A8-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AF%D9%84%D8%B3.pptx",
+      "http_status": 200,
+      "file": "lecture-694.pptx",
+      "bytes": 96489,
+      "sha256": "71754b0aa1cf6f42d0169df490e8d3870831485c255bc6fdc597fe39e4be8b65"
+    },
+    {
+      "source_id": 696,
+      "sort_order": 7,
+      "title_ar": "حقوق الانسان في الدساتير العراقية",
+      "lecturer": "م.م أية حسن تركي",
+      "url": "https://academic.meuc.edu.iq/storage/1165/67634b92d7265_%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D8%B3%D8%A7%D8%AA%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%E2%80%A6.pptx",
+      "http_status": 200,
+      "file": "lecture-696.pptx",
+      "bytes": 8977084,
+      "sha256": "3593911861918f3158224f87d440beb43d4d8f4279918c337b9c993669c3a247"
+    },
+    {
+      "source_id": 697,
+      "sort_order": 8,
+      "title_ar": "الادارة الاستراتيجية  لحقوق الانسان في الدساتير العراقية",
+      "lecturer": "م.م أية حسن تركي",
+      "url": "https://academic.meuc.edu.iq/storage/1166/67634cc6c8b05_%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86-.pdf",
+      "http_status": 200,
+      "file": "lecture-697.pdf",
+      "bytes": 236073,
+      "sha256": "299726a9e0edaac98bc55a1e2298d10fbf76b61c21b24daf9650213786f74009"
+    },
+    {
+      "source_id": 698,
+      "sort_order": 9,
+      "title_ar": "مفهوم دستور 2005",
+      "lecturer": "م.م أية حسن تركي",
+      "url": "https://academic.meuc.edu.iq/storage/1167/67634d2641c9a_%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D9%A2%D9%A0%D9%A0%D9%A5-.pptx",
+      "http_status": 200,
+      "file": "lecture-698.pptx",
+      "bytes": 4615039,
+      "sha256": "5d29ce0b1604fdd570b23a77ab872f000e1003008df0fb31082a7ff3a718fda4"
+    },
+    {
+      "source_id": 703,
+      "sort_order": 10,
+      "title_ar": "مفهوم واهداف حقوق الانسان",
+      "lecturer": "م.م أية حسن تركي",
+      "url": "https://academic.meuc.edu.iq/storage/1173/67635aa55b722_%D8%A7%D9%87%D9%85%D9%8A%D8%A9-%D8%AD%D9%82%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D9%86%D8%B3%D8%A7%D9%86-.pptx",
+      "http_status": 200,
+      "file": "lecture-703.pptx",
+      "bytes": 42966,
+      "sha256": "ad393e569765a6fd1822bab3a060464148a5bb88603948b9dca7ac1d609c9ebd"
+    },
+    {
+      "source_id": 704,
+      "sort_order": 11,
+      "title_ar": "محاضرات تحليل النص القرآني",
+      "lecturer": "ا. د حازم عدنان أحمد",
+      "url": "https://academic.meuc.edu.iq/storage/1178/684eae387bd66_%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AD%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D9%86%D8%B5-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%D9%8A.pptx",
+      "http_status": 200,
+      "file": "lecture-704.pptx",
+      "bytes": 133239,
+      "sha256": "14735d79297775eff78af81a892859a28715d4022e48506481de0835ae06f5ee"
+    },
+    {
+      "source_id": 705,
+      "sort_order": 12,
+      "title_ar": "العربية لغة القرآن الكريم",
+      "lecturer": "ا. د حازم عدنان أحمد",
+      "url": "https://academic.meuc.edu.iq/storage/1179/684eaea980993_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85.pptx",
+      "http_status": 200,
+      "file": "lecture-705.pptx",
+      "bytes": 281362,
+      "sha256": "ee36e22209d616189d1e465a6df7dd0387ba00d855d25ac5e0efc988aba89ed9"
+    },
+    {
+      "source_id": 706,
+      "sort_order": 13,
+      "title_ar": "محاضرات في العربية العامة",
+      "lecturer": "ا. د حازم عدنان أحمد",
+      "url": "https://academic.meuc.edu.iq/storage/1180/684eb06362b6e_%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9.pdf",
+      "http_status": 200,
+      "file": "lecture-706.pdf",
+      "bytes": 436058,
+      "sha256": "fd142c010439a0b75c0dac22d8e1437bd327a3830825618a4749171e0deeb41b"
+    },
+    {
+      "source_id": 707,
+      "sort_order": 14,
+      "title_ar": "bone lesions 2026 lec. 14.15.16.17",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1218/5a091696b428d70909f5787ed1c07419.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 708,
+      "sort_order": 15,
+      "title_ar": "developmental defects of lips &palate Lec. 5",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1219/389d1ee1260c3cf960213e0d4a3c786a.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 709,
+      "sort_order": 16,
+      "title_ar": "epithelial disorders 2026 lec. 11.12.13",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1220/08fce60299c1b72e066e0c5bea86f111.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 710,
+      "sort_order": 17,
+      "title_ar": "salivary glands diseases Lec. 18&19",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1221/adaff305fd324206a11ec106b46b2c72.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 711,
+      "sort_order": 18,
+      "title_ar": "Viral diseases Lec. 20 &21",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1222/505c97e2eff4d8b1b6fd85b44f556f36.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 712,
+      "sort_order": 19,
+      "title_ar": "blood diseases lec. 24&25",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1223/ca1bff5b1e77e2b2ffb57e6e8bd88cc8.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 713,
+      "sort_order": 20,
+      "title_ar": "Dental caries lec. 3",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1224/57c25ddcf9c0c15b45fe418f38651bef.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 714,
+      "sort_order": 21,
+      "title_ar": "inflammatory jaw lesions Lec. 4",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1225/666a43b60e95a4d2f44483b634aef774.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 715,
+      "sort_order": 22,
+      "title_ar": "odontogenic cysts Lec. 7",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1226/53f1b86e3ca4e962ed30ee54e5847798.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 716,
+      "sort_order": 23,
+      "title_ar": "odotogenic cysts Lec. 8",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1227/fa15e01ba662c525222fea4f94443f0d.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 717,
+      "sort_order": 24,
+      "title_ar": "Physical-and-chemical-injuries lec. 26",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1228/0f98696efbdd485f64d42c07fb815ed3.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    },
+    {
+      "source_id": 718,
+      "sort_order": 25,
+      "title_ar": "Teeth abnormalities lec. 6",
+      "lecturer": "دنيا وديع سبع",
+      "url": "https://academic.meuc.edu.iq/storage/1229/b272dda65eca0f39dda4127f7eb8d14e.pdf",
+      "http_status": 404,
+      "file": null,
+      "unavailable_reason": "upstream_404"
+    }
+  ]
+}

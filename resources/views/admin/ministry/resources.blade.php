@@ -1,9 +1,10 @@
 @extends('admin.layout.app')
-@section('heading','المواد والوثائق المنشورة')
+@section('heading',request('kind')==='lecture'?'المحاضرات الدراسية':'المواد والوثائق المنشورة')
 @section('button')<a class="btn btn-primary" href="{{ route('admin_ministry_resource_create',['kind'=>is_string(request('kind'))?request('kind'):null,'home'=>request('home')==='1'?'1':null]) }}">إضافة مادة</a>@endsection
 @section('main_content')
 @include('admin.editorial.navigation')
 <div class="card"><div class="card-body"><p>عدّل المادة أو صورتها أو ملفها، وحدد نشرها وترتيبها وإظهار رابطها في الرئيسية. تبقى المسودات والمواد المؤرشفة محفوظة في الإدارة.</p>
+@if(request('kind')==='lecture')<p class="alert alert-info">تحكّم بالعنوان باللغتين، والتدريسي، والقسم، وترتيب العرض، وملف المحاضرة وحالة النشر. يمكنك رفع PDF أو Word أو PowerPoint، ومعاينة المحاضرات من <a href="{{ route('institution_section','lectures') }}" target="_blank" rel="noopener">صفحة المحاضرات الدراسية</a>.</p>@endif
 <form class="row mb-3" method="get">
 <div class="col-12 col-md-6 col-xl-3 mb-2"><label for="resource-q">بحث بالعنوان</label><input id="resource-q" class="form-control" name="q" maxlength="150" value="{{ is_string(request('q'))?request('q'):'' }}"></div>
 <div class="col-12 col-md-6 col-xl-3 mb-2"><label for="resource-section">الباب</label><select id="resource-section" class="form-control" name="section"><option value="">كل الأبواب</option>@foreach($sections as $key=>$definition)<option value="{{ $key }}" @selected(request('section')===$key)>{{ $definition[0] }}</option>@endforeach</select></div>

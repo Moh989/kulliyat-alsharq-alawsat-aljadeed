@@ -42,6 +42,7 @@ final class AdminNavigation
                 $item('admin_depart_edit', 'محتوى قسمي', 'fa-sitemap', ['depart'], ['admin_depart_*'], 'كلمة القسم', [$departmentId ?? 0]),
                 $item('admin_department_sliders', 'سلايدرات الأقسام', 'fa-photo-video', $admin, ['admin_department_slider*'], 'صور شرائح'),
                 $item('admin_faculty', 'البروفايل الأكاديمي', 'fa-user-graduate', $editors, ['admin_faculty*'], 'أستاذ استاذ تدريسي بحوث تواصل'),
+                $item('admin_ministry_resources', 'المحاضرات الدراسية', 'fa-book-open', $editors, ['admin_ministry_resource*'], 'تدريسي محاضرة ملفات PDF Word PowerPoint', ['kind'=>'lecture']),
             ]],
             ['key'=>'students', 'label'=>'شؤون الطلبة', 'icon'=>'fa-graduation-cap', 'description'=>'الطلبة الأوائل والخريجون.', 'items'=>[
                 $item('admin_top_student_show', 'الطلبة الأوائل', 'fa-trophy', $reviewers, ['admin_top_student_*'], 'تصنيفات العام الدراسي القسم'),
@@ -77,6 +78,11 @@ final class AdminNavigation
 
     public static function active(array $item): bool
     {
+        if ($item['route'] === 'admin_ministry_resources') {
+            $resource = request()->route('resource');
+            $lecture = request('kind') === 'lecture' || request('section') === 'lectures' || ($resource instanceof \App\Models\InstitutionalResource && $resource->kind === 'lecture');
+            if ($lecture !== (($item['parameters']['kind'] ?? '') === 'lecture')) return false;
+        }
         return count($item['patterns']) > 0 && request()->routeIs(...$item['patterns']);
     }
 

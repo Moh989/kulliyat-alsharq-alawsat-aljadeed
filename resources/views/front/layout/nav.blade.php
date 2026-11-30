@@ -15,7 +15,7 @@
         @endif
         <li><details class="meuc-nav-group" data-faculty-menu><summary>{{ LECTURER_TITLE }}</summary><ul class="meuc-dropdown">
                 @if(array_key_exists('faculty',\App\Support\InstitutionCatalog::sections()))<li><a href="{{ route('institution_section','faculty') }}">{{ lect_profile }}</a></li>@endif
-                <li><a href="https://academic.meuc.edu.iq/showlectures">{{ Study_lectures }}</a></li>
+                <li><a href="{{ array_key_exists('lectures',\App\Support\InstitutionCatalog::sections()) ? route('institution_section','lectures') : 'https://academic.meuc.edu.iq/showlectures' }}">{{ Study_lectures }}</a></li>
                 <li><a href="https://academic.meuc.edu.iq/showvideos">{{ Study_videos }}</a></li>
                 <li><a href="https://academic.meuc.edu.iq/showresearchs">{{ Research_outcomes }}</a></li>
                 <li><a href="https://accounts.google.com/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&amp;service=mail&amp;hd=meuc.edu.iq">{{ email }}</a></li>

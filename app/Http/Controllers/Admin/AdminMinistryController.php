@@ -73,7 +73,7 @@ class AdminMinistryController extends Controller
         }
         $departments=Depart::orderBy('depart_title');
         if(\App\Support\Editorial::publisher()&&(int)auth('admin')->user()->depart_id>0)$departments->whereKey(auth('admin')->user()->depart_id);
-        return view('admin.ministry.resource-edit', ['item' => $item, 'kinds' => InstitutionCatalog::kinds(), 'departs' => $departments->get(), 'metadataFields' => InstitutionCatalog::metadataFields(), 'fees'=>AdmissionFees::rows($item), 'bindings'=>array_keys(array_filter(SiteContent::bindings(),fn($slug)=>$slug===$item->slug))]);
+        return view('admin.ministry.resource-edit', ['item' => $item, 'kinds' => InstitutionCatalog::kinds(), 'departs' => $departments->get(), 'metadataFields' => InstitutionCatalog::metadataFields(), 'facultyProfiles'=>InstitutionalResource::where('kind','faculty')->orderBy('title_ar')->get(['id','title_ar']), 'fees'=>AdmissionFees::rows($item), 'bindings'=>array_keys(array_filter(SiteContent::bindings(),fn($slug)=>$slug===$item->slug))]);
     }
 
     public function save(Request $request, ?InstitutionalResource $resource = null)
@@ -91,8 +91,8 @@ class AdminMinistryController extends Controller
                 if ($value && !InstitutionCatalog::officialUrl($value)) $fail('المصدر الرئيسي يجب أن يكون رابط HTTPS من meuc.edu.iq أو أحد نطاقاته الفرعية.');
             }],
             'external_url' => ['nullable', 'url', 'max:4096', 'regex:~^https?://~i'],
-            'document' => ['nullable', 'file', 'mimes:pdf,docx,xlsx,csv,txt,jpg,jpeg,png,webp', 'max:32768'],
-            'document_en' => ['nullable', 'file', 'mimes:pdf,jpg,jpeg,png,webp', 'max:32768'],
+            'document' => ['nullable', 'file', 'mimes:pdf,doc,docx,ppt,pptx,xlsx,csv,txt,jpg,jpeg,png,webp', 'max:32768'],
+            'document_en' => ['nullable', 'file', 'mimes:pdf,doc,docx,ppt,pptx,xlsx,csv,txt,jpg,jpeg,png,webp', 'max:32768'],
             'metadata' => ['nullable', 'array:'.implode(',', array_keys(InstitutionCatalog::metadataFields()))],
             'metadata.*' => ['nullable', 'string', 'max:1000'],
             'reviewed' => ['exclude_unless:status,published', 'required', 'accepted'],
@@ -120,6 +120,13 @@ class AdminMinistryController extends Controller
             $request->validate(['metadata.official_email' => ['required', 'email', 'regex:/@(?:[a-z0-9-]+\.)*meuc\.edu\.iq$/i']]);
         }
         if ($data['status'] === 'published' && $data['kind'] === 'programme') $request->validate(['department_id' => ['required', 'exists:departs,id']]);
+        if ($data['kind'] === 'lecture') {
+            $request->validate([
+                'metadata.faculty_id' => ['nullable', 'integer', Rule::exists('institutional_resources', 'id')->where('kind', 'faculty')],
+                'metadata.lecturer' => ['nullable', 'required_without:metadata.faculty_id', 'string', 'max:250'],
+            ], ['metadata.lecturer.required_without'=>'أدخل اسم التدريسي أو اختر البروفايل الأكاديمي المرتبط بالمحاضرة.']);
+            if (!empty($data['metadata']['faculty_id'])) $data['metadata']['lecturer'] = InstitutionalResource::findOrFail($data['metadata']['faculty_id'])->title_ar;
+        }
         if ($data['status'] === 'published' && in_array($data['kind'], ['calendar', 'admission_plan', 'conference_plan', 'training_plan'], true)) $request->validate(['academic_year' => ['required']]);
 
         if ($data['status'] === 'published' && trim(strip_tags($data['body_ar'] ?? '')) !== '') $request->validate(['body_en' => ['required', 'string']]);
@@ -130,7 +137,7 @@ class AdminMinistryController extends Controller
             if(Depart::whereIn('id',$departmentIds)->where('depart_category','educational')->count()!==count($departmentIds))throw \Illuminate\Validation\ValidationException::withMessages(['fees'=>'اختر أقساماً أكاديمية صالحة للأجور.']);
         }
         if (ResourceDocuments::organization($resource) || $data['kind'] === 'organization') {
-            $request->validate(['document' => ['nullable', 'file', 'mimes:pdf,jpg,jpeg,png,webp', 'max:32768']]);
+            $request->validate(['document' => ['nullable', 'file', 'mimes:pdf,jpg,jpeg,png,webp', 'max:32768'], 'document_en' => ['nullable', 'file', 'mimes:pdf,jpg,jpeg,png,webp', 'max:32768']]);
         }
         $oldDocuments = ['document' => $resource->document, 'document_en' => $resource->document_en];
         $newDocuments = [];

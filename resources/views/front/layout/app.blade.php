@@ -86,9 +86,9 @@
         <div class="meuc-header-actions">
             <form action="{{ route('front_language') }}" method="post" class="meuc-language">@csrf
                 <input type="hidden" name="short_name" value="{{ $isEnglish ? 'ar' : 'en' }}">
-                <button type="submit" lang="{{ $isEnglish ? 'ar' : 'en' }}">{{ $isEnglish ? 'عربي' : 'EN' }}</button>
+                <button type="submit" lang="{{ $isEnglish ? 'ar' : 'en' }}"><span class="meuc-lang-long">{{ $isEnglish ? 'العربية' : 'English' }}</span><span class="meuc-lang-short">{{ $isEnglish ? 'عربي' : 'EN' }}</span></button>
             </form>
-            <button class="meuc-icon-button" id="search-toggle" aria-controls="meuc-search" aria-expanded="false" aria-label="{{ $isEnglish ? 'Search the website' : 'ابحث في الموقع' }}"><i class="fas fa-search" aria-hidden="true"></i></button>
+            <button class="meuc-icon-button meuc-search-toggle" id="search-toggle" aria-controls="meuc-search" aria-expanded="false" aria-label="{{ $isEnglish ? 'Search the website' : 'ابحث في الموقع' }}"><i class="fas fa-search" aria-hidden="true"></i><span class="meuc-search-hint" aria-hidden="true">{{ $isEnglish ? 'Search the website' : 'ابحث في الموقع' }}</span></button>
             <button class="meuc-menu-toggle meuc-icon-button" id="menu-toggle" aria-controls="meuc-navigation" aria-expanded="false"><span class="meuc-menu-lines" aria-hidden="true"></span><span class="sr-only">{{ $isEnglish ? 'Main menu' : 'القائمة الرئيسية' }}</span></button>
         </div>
     </div>

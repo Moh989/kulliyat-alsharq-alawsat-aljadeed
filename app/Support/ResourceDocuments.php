@@ -30,6 +30,7 @@ final class ResourceDocuments
 
     public static function filename(InstitutionalResource $resource, string $language, string $path): string
     {
-        return self::organization($resource) ? 'organizational-chart-'.$language.'.'.pathinfo($path, PATHINFO_EXTENSION) : basename($path);
+        if (self::organization($resource)) return 'organizational-chart-'.$language.'.'.pathinfo($path, PATHINFO_EXTENSION);
+        return $resource->kind === Lectures::KIND ? Lectures::filename($resource, $path) : basename($path);
     }
 }

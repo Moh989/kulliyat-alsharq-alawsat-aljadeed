@@ -214,7 +214,8 @@
         '.meuc-section-heading', '.meuc-department-card', '.meuc-dx-body', '.meuc-news-card', '.meuc-about-copy', '.meuc-campus-photo',
         '.meuc-ranking-card', '.meuc-resource', '.meuc-person', '.meuc-video-card', '.meuc-video-stage',
         '.meuc-admission-band > .meuc-container', '.meuc-counter', '.meuc-album-card', '.meuc-info-card',
-        '.meuc-stat-card', '.meuc-faq', '.meuc-student-card', '.meuc-sitemap-tree > .sm-node', '.meuc-poll', '.meuc-photo-figure'
+        '.meuc-stat-card', '.meuc-faq', '.meuc-student-card', '.meuc-sitemap-tree > .sm-node', '.meuc-poll', '.meuc-photo-figure',
+        '.meuc-dept-guide'
     ].join(',');
     if ('IntersectionObserver' in window && !reducedMotion.matches) {
         const items = [...document.querySelectorAll(revealSelector)].filter(el => el.getBoundingClientRect().top > window.innerHeight * .92);

@@ -3,36 +3,36 @@
         "value": 1339,
         "source_url": "https://meuc.edu.iq/",
         "reported_year": null,
-        "checked_at": "2026-11-29T10:03:33+00:00"
+        "checked_at": "2026-11-30T12:17:32+00:00"
     },
     "faculty": {
         "value": 48,
         "source_url": "https://meuc.edu.iq/",
         "reported_year": null,
-        "checked_at": "2026-11-29T10:03:33+00:00"
+        "checked_at": "2026-11-30T12:17:32+00:00"
     },
     "lecturers": {
         "value": 35,
         "source_url": "https://meuc.edu.iq/",
         "reported_year": null,
-        "checked_at": "2026-11-29T10:03:33+00:00"
+        "checked_at": "2026-11-30T12:17:32+00:00"
     },
     "staff": {
         "value": 173,
         "source_url": "https://meuc.edu.iq/",
         "reported_year": null,
-        "checked_at": "2026-11-29T10:03:33+00:00"
+        "checked_at": "2026-11-30T12:17:32+00:00"
     },
     "departments": {
         "value": 8,
         "source_url": "https://meuc.edu.iq/",
         "reported_year": null,
-        "checked_at": "2026-11-29T10:03:33+00:00"
+        "checked_at": "2026-11-30T12:17:32+00:00"
     },
     "labs": {
         "value": 29,
         "source_url": "https://meuc.edu.iq/",
         "reported_year": null,
-        "checked_at": "2026-11-29T10:03:33+00:00"
+        "checked_at": "2026-11-30T12:17:32+00:00"
     }
 }

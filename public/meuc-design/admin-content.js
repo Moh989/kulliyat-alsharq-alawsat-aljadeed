@@ -38,6 +38,8 @@
     function updateFacultyFields(){
         const active=document.querySelector('#kind')?.value==='faculty';
         document.querySelectorAll('[data-faculty-field]').forEach(group=>{group.hidden=!active;group.querySelectorAll('input').forEach(input=>input.disabled=!active);});
+        const lecture=document.querySelector('#kind')?.value==='lecture';
+        document.querySelectorAll('[data-lecture-field]').forEach(group=>{group.hidden=!lecture;group.querySelectorAll('fieldset,input,select').forEach(input=>input.disabled=!lecture);});
     }
     document.addEventListener('change',async event=>{
         if(event.target.id==='kind')updateFacultyFields();

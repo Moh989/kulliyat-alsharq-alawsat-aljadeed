@@ -108,6 +108,9 @@ Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap')
 
 Route::get('/college-directory', [\App\Http\Controllers\Front\InstitutionController::class, 'directory'])->name('institution_directory');
 Route::get('/institution/{section}', [\App\Http\Controllers\Front\InstitutionController::class, 'section'])->name('institution_section');
+Route::get('/showlectures', function (\Illuminate\Http\Request $request) {
+    return redirect()->route('institution_section', ['section'=>'lectures'] + $request->only(['q','department','lecturer','lang']), 301);
+});
 Route::get('/resource/{slug}', [\App\Http\Controllers\Front\InstitutionController::class, 'resource'])->name('institution_resource');
 Route::get('/resource/{slug}/document', [\App\Http\Controllers\Front\InstitutionController::class, 'document'])->name('institution_document');
 Route::get('/enquiries', [\App\Http\Controllers\Front\InstitutionController::class, 'help'])->name('institution_help');

@@ -2,6 +2,7 @@
 """Freeze all website files and a consistent SQLite backup; encrypt a complete release artifact."""
 from pathlib import Path
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 import argparse, hashlib, hmac, json, os, secrets, shutil, sqlite3, subprocess, tarfile
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,7 +24,7 @@ def main():
         raise RuntimeError('Export must use a new task directory under /private/tmp.')
     if output.exists() or not (ROOT / '.meuc-local-design').is_file():
         raise RuntimeError('An unused export directory and marked local website are required.')
-    snapshot = 'full-site-' + datetime.now().strftime('%Y%m%d-%H%M%S')
+    snapshot = 'full-site-' + datetime.now(ZoneInfo('Asia/Baghdad')).strftime('%Y%m%d-%H%M%S')
     output.mkdir(mode=0o700)
     site = output / 'site'
     site.mkdir()

@@ -28,6 +28,7 @@ class InstitutionController extends Controller
         Helpers::read_json();
         if ($section === 'statistics') return $this->statistics($request);
         if($section==='faculty')return view('front.faculty.directory',array_merge(\App\Support\FacultyProfiles::directory($request),['definition'=>InstitutionCatalog::sections()['faculty']]));
+        if($section==='lectures')return view('front.institution.lectures',array_merge(\App\Support\Lectures::library($request,session('session_short_name','ar')==='en'),['definition'=>InstitutionCatalog::sections()['lectures']]));
         $definition = InstitutionCatalog::sections()[$section];
         $query = InstitutionalResource::published()->with('department')->whereIn('kind', $definition[2]);
         if (is_string($request->query('q')) && trim($request->query('q')) !== '') {
@@ -63,13 +64,14 @@ class InstitutionController extends Controller
         if($item->kind==='faculty'){
             $english=session('session_short_name','ar')==='en';
             $related=InstitutionalResource::published()->where('kind','faculty')->where('id','!=',$item->id)->where('department_id',$item->department_id)->with('department')->ordered()->limit(3)->get();
-            return view('front.faculty.profile',array_merge(\App\Support\FacultyProfiles::content($item,$english),['item'=>$item,'related'=>$related]));
+            return view('front.faculty.profile',array_merge(\App\Support\FacultyProfiles::content($item,$english),['item'=>$item,'related'=>$related,'lectures'=>\App\Support\Lectures::forProfile($item,$english)]));
         }
         $isOrganization = ResourceDocuments::organization($item);
         $documentLanguage = session('session_short_name', 'ar') === 'en' ? 'en' : 'ar';
         $documentPath = ResourceDocuments::path($item, $documentLanguage);
         $documentMime = ResourceDocuments::mime($documentPath);
-        return view('front.institution.resource', compact('item', 'isOrganization', 'documentLanguage', 'documentPath', 'documentMime'));
+        $lecture = $item->kind === \App\Support\Lectures::KIND ? \App\Support\Lectures::present($item, $documentLanguage === 'en') : null;
+        return view('front.institution.resource', compact('item', 'isOrganization', 'documentLanguage', 'documentPath', 'documentMime', 'lecture'));
     }
 
     public function document(Request $request,string $slug)

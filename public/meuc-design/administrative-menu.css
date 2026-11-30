@@ -3,59 +3,70 @@
     position: fixed; top: calc(var(--header-bottom, 134px) + 8px); left: 50%; transform: translateX(-50%);
     width: min(860px, calc(100vw - 64px)); max-height: calc(100dvh - var(--header-bottom, 134px) - 28px);
     display: flex; flex-direction: column; overflow: hidden;
-    background: #fff; color: var(--meuc-ink); border: 1px solid var(--meuc-rule); border-top: 3px solid var(--meuc-gold);
-    border-radius: 16px; box-shadow: 0 24px 65px rgb(var(--meuc-ink-900-rgb) / .22);
+    background: #fff; color: var(--meuc-ink); border: 1px solid rgb(var(--meuc-ink-900-rgb) / .08);
+    border-radius: var(--meuc-r-lg); box-shadow: 0 2px 4px rgb(var(--meuc-ink-900-rgb) / .04), 0 28px 60px -20px rgb(var(--meuc-ink-900-rgb) / .34);
     animation: meuc-fade .18s ease;
 }
-.meuc-admin-panel-heading { display: flex; align-items: center; gap: 14px; padding: 23px 24px 18px; background: linear-gradient(115deg, #fff, var(--meuc-paper)); }
+.meuc-admin-panel-heading { display: flex; align-items: center; gap: 14px; padding: 20px 24px 16px; }
 .meuc-admin-panel-top { flex-shrink: 0; background: #fff; }
-.meuc-admin-panel-mark { display: grid; place-items: center; flex: 0 0 44px; height: 44px; border-radius: 12px; background: var(--meuc-ink); color: var(--meuc-light-gold); font-size: 1.1rem; }
-.meuc-admin-panel-heading strong { font-size: 1.1rem; font-weight: 700; }
-.meuc-admin-panel-heading p { margin: 3px 0 0; color: var(--meuc-muted); font-size: .82rem; line-height: 1.6; }
-.meuc-admin-panel-total { margin-inline-start: auto; display: grid; place-items: center; min-width: 36px; height: 36px; padding: 0 8px; border: 1px solid var(--meuc-rule); border-radius: 10px; background: #fff; font-size: .9rem; font-weight: 700; }
-.meuc-department-search { display: flex; align-items: center; gap: 10px; margin: 0 24px 16px; padding: 0 13px; flex-shrink: 0; border: 1px solid var(--meuc-rule); border-radius: 10px; background: #fff; }
-.meuc-department-search:focus-within { border-color: var(--meuc-gold); box-shadow: var(--meuc-focus-ring); }
+.meuc-admin-panel-mark { display: none; }
+.meuc-admin-panel-heading strong { font-size: 1.05rem; font-weight: 700; }
+.meuc-admin-panel-heading p { margin: 2px 0 0; color: var(--meuc-muted); font-size: .8rem; line-height: 1.6; }
+.meuc-admin-panel-total { margin-inline-start: auto; display: grid; place-items: center; min-width: 32px; height: 28px; padding: 0 10px; border-radius: 999px; background: var(--meuc-paper); color: var(--meuc-muted); font-size: .8rem; font-weight: 700; }
+.meuc-department-search { display: flex; align-items: center; gap: 10px; margin: 0 24px 16px; padding: 0 13px; flex-shrink: 0; border: 1px solid var(--meuc-rule); border-radius: var(--meuc-r-control); background: var(--meuc-zebra); }
+.meuc-department-search:focus-within { border-color: var(--meuc-ink-700); background: #fff; box-shadow: var(--meuc-focus-ring); }
 .meuc-department-search > i { color: var(--meuc-muted); font-size: .85rem; }
 .meuc-department-search input { width: 100%; min-width: 0; height: 46px; padding: 8px 0; border: 0; background: transparent; color: var(--meuc-ink); font: inherit; font-size: .9rem; outline: none; box-shadow: none; }
 .meuc-department-search input::-webkit-search-cancel-button { display: none; }
 .meuc-department-search button { display: grid; place-items: center; flex: 0 0 32px; height: 32px; padding: 0; border: 0; border-radius: 6px; color: var(--meuc-muted); background: var(--meuc-paper); }
-.meuc-navigation .meuc-admin-tree { margin: 0; padding: 0 24px 20px; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 10px; min-height: 0; max-height: 50dvh; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--meuc-gold) var(--meuc-paper); }
-.meuc-department-node { min-width: 0; list-style: none; border: 1px solid var(--meuc-rule); border-radius: 11px; background: #fff; overflow: hidden; }
+.meuc-navigation .meuc-admin-tree { margin: 0; padding: 0 24px 20px; list-style: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 0 28px; min-height: 0; max-height: 50dvh; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--meuc-gold) var(--meuc-paper); }
+/* An index of hairline rows (two columns on desktop), not a grid of cards. */
+.meuc-department-node { min-width: 0; list-style: none; border-bottom: 1px solid var(--meuc-rule); background: #fff; }
 .meuc-navigation .meuc-admin-tree { grid-auto-rows: max-content; align-content: start; }
-.meuc-department-row { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 66px; padding: 12px; color: var(--meuc-ink); line-height: 1.6; text-align: start; text-decoration: none; transition: background .15s, color .15s; }
+.meuc-department-row { display: flex; align-items: center; gap: 11px; width: 100%; min-height: 52px; padding: 10px 8px; border-radius: var(--meuc-r-sm); color: var(--meuc-ink); line-height: 1.6; text-align: start; text-decoration: none; transition: background .15s, color .15s; }
 .meuc-department-row:hover, .meuc-department-branch[open] > .meuc-department-row { background: var(--meuc-paper); color: var(--meuc-ink-700); }
-.meuc-department-row[aria-current=page], .meuc-department-overview[aria-current=page] { background: var(--meuc-blue-tint); box-shadow: inset 0 -2px var(--meuc-gold); }
-.meuc-department-icon { display: grid; place-items: center; flex: 0 0 34px; height: 34px; border-radius: 9px; background: var(--meuc-paper); color: var(--meuc-gold); font-size: .9rem; }
-.meuc-department-name { min-width: 0; flex: 1; font-size: .91rem; font-weight: 700; overflow-wrap: anywhere; }
+.meuc-department-row[aria-current=page], .meuc-department-overview[aria-current=page] { background: var(--meuc-blue-tint); }
+.meuc-department-icon { display: none; }
+.meuc-department-name { min-width: 0; flex: 1; font-size: .9rem; font-weight: 400; overflow-wrap: anywhere; }
+.meuc-department-branch > .meuc-department-row .meuc-department-name { font-weight: 700; }
 .meuc-department-name small { display: block; margin-top: 2px; font-size: .73rem; font-weight: 400; color: var(--meuc-muted); }
-.meuc-department-count { display: grid; place-items: center; flex: 0 0 24px; height: 24px; background: #fff; border: 1px solid var(--meuc-rule); border-radius: 7px; font-size: .75rem; font-weight: 700; }
+.meuc-department-count { display: grid; place-items: center; flex: 0 0 auto; min-width: 24px; height: 22px; padding: 0 7px; background: var(--meuc-paper); border-radius: 999px; color: var(--meuc-muted); font-size: .72rem; font-weight: 700; }
 .meuc-department-branch > summary::after { flex: 0 0 6px; margin-inline-start: 2px; }
-.meuc-department-link-arrow { flex-shrink: 0; color: var(--meuc-gold); opacity: .6; font-size: .72rem; }
-.meuc-department-row:hover .meuc-department-link-arrow { opacity: 1; }
-.meuc-department-children { padding: 0 12px 12px; }
+.meuc-department-link-arrow { flex-shrink: 0; color: var(--meuc-gold); opacity: 0; font-size: .7rem; transition: opacity .15s; }
+.meuc-department-row:hover .meuc-department-link-arrow, .meuc-department-row:focus-visible .meuc-department-link-arrow { opacity: 1; }
+.meuc-department-children { padding: 0 8px 12px; }
 .meuc-department-overview { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 4px 11px; color: var(--meuc-ink-700); font-size: .79rem; font-weight: 700; }
-.meuc-navigation .meuc-department-children > ul { display: grid; gap: 8px; list-style: none; margin: 0; margin-inline-start: 10px; padding: 0; padding-inline-start: 12px; border-inline-start: 2px solid var(--meuc-light-gold); }
-.meuc-department-children .meuc-department-row { min-height: 52px; padding: 9px; }
+.meuc-navigation .meuc-department-children > ul { display: grid; gap: 6px; list-style: none; margin: 0; margin-inline-start: 4px; padding: 0; padding-inline-start: 12px; border-inline-start: 1px solid var(--meuc-rule); }
+.meuc-department-children .meuc-department-node { border-bottom: 0; }
+.meuc-department-children .meuc-department-row { min-height: 44px; padding: 8px; }
 .meuc-department-children .meuc-department-name { font-size: .84rem; font-weight: 400; }
 .meuc-department-children .meuc-department-icon { flex-basis: 28px; height: 28px; font-size: .75rem; }
 .meuc-department-empty { padding: 24px; margin: 0; color: var(--meuc-muted); font-size: .9rem; text-align: center; }
 .meuc-admin-panel-footer { display: flex; align-items: center; gap: 8px; padding: 13px 24px; border-top: 1px solid var(--meuc-rule); color: var(--meuc-muted); font-size: .75rem; background: var(--meuc-paper); }
-.meuc-admin-panel-footer > i { color: var(--meuc-gold); }
+.meuc-admin-panel-footer > i { display: none; }
 [data-department-search-count] { margin-inline-start: auto; white-space: nowrap; }
 html[dir=ltr] .meuc-department-link-arrow, html[dir=ltr] .meuc-department-overview > i { transform: rotate(180deg); }
 @media (max-width: 1279px) {
-    .meuc-admin-panel { position: static; inset: auto; transform: none; width: 100%; max-height: none; margin: 0 0 16px; border-radius: 12px; box-shadow: none; overflow: visible; }
-    .meuc-admin-panel-top { position: sticky; top: 0; z-index: 2; padding-block-end: 1px; border-bottom: 1px solid var(--meuc-rule); box-shadow: 0 5px 12px rgb(var(--meuc-ink-900-rgb) / .04); border-radius: 10px 10px 0 0; }
-    .meuc-admin-panel-heading { gap: 10px; padding: 16px 12px; }
+    .meuc-admin-panel { position: static; inset: auto; transform: none; width: 100%; max-height: none; margin: 0 0 16px; border-radius: var(--meuc-r-md); border-color: var(--meuc-rule); box-shadow: none; overflow: visible; }
+    .meuc-admin-panel-top { position: sticky; top: 0; z-index: 2; padding-block-end: 1px; border-bottom: 1px solid var(--meuc-rule); border-radius: var(--meuc-r-md) var(--meuc-r-md) 0 0; }
+    /* In the drawer the summary already names the panel: drop the repeated heading and the box. */
+    .meuc-admin-panel { border: 0; background: var(--meuc-paper); }
+    .meuc-admin-panel-heading { display: none; }
+    .meuc-student-panel > .meuc-admin-panel-top { display: none; }
+    .meuc-admin-panel-top { background: var(--meuc-paper); border-bottom: 0; padding-block-start: 12px; }
+    .meuc-department-search { background: #fff; }
+    .meuc-department-node { background: transparent; }
+    .meuc-department-row:hover, .meuc-department-branch[open] > .meuc-department-row { background: #fff; }
     .meuc-admin-panel-heading strong { font-size: .96rem; }
     .meuc-admin-panel-heading p { font-size: .76rem; }
     .meuc-admin-panel-mark { flex-basis: 34px; height: 34px; font-size: .9rem; border-radius: 9px; }
     .meuc-admin-panel-total { min-width: 28px; height: 28px; font-size: .8rem; }
     .meuc-department-search { margin: 0 12px 12px; padding: 0 9px; gap: 7px; }
     .meuc-department-search input { font-size: .82rem; }
-    .meuc-navigation .meuc-admin-tree { display: grid; grid-template-columns: minmax(0,1fr); max-height: none; overflow: visible; padding: 0 12px 14px; gap: 8px; }
+    .meuc-navigation .meuc-admin-tree { display: grid; grid-template-columns: minmax(0,1fr); max-height: none; overflow: visible; padding: 0 12px 14px; gap: 0; }
+    .meuc-admin-tree > .meuc-department-node:last-child { border-bottom: 0; }
     .meuc-admin-panel-footer { padding: 12px; font-size: .7rem; flex-wrap: wrap; }
-    .meuc-department-row { min-height: 60px; padding: 10px; }
+    .meuc-department-row { min-height: 50px; padding: 10px 6px; }
     .meuc-department-name { font-size: .88rem; }
 }
 @media (prefers-reduced-motion: reduce) { .meuc-admin-panel { animation: none; } .meuc-department-row { transition: none; } }

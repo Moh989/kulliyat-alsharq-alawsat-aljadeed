@@ -21,7 +21,9 @@
 @if($depart_data->childrenRecursive->isNotEmpty())
 <section class="meuc-section meuc-paper"><div class="meuc-container"><div class="meuc-section-heading"><h2>{{ $isEnglish ? 'Divisions and units' : 'الشعب والوحدات' }}</h2></div><div class="meuc-resource-grid">@foreach($depart_data->childrenRecursive as $child)<a class="meuc-resource" href="{{ route('departs',$child->id) }}"><i class="fas fa-sitemap" aria-hidden="true"></i><span>{{ $isEnglish ? ($child->depart_title_en ?: $child->depart_title) : $child->depart_title }}</span></a>@endforeach</div></div></section>
 @endif
-@if($links_data->isNotEmpty() || $upload_center_data->isNotEmpty() || $departmentResources->isNotEmpty())
+@if(!$isAcademic && ($links_data->isNotEmpty() || $upload_center_data->isNotEmpty() || $departmentResources->isNotEmpty()))
+@include('front.partials.department-guide')
+@elseif($links_data->isNotEmpty() || $upload_center_data->isNotEmpty() || $departmentResources->isNotEmpty())
 <section class="meuc-section meuc-paper"><div class="meuc-container"><div class="meuc-section-heading"><h2>{{ $isEnglish ? 'Programmes and student resources' : 'البرامج وموارد الطلبة' }}</h2></div>
 @if($departmentResources->isNotEmpty())<div class="meuc-resource-grid">@foreach($departmentResources as $resource)<a class="meuc-resource" href="{{ route('institution_resource',$resource->slug) }}"><i class="fas fa-book-open" aria-hidden="true"></i><span>{{ $isEnglish ? $resource->title_en : $resource->title_ar }}</span></a>@endforeach</div>@endif
 @include('front.partials.resource-links')
